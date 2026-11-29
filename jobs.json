@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:12+00:00",
+ "updated": "2026-11-29T20:38+00:00",
  "jobs": [
   {
    "title": "Expert, Actuary (Techcom Insurance)",
@@ -1057,6 +1057,112 @@
      ]
     ]
    ],
+   "last_seen": "2026-11-29"
+  },
+  {
+   "title": "Senior Model Validation- Ha Noi",
+   "company": "VPBank",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Senior-Model-Validation-Ha-Noi/1368146266/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Trang công ty",
+   "date": "2026-11-27",
+   "exp": "3+ năm",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "Thống kê",
+    "Kinh tế lượng",
+    "Machine Learning",
+    "Mô hình rủi ro",
+    "Excel",
+    "SAS",
+    "Python",
+    "R",
+    "SQL"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "1. Oversight of Junior Team Members",
+      "Provide day-to-day guidance and oversight to a small group of junior staff.",
+      "Review and ensure the quality of work delivered by junior team members.",
+      "2. Execution of Model Validation (Medium to High Complexity)",
+      "Perform independent validation of medium to high complexity models.",
+      "Assess model data, methodology, assumptions, and performance.",
+      "Deliver validation reports with clear findings and recommendations.",
+      "3. Contribution to Internal Policies and Frameworks"
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Competitive salary and bonus package",
+      "Staff loan with special interest rates",
+      "Training courses based on the job, Training framework/Learning RoadMap for each position",
+      "Insurance in accordance with Labor laws + VPBank Care insurance for all employees. (insurance covered for family members for entitled employees);",
+      "Annual leave (varied based on job grade)",
+      "Travel allowance",
+      "A dynamic and friendly working environment, full of great opportunities to develop your career and abundant interesting activities to join (Sports competitions, talent contests, teambuilding…)",
+      "Working time: from Monday to Friday & 2 Saturday mornings/month."
+     ]
+    ]
+   ],
+   "logo": "logos/vpbank.png",
+   "last_seen": "2026-11-29"
+  },
+  {
+   "title": "Expert Model Validation- Hà Nội",
+   "company": "VPBank",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Expert-Model-Validation-H%C3%A0-N%E1%BB%99i/1368145366/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Trang công ty",
+   "date": "2026-11-27",
+   "exp": "5+ năm",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "Thống kê",
+    "Machine Learning",
+    "Excel",
+    "SAS",
+    "Python",
+    "R",
+    "SQL"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "1. Team Management and Oversight within the Model Validation Department",
+      "Oversee the planning and execution of independent model validation activities.",
+      "Review validation work to ensure quality, consistency, and compliance with established standards.",
+      "Ensure adherence to internal policies, model risk management requirements, and regulatory expectations.",
+      "2. Implementation of Model Risk Management Framework",
+      "Implement Model Risk Management (MRM) policies, procedures, and model lifecycle requirements within the assigned scope.",
+      "Monitor model usage and assess compliance with internal standards and regulatory requirements.",
+      "Identify, assess, and promptly escalate model risk issues as appropriate."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Competitive salary and bonus package",
+      "Staff loan with special interest rates",
+      "Training courses based on the job, Training framework/Learning RoadMap for each position",
+      "Insurance in accordance with Labor laws + VPBank Care insurance for all employees. (insurance covered for family members for entitled employees);",
+      "Annual leave (varied based on job grade)",
+      "Travel allowance",
+      "A dynamic and friendly working environment, full of great opportunities to develop your career and abundant interesting activities to join (Sports competitions, talent contests, teambuilding…)",
+      "Working time: from Monday to Friday & 2 Saturday mornings/month."
+     ]
+    ]
+   ],
+   "logo": "logos/vpbank.png",
    "last_seen": "2026-11-29"
   },
   {
@@ -2725,6 +2831,62 @@
       "An inclusive environment to thrive",
       "We’re committed to fostering an inclusive work environment.",
       "One that respects all dimensions of diversity."
+     ]
+    ]
+   ],
+   "last_seen": "2026-11-29"
+  },
+  {
+   "title": "Senior Data Engineer (Sign-on Bonus | 100% lương thử việc)",
+   "company": "GIMO Joint Stock Company",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://www.vietnamworks.com/senior-data-engineer-sign-on-bonus-100-luong-thu-viec-1795593951432390919-2134808-jv",
+   "source": "VietnamWorks",
+   "date": "2026-11-25",
+   "logo": "https://images.vietnamworks.com/pictureofcompany/91/11402961.png",
+   "salary": "≈26–52 triệu",
+   "exp": "5+ năm",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "SQL",
+    "BigQuery",
+    "Redshift",
+    "Snowflake",
+    "Python",
+    "ETL",
+    "AWS"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "You will design, build, and operate Gimo’s lakehouse-based Data Platform end-to-end.",
+      "From ingesting operational data out of MySQL, BigQuery, SharePoint, Jira, and external sources; through the data transformation layers on Amazon S3; into Amazon Redshift, DuckDB, and other downstream…",
+      "You will work closely with Data Analysts, Product Owners, Risk, Operations, and Growth..."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Must to have:",
+      "Educational Background: Bachelor’s degree in Computer Science, Information Systems, Data Engineering, or a related field.",
+      "SQL: Advanced SQL like window functions, CTEs, MERGE/UPSERT, query tuning, etc. Comfortable with at least one columnar warehouse dialect (Redshift, BigQuery, Snowflake, or DuckDB).",
+      "Programming: Solid Python for data engineering. Experience writing production-grade ETL/ELT code, not just notebook scripts.",
+      "AWS..."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Performance bonus minimum of 13 months' salary per year",
+      "Sign on bonus",
+      "Gimo Care health insurance",
+      "free parking",
+      "annual salary review",
+      "100% salary paid during the probationary period"
      ]
     ]
    ],
@@ -4578,7 +4740,66 @@
      ]
     ]
    ],
-   "last_seen": "2026-11-25"
+   "last_seen": "2026-11-29"
+  },
+  {
+   "title": "Junior Data Analyst (LSM)",
+   "company": "ROSEN Group",
+   "location": "Ho Chi Minh City, Vietnam",
+   "region": "VN",
+   "url": "https://www.linkedin.com/jobs/view/4439148771",
+   "source": "LinkedIn",
+   "date": "2026-11-20",
+   "logo": "https://media.licdn.com/dms/image/v2/D560BAQHoqmJenV7CDA/company-logo_100_100/company-logo_100_100/0/1714116244044/rosen_logo?e=2147483647&v=beta&t=i4BOelEaLlBsrZHuzBy8upSF25egwdglSxfjXaF-Iq0",
+   "level": [
+    "junior"
+   ],
+   "skills": [
+    "Tiếng Anh"
+   ],
+   "exp": "3–5 năm",
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Location: Ho Chi Minh City",
+      "Apply now",
+      "What you can expect",
+      "ROSEN is seeking a detail oriented and analytically minded Data Analyst to support the Large Standoff Magnetometry (LSM) evaluation process.",
+      "This role focuses on careful data review, pattern recognition, cross referencing, and contributing to high quality integrity assessments.",
+      "LSM is an interdisciplinary domain, and comprehensive training will be provided; therefore, prior LSM experience is not required.",
+      "The ideal candidate brings patience, curiosity, and a strong work ethic-combined with a foundational technical background and the ability to learn new software tools quickly.",
+      "Data Evaluation & Analysis"
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "At least a Diploma in college/ vocational school or bachelor's degree.",
+      "Communication English level (reading, writing, listening, speaking).",
+      "General computer skills - ability to learn and adapt to new software applications easily.",
+      "Basic Microsoft Office proficiency.",
+      "Ability to work well within a diverse global environment.",
+      "Strong analytical skills with attentiveness to detail.",
+      "Demonstrated ability to adapt to changing demands and situations, work within tight deadlines, and ability to multi-task.",
+      "Demonstrated consistent work history and commitment level."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Competitive salary & attractive performance scheme.",
+      "Full 100% SHUI coverage.",
+      "13th month bonus.",
+      "Certificate allowance/ Meal allowance/ Long-term service allowance/ Birthday allowance/ Holiday allowance.",
+      "15 annual leave days.",
+      "Premium Health care insurance for employee & dependants.",
+      "Annual Health check.",
+      "Become part of a global market leading in ensuring pipeline networks remain safe to operate with offices in more than 25 countries."
+     ]
+    ]
+   ],
+   "last_seen": "2026-11-29"
   },
   {
    "title": "[HO] - Risk Modeling Specialist",
@@ -6553,7 +6774,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-11-25"
+   "last_seen": "2026-11-29"
   },
   {
    "title": "CVC/CV PHÂN TÍCH DỮ LIỆU KINH DOANH",
@@ -15963,7 +16184,7 @@
     "Tableau",
     "A/B Testing"
    ],
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-29",
    "exp": "3+ năm",
    "sections": [
     [
@@ -20886,7 +21107,7 @@
     "LLM / GenAI"
    ],
    "logo": "logos/vpbank.png",
-   "last_seen": "2026-11-12",
+   "last_seen": "2026-11-29",
    "exp": "10+ năm",
    "sections": [
     [
@@ -20928,7 +21149,7 @@
     "Thống kê"
    ],
    "logo": "logos/vpbank.png",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-29",
    "exp": "3–5 năm",
    "level": [
     "mid"
@@ -22440,10 +22661,10 @@
   "https://tuyendung.tpb.vn/vi/jobs/ypdLky",
   "https://tuyendung.vietabank.com.vn/vi/jobs/RnKa2q",
   "https://www.linkedin.com/jobs/view/4494659914",
+  "https://www.linkedin.com/jobs/view/4494666710",
   "https://www.vietnamworks.com/-trainee-legal-associate-2126567-jv",
   "https://www.vietnamworks.com/chuong-trinh-ky-su-tap-su-technical-diploma-trainee-1794993071564895367-2132661-jv",
   "https://www.vietnamworks.com/chuong-trinh-quan-tri-vien-tap-su-management-trainee-2027-marketing-customer-development-commercial-excellence-supply-chain-procurement-finance-people-culture-1795744466887805563-2134972-jv",
-  "https://www.vietnamworks.com/engineer-trainee-fresher-2126423-jv",
   "https://www.vietnamworks.com/goertek-management-trainee-program-2027-1795084473567799099-2133267-jv",
   "https://www.vietnamworks.com/industrial-trainee-coffee-operations-1794481077374308388-2111996-jv",
   "https://www.vietnamworks.com/marketing-trainee-1794281048012739690-2129588-jv",
@@ -22451,7 +22672,6 @@
   "https://www.vietnamworks.com/mechanical-engineer-trainee-kcn-long-hau-2130018-jv",
   "https://www.vietnamworks.com/project-commercial-trainee-1794544609040301720-2131056-jv",
   "https://www.vietnamworks.com/sales-trainee-1795686026777332692-2134261-jv",
-  "https://www.vietnamworks.com/sales-trainee-concrete-2126239-jv",
   "https://www.vietnamworks.com/southeast-asia-trainee-programme-1794219909943462213-2129413-jv",
   "https://www.vietnamworks.com/tob-tog-quan-tri-vien-tap-su-bo-phan-kinh-doanh-khach-hang-lon-1795424221895200519-2129438-jv",
   "https://www.vietnamworks.com/urgent-store-manager-trainee-1795683108885947612-2135360-jv",
