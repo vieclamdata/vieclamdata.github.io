@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:36+00:00",
+ "updated": "2026-12-06T20:39+00:00",
  "jobs": [
   {
    "title": "Rewards & Data Analysis Assistant Manager/Phó Phòng Phúc Lợi và Phân Tích Dữ Liệu",
@@ -50,6 +50,60 @@
     ]
    ],
    "last_seen": "2026-12-05"
+  },
+  {
+   "title": "Chuyên gia tính toán (Appointed Actuary)",
+   "company": "Tổng Công ty Cổ phần Bảo hiểm Quân đội (MIC)",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-gia-tinh-toan-appointed-actuary.35C8D03B.html",
+   "source": "CareerViet",
+   "date": "2026-12-05",
+   "logo": "https://images.careerviet.vn/employer_folders/lot3/128193/144712miclogo.png",
+   "salary": "Thỏa thuận",
+   "level": [
+    "senior"
+   ],
+   "exp": "3+ năm",
+   "skills": [
+    "Thống kê",
+    "Kinh tế lượng",
+    "R",
+    "Python",
+    "SAS",
+    "Excel",
+    "VBA",
+    "SQL"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Xây dựng mô hình định phí cho sản phẩm/nghiệp vụ bảo hiểm. Định kỳ/đột xuất đánh giá hiệu quả sản phẩm, backtest các giả định định phí để kịp thời điểm chỉnh phí phù hợp.",
+      "Xây dựng, theo dõi các giới hạn rủi ro theo sản phẩm/nghiệp vụ và đề xuất cơ cấu tối ưu (cân bằng hiệu quả và rủi ro) cho hoạt động khai thác.",
+      "Dự phóng tỷ lệ bồi thường, dự phòng nghiệp vụ (gồm dự phóng phí, dự phòng bồi thường, dự phòng IBNR), biên KNTT theo các kịch bản kế hoạch kinh doanh hàng năm.",
+      "Đề xuất cơ cấu nghiệp vụ đảm bảo tối ưu Biên KNTT, dự phòng nghiệp vụ.",
+      "Kiểm định mức độ đầy đủ của các quỹ dự phòng nghiệp vụ.",
+      "Xây dựng khung chính sách, giới hạn quản lý Rủi ro bảo hiểm, rủi ro thanh khoản. Đề xuất giải pháp đảm bảo tuân thủ các giới hạn trên cơ sở tối ưu hóa các hoạt động kinh doanh, đầu tư của MIC",
+      "Làm việc với đối tác trong việc đánh giá xếp hạng (rating) MIC, bao gồm cả đề xuất các giải pháp để MIC đạt được mức rating kỳ vọng",
+      "Đánh giá hiệu quả hoạt động tái bảo hiểm của MIC, đề xuất giải pháp tối ưu (bao gồm cả việc đánh giá, cho ý kiến với các nhà tái ngoài chính sách)"
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Laptop",
+      "Chế độ bảo hiểm",
+      "Du Lịch",
+      "Phụ cấp",
+      "Đồng phục",
+      "Chế độ thưởng",
+      "Chăm sóc sức khỏe",
+      "Đào tạo"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-06"
   },
   {
    "title": "[QUANT]_Chuyên viên phân tích định lượng - Nhóm Phân tích rủi ro tín dụng",
@@ -694,6 +748,47 @@
      ]
     ]
    ],
+   "last_seen": "2026-12-06"
+  },
+  {
+   "title": "CG Khoa học dữ liệu",
+   "company": "VPBank",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-CG-Khoa-h%E1%BB%8Dc-d%E1%BB%AF-li%E1%BB%87u/1367042566/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Trang công ty",
+   "date": "2026-12-04",
+   "exp": "6–7 năm",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "Machine Learning",
+    "Deep Learning",
+    "LLM / GenAI",
+    "AWS",
+    "Azure",
+    "GCP",
+    "Databricks",
+    "SQL",
+    "Excel"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Các trách nhiệm chính 1",
+      "Các trách nhiệm chính 2",
+      "Các trách nhiệm chính 3",
+      "Các trách nhiệm chính 4",
+      "Các trách nhiệm chính 5",
+      "Các trách nhiệm chính 6",
+      "Các trách nhiệm chính 7",
+      "Các trách nhiệm chính 8"
+     ]
+    ]
+   ],
+   "logo": "logos/vpbank.png",
    "last_seen": "2026-12-06"
   },
   {
@@ -15908,7 +16003,7 @@
     ]
    ],
    "logo": "logos/abbott.png",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-06"
   },
   {
    "title": "Data Pipeline Lead, Player One",
@@ -22065,35 +22160,9 @@
   }
  ],
  "rejected": [
+  "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Vietnam---Bien-Hoa/XMLNAME--South-East--Senior--MT-Sales-Supervisor_31167553",
   "https://jobs.msb.com.vn/jobs/mt8-management-trainee-kh%E1%BB%91i-qu%E1%BA%A3n-l%C3%BD-r%E1%BB%A7i-ro-mrrb-6856",
-  "https://tuyendung.ncb-bank.vn/vi/jobs/PB1YMy",
-  "https://tuyendung.ncb-bank.vn/vi/jobs/PW32WP",
-  "https://tuyendung.ncb-bank.vn/vi/jobs/qD2rQP",
-  "https://tuyendung.ncb-bank.vn/vi/jobs/qNk5gy",
-  "https://tuyendung.ncb-bank.vn/vi/jobs/y3kdWy",
-  "https://tuyendung.ncb-bank.vn/vi/jobs/ypdzay",
-  "https://tuyendung.tpb.vn/vi/jobs/R09V7q",
-  "https://tuyendung.tpb.vn/vi/jobs/RVpQ7y",
-  "https://tuyendung.tpb.vn/vi/jobs/RkrBxP",
-  "https://tuyendung.tpb.vn/vi/jobs/qXW2eR",
-  "https://tuyendung.tpb.vn/vi/jobs/qbZMEq",
-  "https://tuyendung.tpb.vn/vi/jobs/qjG0By",
-  "https://tuyendung.tpb.vn/vi/jobs/y3klNy",
-  "https://tuyendung.vietabank.com.vn/vi/jobs/RnKa2q",
   "https://tuyendung.vpbank.com.vn/job/H%E1%BB%93-Ch%C3%AD-Minh-T%E1%BA%ADp-s%E1%BB%B1-KHDN-v%E1%BB%ABa-&-nh%E1%BB%8F-TP_-H%E1%BB%93-Ch%C3%AD-Minh-TA182/1364006466/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-  "https://www.vietnamworks.com/chuong-trinh-ky-su-tap-su-technical-diploma-trainee-1794993071564895367-2132661-jv",
-  "https://www.vietnamworks.com/chuong-trinh-quan-tri-vien-tap-su-management-trainee-2027-marketing-customer-development-commercial-excellence-supply-chain-procurement-finance-people-culture-1795744466887805563-2134972-jv",
-  "https://www.vietnamworks.com/engineer-trainee-fresher-2126423-jv",
-  "https://www.vietnamworks.com/goertek-management-trainee-program-2027-1795084473567799099-2133267-jv",
-  "https://www.vietnamworks.com/industrial-trainee-coffee-operations-full-time-job-1796198612968621996-2137727-jv",
-  "https://www.vietnamworks.com/marketing-trainee-1794281048012739690-2129588-jv",
-  "https://www.vietnamworks.com/marketing-trainee-6-month-contract-1794458673776283842-2130590-jv",
-  "https://www.vietnamworks.com/mechanical-engineer-trainee-kcn-long-hau-2130018-jv",
-  "https://www.vietnamworks.com/project-commercial-trainee-1794544609040301720-2131056-jv",
-  "https://www.vietnamworks.com/sales-trainee-concrete-2126239-jv",
-  "https://www.vietnamworks.com/sales-trainee-nationwide-1796032618274205474-2134261-jv",
-  "https://www.vietnamworks.com/tob-tog-quan-tri-vien-tap-su-bo-phan-kinh-doanh-khach-hang-lon-1795424221895200519-2129438-jv",
-  "https://www.vietnamworks.com/urgent-store-manager-trainee-1796007154307003878-2135360-jv",
   "https://ybox.vn/tuyen-dung/hcm-cong-ty-chuyen-phat-nhanh-j-t-express-tuyen-dung-quan-tri-vien-tap-su-full-time-2026-6b128aadb7a5fa31ce56f401"
  ]
 }
