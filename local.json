@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:02+00:00",
+ "updated": "2026-12-07T12:01+00:00",
  "jobs": [
   {
    "title": "Trưởng Nhóm Kỹ Sư Dữ Liệu",
@@ -64,6 +64,710 @@
       "Được đóng đầy đủ bảo hiểm xã hội, bảo hiểm y tế + bảo hiểm sức khỏe MIC.",
       "Happytime: 15 phút các buổi chiều trong tuần",
       "Môi trường làm việc"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-07"
+  },
+  {
+   "title": "Senior Data Engineer (SQL, Python, AWS)",
+   "company": "Timo",
+   "location": "Ho Chi Minh",
+   "region": "VN",
+   "url": "https://itviec.com/it-jobs/senior-data-engineer-sql-python-aws-timo-3525",
+   "source": "ITviec",
+   "date": "2026-12-07",
+   "logo": "https://itviec.com/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTI4NzkzMywicHVyIjoiYmxvYl9pZCJ9fQ==--c42f54d9d26674f8a00e350a54f4cd5dc0e0cb94/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZml0IjpbMTAwLDEwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--2c09c01614b0eadd76dc50ef69cc03e9b7dc664e/logo.png",
+   "tags": [
+    "Python",
+    "Kafka",
+    "AWS",
+    "SQL",
+    "Git",
+    "Docker"
+   ],
+   "level": [
+    "senior"
+   ],
+   "exp": "3+ năm",
+   "skills": [
+    "SQL",
+    "Python",
+    "AWS",
+    "Data Quality",
+    "Spark",
+    "Kafka",
+    "Flink",
+    "Airflow",
+    "dbt",
+    "Docker",
+    "Git",
+    "Kubernetes"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "We're a digital bank building a modern data lakehouse on AWS with an AI-first engineering mindset.",
+      "You'll own pipelines, data models and data quality end to end, turning raw banking data into a trusted single source of truth for finance, regulatory reporting, marketing and product teams.",
+      "Ingest batch and near-real-time data from multiple sources, and transform it into curated, analytics-ready datasets.",
+      "Own the enterprise dimensional model and domain data marts. Review changes to analytical models.",
+      "Design lakehouse tables (Delta Lake / Iceberg) on AWS, tuned for performance and cost.",
+      "Build data quality checks, monitoring, reconciliation and alerting.",
+      "Contribute to governance, data lifecycle, cataloging and access control for sensitive data.",
+      "Track and optimize AWS platform costs."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "What we need",
+      "5+ years in data engineering, with strong computer science fundamentals.",
+      "Strong SQL and Python.",
+      "Big data processing at TB scale with distributed engines (e.g. Spark).",
+      "Near-real-time processing: CDC and streaming (e.g. Kafka, Debezium, Flink) in production.",
+      "Airflow or a comparable orchestrator in production.",
+      "Dimensional modeling or Data Vault, with dbt or similar.",
+      "Open table formats (Delta Lake, Iceberg, Hudi) and lakehouse design."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Big chance to build Fintech system, large data",
+      "International & English environment",
+      "Apply new Tech-Stack, Technology and more",
+      "Our deliverable is a leading software that is changing the way people do banking. You will be proud of your work and you will share with everybody that you helped to build Timo.",
+      "You’ll be joining a team of experts who are technically savvy, creative, and who share the intention of reinventing banking in Vietnam.",
+      "You work closely with international architects and front-end consultants, product managers, and designers to develop the system.",
+      "You will learn a lot from them.",
+      "Premium health care insurance"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-07"
+  },
+  {
+   "title": "Backend Engineer (Python / Data Processing)",
+   "company": "Beyondsoft Technology (Vietnam) Company Limited",
+   "location": "Ho Chi Minh",
+   "region": "VN",
+   "url": "https://itviec.com/it-jobs/backend-engineer-python-data-processing-beyondsoft-technology-vietnam-company-limited-3230",
+   "source": "ITviec",
+   "date": "2026-12-07",
+   "logo": "https://itviec.com/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTg1NjY1NCwicHVyIjoiYmxvYl9pZCJ9fQ==--55a191c178ab3481124239eee16069143372618f/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZml0IjpbMTAwLDEwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--2c09c01614b0eadd76dc50ef69cc03e9b7dc664e/Image_20250228092845%20-%20Ngoc%20Tram%20Ta.png",
+   "tags": [
+    "Python",
+    "SQL",
+    "Databricks"
+   ],
+   "exp": "3+ năm",
+   "level": [
+    "mid"
+   ],
+   "skills": [
+    "Python",
+    "NoSQL",
+    "Docker",
+    "Kubernetes",
+    "SQL",
+    "Databricks"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Backend engineers oversee the integration of AI models developed by data scientists with various internal and external components, including front-end interfaces, databases, and third-party APIs.",
+      "They are responsible for ensuring seamless data flow, system stability, and performance.",
+      "Candidates must have extensive experience with Python, backend frameworks such as FastAPI, relational and NoSQL databases, asynchronous programming, message queues, containerization technologies…",
+      "Their expertise is vital in building scalable, reliable, and maintainable systems that support AI-driven solutions."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Strong proficiency in Python and hands-on experience in backend development.",
+      "Strong SQL skills, including database querying, data manipulation, and performance optimization.",
+      "Hands-on experience with Databricks and data processing workflows is highly preferred.",
+      "Experience with backend frameworks such as FastAPI, Flask, or Django.",
+      "Solid understanding of relational and NoSQL databases.",
+      "Experience with asynchronous programming and message queue technologies.",
+      "Familiarity with containerization technologies such as Docker and Kubernetes.",
+      "Experience with cloud platforms and CI/CD pipelines."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Remote working option (Working time from 2:00 pm to 11:00 pm)",
+      "Full social insurance (contributions are made on 100% of your agreed salary, starting from day one of your probation period)",
+      "100% salary during probation",
+      "14 days of sick leave",
+      "Annual bonus",
+      "Bao Viet private health care",
+      "Remote working option (Working time from 2:00 pm to 11:00 pm)",
+      "Full social insurance (contributions are made on 100% of your agreed salary, starting from day one of your probation period)"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-07"
+  },
+  {
+   "title": "Chuyên Viên Phát Triển Dữ Liệu Tài Chính - Chứng Khoán",
+   "company": "Công Ty Cổ Phần Đầu Tư Đổi Mới Công Nghệ INTECH",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://www.topcv.vn/viec-lam/chuyen-vien-phat-trien-du-lieu-tai-chinh-chung-khoan/2364406.html",
+   "source": "TopCV",
+   "date": "2026-12-07",
+   "logo": "https://cdn-new.topcv.vn/unsafe/150x/https://static.topcv.vn/company_logos/0t6D3M5Buy8FhPAkl7eeaNQaEUJFusif_1719460233____5976db67726db922fd771c7b063beffb.png",
+   "salary": "15–25 triệu",
+   "exp": "1+ năm",
+   "level": [
+    "junior"
+   ],
+   "skills": [],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Nghiên cứu, thu thập và phân tích dữ liệu về thị trường tài chính, chứng khoán, ngân hàng,… Kiểm tra, đối chiếu và đảm bảo tính chính xác, đầy đủ, kịp thời của dữ liệu, thông tin trước khi đưa vào hệ…",
+      "Xây dựng, cập nhật và phát triển hệ thống dữ liệu chứng khoán trên website và ứng dụng Người Quan Sát.",
+      "Phối hợp với các bộ phận Biên tập, Sản phẩm, Công nghệ để phát triển các sản phẩm nội dung và dữ liệu phù hợp.",
+      "Thực hiện các công việc khác theo sự phân công của quản lý."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Có kiến thức và hiểu biết về thị trường chứng khoán, tài chính – doanh nghiệp; ưu tiên ứng viên có nền tảng về tài chính – ngân hàng, kinh tế hoặc các lĩnh vực liên quan.",
+      "Có khả năng đọc hiểu, tổng hợp, phân tích và xử lý dữ liệu tốt.",
+      "Có tư duy logic, khả năng phát hiện vấn đề và khai thác dữ liệu để hình thành các góc nhìn, nội dung có giá trị.",
+      "Có khả năng tìm kiếm, kiểm chứng và đối chiếu thông tin từ nhiều nguồn.",
+      "Thành thạo sử dụng các công cụ phân tích và xử lý dữ liệu.",
+      "Có tinh thần chủ động, cầu tiến, trách nhiệm và chịu được áp lực công việc.",
+      "Có khả năng làm việc độc lập và phối hợp nhóm hiệu quả."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Thu nhập: 15 – 25 triệu đồng/tháng, tùy theo năng lực và kinh nghiệm.",
+      "Được tham gia BHXH, BHYT, BHTN theo quy định của pháp luật.",
+      "Thưởng tháng 13, thưởng các dịp lễ, Tết, sinh nhật và các chế độ phúc lợi khác theo chính sách của Công ty.",
+      "Được làm việc trong môi trường trẻ trung, năng động, gắn với lĩnh vực tài chính, chứng khoán và truyền thông.",
+      "Có cơ hội phát triển chuyên môn trong lĩnh vực nghiên cứu dữ liệu, phân tích thị trường và phát triển nội dung tài chính.",
+      "Được tham gia xây dựng và phát triển các sản phẩm dữ liệu, nội dung trên hệ sinh thái Người Quan Sát.",
+      "Cơ hội phát triển nghề nghiệp và nâng cao thu nhập theo năng lực.",
+      "Thu nhập: 15 – 25 triệu đồng/tháng, tùy theo năng lực và kinh nghiệm."
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-07"
+  },
+  {
+   "title": "Nhân Viên Master Data",
+   "company": "Công ty TNHH Tổng công ty Công nghệ & Giải pháp CMC",
+   "location": "Hồ Chí Minh (mới)",
+   "region": "VN",
+   "url": "https://www.topcv.vn/viec-lam/nhan-vien-master-data/2373758.html",
+   "source": "TopCV",
+   "date": "2026-12-07",
+   "logo": "https://cdn-new.topcv.vn/unsafe/150x/https://static.topcv.vn/company_logos/W5VBpNhKUFG9wbumupC3HFpCggtoTh9V_1657787825____79d856f16bfc01fa82aad2d0536fcb53.jpg",
+   "salary": "Thỏa thuận",
+   "exp": "1+ năm",
+   "level": [
+    "junior"
+   ],
+   "skills": [
+    "Excel",
+    "Tiếng Anh"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Nhâp các đặc tính, trường dữ liệu đầu vào về khách hàng theo biểu mẫu (template).",
+      "Nhâp các đặc tính, trường dữ liệu đầu vào về sản phẩm, vật tư theo biểu mẫu (template).",
+      "Nhâp các đặc tính, trường dữ liệu đầu vào về tài sản, công cụ dụng cụ theo biểu mẫu (template)",
+      "Nhâp các đặc tính, trường dữ liệu đầu vào về kho theo biểu mẫu (template)",
+      "Phối hợp với các bộ phận liên quan để thu thập và nhập thông tin theo qui trình đã qui định.",
+      "Xuất báo cáo data, tổng hợp thông tin và báo cáo cho cấp quản lý thông qua Chart, Report, PivotTable.",
+      "Phân tích cơ bản nhu cầu kinh doanh",
+      "Hiểu và tuân thủ các hoạt động liên quan đến quy trình kinh doanh"
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Bằng cấp",
+      "Tốt nghiệp cao đẳng, đại học chuyên ngành kinh tế hoặc CNTT.",
+      "Kiến thức",
+      "Hiểu về qui trình cung ứng (Supply chain) ( Mua hàng -> Nhập kho vật tư -> xuất kho sản xuất -> nhập kho thành phẩm -> xuất kho bán -> vận chuyển -> sản phảm đến khách hàng)",
+      "Từ 01 năm kinh nghiệm liên quan đến nhập dữ liệu lên hệ thống SAP hoặc Oracle",
+      "Ưu tiên ứng viên có kinh nghiệm với hệ thống DMS",
+      "Kỹ năng",
+      "Thành thạo: Thành thạo Word, Excel (Biểu đồ, Báo cáo, Pivot, …). Windows Office 365."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Lương tháng thỏa thuận theo năng lực ứng viên",
+      "Gói phúc lợi tiền mặt hơn 9 triệu/năm vào các dịp Lễ, Tết, Sinh nhật Tập đoàn...",
+      "Xét tăng lương theo năng lực và kết quả công việc định kỳ 1 lần/năm. Hoặc tăng lương đột xuất theo hiệu quả công việc.",
+      "Đóng BHXH đầy đủ và BH sức khỏe CMC Care ngay khi ký Hợp đồng chính thức",
+      "Nghỉ phép: 12 ngày/ năm + 1 ngày nghỉ hưởng lương vào dịp sinh nhật bản thân",
+      "Được tham gia các chương trình đào tạo chuyên môn, nghiệp vụ từ cơ bản đến nâng cao. Tài trợ 100% chi phí tham gia các khóa học, thi chứng chỉ CNTT Quốc tế",
+      "Được trang bị laptop/thiết bị công nghệ trong quá trình làm việc",
+      "Môi trường trẻ, năng động và chuyên nghiệp"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-07"
+  },
+  {
+   "title": "Trưởng Nhóm Data Engineer (Snowflake - EN)",
+   "company": "Công ty Cổ phần Công nghệ Phần mềm Tinh Vân",
+   "location": "Hà Nội & Hồ Chí Minh (mới)",
+   "region": "VN",
+   "url": "https://www.topcv.vn/viec-lam/truong-nhom-data-engineer-snowflake-en/2373594.html",
+   "source": "TopCV",
+   "date": "2026-12-07",
+   "logo": "https://cdn-new.topcv.vn/unsafe/150x/https://static.topcv.vn/company_logos/ygaLy67KzPxBkw56VJq79CwQ9nfs1xHF_1704161676____2c3bfe6002462cf5f7dcd65186e1e354.png",
+   "salary": "Đến 40 triệu",
+   "level": [
+    "lead"
+   ],
+   "exp": "2+ năm",
+   "skills": [
+    "Snowflake",
+    "Tiếng Anh",
+    "Data Warehouse",
+    "SQL",
+    "AWS",
+    "Azure",
+    "GCP",
+    "ETL"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Tham gia phát triển, vận hành và tối ưu hệ thống dữ liệu trên nền tảng Snowflake.",
+      "Thiết kế, quản lý và tối ưu Virtual Warehouse, đảm bảo hiệu năng và chi phí vận hành.",
+      "Phân tích Query Profile, xác định nguyên nhân truy vấn chậm và đưa ra phương án tối ưu.",
+      "Làm việc với cơ chế Micro-partition, Partition Pruning và các tính năng tối ưu hiệu năng của Snowflake.",
+      "Quản lý phân quyền trên Snowflake: Role, Grant, Access Control.",
+      "Phối hợp với các team Data/BI/Backend để xử lý các yêu cầu liên quan đến dữ liệu.",
+      "Địa điểm làm việc: Hà Nội và Hồ Chí Minh"
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Có từ 2 năm kinh nghiệm làm việc thực tế với Snowflake.",
+      "Tiếng Anh giao tiếp thành thạo",
+      "Hiểu rõ kiến trúc Snowflake, đặc biệt mô hình tách biệt Storage và Compute.",
+      "Có kinh nghiệm thực tế trong việc:",
+      "Vận hành và cấu hình Virtual Warehouse.",
+      "Đọc và phân tích Query Profile để tối ưu query.",
+      "Hiểu cơ chế Micro-partition và Partition Pruning.",
+      "Cấu hình và quản lý Role, Grant, quyền truy cập dữ liệu."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Mức lương thỏa thuận theo năng lực lên tới 40.000.000đồng/tháng",
+      "Thưởng dự án lên tới 14.5 tháng lương/ năm",
+      "Review lương hàng năm hoặc đột xuất",
+      "Thưởng tất cả các ngày lễ theo quy định chung từng năm",
+      "Chế độ chăm sóc phụ nữ: thưởng lễ 20/10 – 8/3, gói thưởng sinh sản của riêng công ty",
+      "Các hoạt động xây dựng nhóm bao gồm các chuyến đi công ty hàng năm, các bữa tiệc và các phúc lợi nhân sự hấp dẫn khác.",
+      "Môi trường làm việc hỗ trợ, vui vẻ và linh hoạt, coi trọng sự đổi mới, sáng tạo và những ý tưởng mới.",
+      "Được hưởng các chế độ BHXH, BHYT và các quyền lợi khác theo luật lao động và Gói bảo hiểm sức khỏe tăng cường 24/7 với tổng mệnh giá bảo vệ lên tới 100 triệu đồng/năm"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-07"
+  },
+  {
+   "title": "Trưởng Nhóm Kiểm Thử (Data Tester)",
+   "company": "Công ty Cổ phần Công nghệ Phần mềm Tinh Vân",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://www.topcv.vn/viec-lam/truong-nhom-kiem-thu-data-tester/2373579.html",
+   "source": "TopCV",
+   "date": "2026-12-07",
+   "logo": "https://cdn-new.topcv.vn/unsafe/150x/https://static.topcv.vn/company_logos/ygaLy67KzPxBkw56VJq79CwQ9nfs1xHF_1704161676____2c3bfe6002462cf5f7dcd65186e1e354.png",
+   "salary": "20–26 triệu",
+   "exp": "3+ năm",
+   "level": [
+    "lead"
+   ],
+   "skills": [
+    "ETL",
+    "SQL",
+    "Talend",
+    "Informatica",
+    "Excel",
+    "Tiếng Anh"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Kiểm tra tính chính xác và nhất quán của dữ liệu giữa các hệ thống (ETL testing, Data Migration, Data Validation).",
+      "Viết và thực thi test case/test script để kiểm tra dữ liệu đầu vào/ra từ hệ thống hoặc cơ sở dữ liệu.",
+      "Kiểm tra quá trình trích xuất, biến đổi và tải dữ liệu (ETL).",
+      "Sử dụng các công cụ kiểm thử dữ liệu như SQL, Talend, Informatica, Apache Nifi, Excel, v.v.",
+      "Tạo và quản lý dữ liệu kiểm thử.",
+      "Phối hợp với nhóm phát triển, BA và QA để đảm bảo dữ liệu được xử lý đúng."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Tốt nghiệp Đại học, có ít nhất 3 năm kinh nghiệm Manual Testing",
+      "Có khả năng phân tích yêu cầu, xây dựng Test Strategy, Test Plan, Test Scenario, Test Case và Test Data",
+      "Thực hiện Functional Testing, SIT, Regression Testing và hỗ trợ người dùng thực hiện UAT.",
+      "Quản lý, phân loại lỗi, phối hợp với Developer xử lý lỗi và báo cáo tiến độ kiểm thử bằng tiếng Anh/Việt.",
+      "Ưu tiên ứng viên có kinh nghiệm Bank, SQL, Automation Testing"
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Mức lương cạnh tranh + Thưởng dự án, thưởng Tết và các dịp lễ…",
+      "Xét tăng lương hàng năm",
+      "Phép năm tối thiểu 12 ngày theo Quy định của Pháp luật hiện hành",
+      "Được tham gia bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp theo Quy định của Pháp luật hiện hành",
+      "Bảo hiểm chăm sóc sức khỏe Tinhvan Care",
+      "Được tham gia các Câu lạc bộ của Công ty: CLB Bóng đá, các CLB Cầu Lông…..",
+      "Được tham gia các hoạt động tập thể sôi động của công ty: Nghỉ mát hàng năm,",
+      "Teambuilding hàng quý, Sinh nhật công ty, Gala cuối năm…."
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-07"
+  },
+  {
+   "title": "Chuyên Gia Dữ Liệu (SQL/PYTHON/DATABRICKS)",
+   "company": "CÔNG TY CỔ PHẦN DỊCH  VỤ CÔNG NGHỆ TIN HỌC HPT",
+   "location": "Hồ Chí Minh (mới)",
+   "region": "VN",
+   "url": "https://www.topcv.vn/viec-lam/chuyen-gia-du-lieu-sql-python-databricks/2373456.html",
+   "source": "TopCV",
+   "date": "2026-12-07",
+   "logo": "https://cdn-new.topcv.vn/unsafe/150x/https://static.topcv.vn/company_logos/OjeVA7S0ZlE1E2V6JCyBt7aTLnAo24Yf_1686366106____aef8984a6cc2f94491d95a807a6fd114.jpg",
+   "salary": "Thỏa thuận",
+   "level": [
+    "senior"
+   ],
+   "exp": "3+ năm",
+   "skills": [
+    "SQL",
+    "Python",
+    "Databricks",
+    "ETL",
+    "Data Modeling",
+    "Data Quality",
+    "Git"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Thiết kế, phát triển, vận hành và tối ưu hóa các hệ thống xử lý dữ liệu, ETL/ELT Data Pipelines.",
+      "Thực hiện thu thập, tích hợp và xử lý dữ liệu (Data Ingestion) từ nhiều nguồn khác nhau.",
+      "Phát triển các giải pháp dữ liệu trên nền tảng Databricks, Data Lake hoặc Cloud Data Platform.",
+      "Tham gia thiết kế mô hình dữ liệu (Data Modeling), đảm bảo chất lượng, tính nhất quán và hiệu suất xử lý dữ liệu.",
+      "Phân tích, xử lý các vấn đề phát sinh và hỗ trợ vận hành hệ thống Production.",
+      "Phối hợp với các nhóm dự án trong môi trường Agile để triển khai các giải pháp dữ liệu."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Có tối thiểu 03 năm kinh nghiệm ở vị trí Data Engineer hoặc các vị trí tương đương.",
+      "Thành thạo SQL và Python.",
+      "Có kinh nghiệm thực tế xây dựng, phát triển và duy trì ETL/ELT Data Pipelines, Data Ingestion.",
+      "Có kinh nghiệm làm việc với Databricks, Data Lake hoặc các nền tảng dữ liệu trên Cloud.",
+      "Có kiến thức tốt về Data Modeling, Data Quality và Performance Optimization.",
+      "Có khả năng phân tích, giải quyết vấn đề và hỗ trợ vận hành hệ thống.",
+      "Có tinh thần trách nhiệm, chủ động trong công việc và kỹ năng giao tiếp tốt.",
+      "Có kinh nghiệm làm việc trong môi trường Agile."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Bảo hiểm xã hội, Bảo hiểm y tế",
+      "Nhân viên được hưởng lương tháng 13 và thưởng các dịp lễ, Tết - theo chính sách công ty từng năm",
+      "Tăng lương định kỳ: Review lương dựa trên năng lực và kết quả công việc hàng năm",
+      "Đánh giá minh bạch, công bằng",
+      "Trang bị hiện đại: Laptop làm việc tiên tiến, hỗ trợ công cụ đầy đủ",
+      "Bảo hiểm xã hội, Bảo hiểm y tế",
+      "Nhân viên được hưởng lương tháng 13 và thưởng các dịp lễ, Tết - theo chính sách công ty từng năm",
+      "Tăng lương định kỳ: Review lương dựa trên năng lực và kết quả công việc hàng năm"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-07"
+  },
+  {
+   "title": "Technical Data (SQL, Data Mapping)",
+   "company": "CÔNG TY CỔ PHẦN DỊCH  VỤ CÔNG NGHỆ TIN HỌC HPT",
+   "location": "Hồ Chí Minh (mới)",
+   "region": "VN",
+   "url": "https://www.topcv.vn/viec-lam/technical-data-sql-data-mapping/2373468.html",
+   "source": "TopCV",
+   "date": "2026-12-07",
+   "logo": "https://cdn-new.topcv.vn/unsafe/150x/https://static.topcv.vn/company_logos/OjeVA7S0ZlE1E2V6JCyBt7aTLnAo24Yf_1686366106____aef8984a6cc2f94491d95a807a6fd114.jpg",
+   "salary": "Thỏa thuận",
+   "exp": "3+ năm",
+   "level": [
+    "mid"
+   ],
+   "skills": [
+    "SQL",
+    "Data Quality"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Thu thập, phân tích và chuyển đổi yêu cầu nghiệp vụ thành các yêu cầu dữ liệu và tài liệu đặc tả kỹ thuật.",
+      "Sử dụng SQL để thực hiện phân tích, khảo sát và đánh giá dữ liệu (Data Profiling).",
+      "Thực hiện Data Mapping, Data Reconciliation và Source-to-Target Mapping.",
+      "Phân tích luồng dữ liệu xuyên suốt hệ thống (End-to-End Data Flow), xác định các vấn đề liên quan đến chất lượng và tính nhất quán của dữ liệu.",
+      "Thực hiện phân tích nguyên nhân gốc rễ (Root Cause Analysis) đối với các vấn đề dữ liệu.",
+      "Phối hợp với Business, Data Engineering và Data Quality Teams trong quá trình triển khai giải pháp.",
+      "Trao đổi với các bên liên quan nhằm đảm bảo giải pháp dữ liệu đáp ứng yêu cầu nghiệp vụ và kỹ thuật."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Có tối thiểu 03 năm kinh nghiệm ở vị trí Technical Data Analyst, Technical Business Analyst, Business Analyst hoặc các vị trí liên quan đến triển khai giải pháp dữ liệu.",
+      "Thành thạo SQL, có khả năng truy vấn và phân tích dữ liệu.",
+      "Có kinh nghiệm thực hiện Data Profiling, Data Mapping, Data Reconciliation và Root Cause Analysis.",
+      "Có kinh nghiệm phân tích yêu cầu nghiệp vụ, xây dựng yêu cầu dữ liệu và tài liệu đặc tả kỹ thuật.",
+      "Hiểu rõ Source-to-Target Mapping, Data Quality và End-to-End Data Flow.",
+      "Có kỹ năng phân tích, giải quyết vấn đề và quản lý các bên liên quan (Stakeholder Management).",
+      "Có kỹ năng giao tiếp tốt, chủ động và trách nhiệm trong công việc.",
+      "Có kinh nghiệm làm việc trong môi trường Agile."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Bảo hiểm xã hội, Bảo hiểm y tế",
+      "Nhân viên được hưởng lương tháng 13 và thưởng các dịp lễ, Tết - theo chính sách công ty từng năm",
+      "Tăng lương định kỳ: Review lương dựa trên năng lực và kết quả công việc hàng năm",
+      "Đánh giá minh bạch, công bằng",
+      "Trang bị hiện đại: Laptop làm việc tiên tiến, hỗ trợ công cụ đầy đủ",
+      "Bảo hiểm xã hội, Bảo hiểm y tế",
+      "Nhân viên được hưởng lương tháng 13 và thưởng các dịp lễ, Tết - theo chính sách công ty từng năm",
+      "Tăng lương định kỳ: Review lương dựa trên năng lực và kết quả công việc hàng năm"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-07"
+  },
+  {
+   "title": "Data Engineer Senior",
+   "company": "Công Ty Cổ Phần Công Nghệ Insgame",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://jobsgo.vn/viec-lam/data-engineer-senior-30020412463.html#rc=job_list__item",
+   "source": "JobsGo",
+   "date": "2026-12-07",
+   "logo": "https://media.jobsgo.vn/media/img/employer/244580-200x200.jpg?v=1784605364",
+   "salary": "25–35 triệu",
+   "level": [
+    "senior"
+   ],
+   "exp": "2+ năm",
+   "skills": [
+    "Data Warehouse",
+    "ETL",
+    "Data Quality",
+    "Tiếng Anh",
+    "Data Modeling"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Quản lý, dẫn dắt và xây dựng đội ngũ Data Engineer, phân công công việc và định hướng phát triển chuyên môn cho các thành viên trong team.",
+      "Thiết kế, xây dựng và tối ưu hóa hệ thống data pipelines, data warehouse và data lake để thu thập, xử lý và lưu trữ dữ liệu lớn (Big Data).",
+      "Trực tiếp tham gia phát triển (hands-on) các giải pháp ETL/ELT phức tạp, đảm bảo tính toàn vẹn, bảo mật và chất lượng dữ liệu.",
+      "Tham gia các hoạt động Presale: phân tích yêu cầu khách hàng, ước lượng nỗ lực (estimate effort), đề xuất kiến trúc giải pháp dữ liệu và xây dựng tài liệu kỹ thuật.",
+      "Trực tiếp làm việc, phỏng vấn và trao đổi với khách hàng nước ngoài bằng tiếng Anh để làm rõ yêu cầu, tư vấn giải pháp và đề xuất phương án công nghệ tối ưu.",
+      "Thiết kế mô hình dữ liệu (Data Modeling) tối ưu phục vụ nhu cầu phân tích, báo cáo dữ liệu (BI/Analytics) của doanh nghiệp.",
+      "Theo dõi, giám sát và tối ưu hóa hiệu năng hệ thống dữ liệu, xử lý kịp thời các sự cố kỹ thuật (troubleshooting) phát sinh trong vận hành.",
+      "Nghiên cứu, thử nghiệm và áp dụng các công nghệ mới về Big Data, Cloud Data Platform và các công cụ AI vào quy trình làm việc của team."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Chuyên môn:",
+      "Đã từng thiết kế kiến trúc dữ liệu/data model của hệ thống hoặc đã có kinh nghiệm giải quyết những bài toán tối ưu phức tạp.",
+      "Có khả năng xây dựng 1 giải pháp dữ liệu toàn chỉnh end-to-end (Ví dụ, tích hợp Adjut, a 3rd-party data source) đảm bảo Scalability, Stability, Flexibility, Auditability.",
+      "Có tư duy user-centric và đánh giá được kết quả đầu ra của Analytics web development và Data Orchestration.",
+      "Điểm cộng nếu đã làm việc với Analytics Platform.",
+      "Con người:",
+      "Tư duy hệ thống, user-centric",
+      "Tỉ mỉ, cẩn thận, luôn tính toán được tối đa các rủi ro."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Thưởng mốc thành tựu game, thưởng lễ tết, chia sẻ lợi nhuận… mức thu nhập hàng năm dao động từ 14-16 tháng lương.",
+      "Cơ hội giải quyết các nhiệm vụ đa dạng và có tính thách thức cao.",
+      "Môi trường làm việc rất cởi mở, thân thiện.",
+      "Mức lương cạnh tranh, điều chỉnh hàng năm.",
+      "Trang bị công cụ làm việc hiện đại, đáp ứng đầy đủ cho các yêu cầu công việc.",
+      "Thưởng cho các ngày nghỉ lễ, tết, quà sinh nhật.",
+      "Du lịch cùng công ty, Khám sức khỏe định kỳ hàng năm, Teambuilding hàng quý…",
+      "Quỹ học tập và phát triển Intalent hàng năm, quỹ chăm sóc sức khoẻ Incare ( gym, bơi lội, bảo hiểm sức khoẻ…)"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-07"
+  },
+  {
+   "title": "Chuyên Viên Hiệu Quả Marketing & Phân Tích Dữ Liệu - Lương Upto 22 Triệu, Nghỉ Thứ 7 Chủ Nhật",
+   "company": "Công Ty TNHH Dcorp Toàn Cầu",
+   "location": "Hồ Chí Minh",
+   "region": "VN",
+   "url": "https://jobsgo.vn/viec-lam/chuyen-vien-hieu-qua-marketing-phan-tich-du-lieu-luong-upto-22-trieu-nghi-thu-7-chu-nhat-30018294139.html#rc=job_list__item",
+   "source": "JobsGo",
+   "date": "2026-12-07",
+   "logo": "https://media.jobsgo.vn/media/img/employer/64056-200x200.jpg?v=1754554036",
+   "salary": "15–20 triệu",
+   "exp": "3+ năm",
+   "level": [
+    "mid"
+   ],
+   "skills": [
+    "Google Analytics",
+    "A/B Testing",
+    "Excel",
+    "Google Sheets",
+    "Looker",
+    "Tiếng Anh",
+    "Power BI",
+    "SQL"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Lập kế hoạch, triển khai và tối ưu campaign trên Meta, Google, TikTok, Zalo: ngân sách, bidding, audience, và creative.",
+      "Theo dõi pacing hàng ngày so với target doanh thu/CIR; điều chuyển ngân sách theo performance thực tế.",
+      "Sáng kiến giúp cải thiện hiệu quả Marketing, tối ưu quy trình và thúc đẩy tăng trưởng kinh doanh.",
+      "Chịu trách nhiệm tracking conversion trên GA4 và các nền tảng ads (Google Ads import, Meta Conversions API).",
+      "Duy trì 1 nguồn số liệu thống nhất cho spend/revenue/CIR; review hàng tuần, cảnh báo sớm khi lệch kế hoạch.",
+      "Phân tích funnel và A/B test để tìm và xử lý điểm nghẽn conversion.",
+      "Chuyển dữ liệu performance thành input cụ thể cho Content, Video, KOC hook/format/audience nào hiệu quả, vì sao. Phát hiện vấn đề conversion của E-commerce/Website, báo đúng người phụ trách.",
+      "Chủ động đề xuất hypothesis và test, không chỉ chờ brief; dùng automation để giảm thời gian báo cáo thủ công."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Tối thiểu 3-4 năm kinh nghiệm thực chiến trong việc chạy Paid Media (Meta, Google, TikTok Ads).",
+      "Am hiểu sâu sắc về GA4 và conversion tracking (CAPI, 1st-party data, attribution).",
+      "Thành thạo Excel, Google Sheets và Looker Studio, có khả năng xây dựng và duy trì các mô hình theo dõi ngân sách và hiệu quả quảng cáo.",
+      "Tư duy phân tích sắc bén, khả năng tự đối chiếu số liệu từ nhiều nguồn độc lập và phát hiện sai lệch.",
+      "Khả năng chuyển đổi dữ liệu thành các hành động hoặc thử nghiệm cụ thể, không chỉ dừng lại ở việc báo cáo số liệu.",
+      "Trình độ tiếng Anh đủ dùng cho công việc báo cáo và cập nhật dữ liệu.",
+      "Ưu tiên: Power BI, SQL, Make, n8n hoặc các công cụ Automation tương tự.",
+      "Ưu tiên: Có kinh nghiệm vận hành Shopee, TikTok Shop và D2C E-commerce."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Thời gian làm việc: Thứ 2 - Thứ 6 (09h - 18h).",
+      "Môi trường làm việc năng động, chuyên nghiệp với cơ hội phát triển sự nghiệp trong ngành D2C Ecommerce.",
+      "Tham gia đầy đủ các chế độ BHXH, BHYT, BHTN theo quy định của pháp luật.",
+      "Hưởng lương tháng 13 và các khoản thưởng lễ, Tết hấp dẫn theo kết quả kinh doanh của công ty.",
+      "Cơ hội làm việc với các chuyên gia trong lĩnh vực Retail, FMCG, Beauty/Fragrance.",
+      "Tham gia các hoạt động team building, sự kiện gắn kết định kỳ cùng đội ngũ trẻ trung.",
+      "Thời gian làm việc: Thứ 2 - Thứ 6 (09h - 18h).",
+      "Môi trường làm việc năng động"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-07"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Công Ty Cổ Phần Data Impact",
+   "location": "",
+   "region": "VN",
+   "url": "https://vieclam24h.vn/it-phan-mem/data-analyst-c8p210000160id201014196.html",
+   "source": "Vieclam24h",
+   "date": "2026-12-07",
+   "logo": "https://cdn1.vieclam24h.vn/images/default/2026/03/30/img-1774840303574_177484025424.png?v=220513",
+   "salary": "15–25 triệu",
+   "exp": "3+ năm",
+   "level": [
+    "mid"
+   ],
+   "skills": [
+    "SQL",
+    "Data Quality",
+    "Thống kê",
+    "Power BI",
+    "Tableau",
+    "Tiếng Anh",
+    "Python"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Thu thập, tổng hợp và làm sạch dữ liệu từ nhiều nguồn khác nhau để phục vụ phân tích.",
+      "Áp dụng tư duy business-first: lấy nghiệp vụ làm trọng tâm để thấu hiểu mục tiêu và bài toán kinh doanh trước khi phân tích dữ liệu.",
+      "Xây dựng, duy trì và tối ưu dashboard, report và các tài liệu theo dõi KPI.",
+      "Viết truy vấn SQL để khai thác dữ liệu từ database và phục vụ báo cáo phân tích.",
+      "Diễn giải kết quả phân tích thành insight rõ ràng, có tính ứng dụng cho business.",
+      "Phối hợp với khách hàng, PM, BA, DE và các team liên quan để làm rõ và thống nhất yêu cầu của người dùng, sau đó thể hiện yêu cầu của khách hàng lên các giao diện một cách trực quan, tối ưu và linh…",
+      "Kiểm tra chất lượng dữ liệu đầu vào, phát hiện sai lệch và đề xuất cách cải thiện chất lượng dữ liệu.",
+      "Ứng dụng AI vào công việc để tối ưu hiệu suất, tự động hóa quy trình và nâng cao chất lượng xử lý các tác vụ từ cơ bản đến chuyên sâu."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Tốt nghiệp đại học trở lên các ngành liên quan như Kinh tế, Toán, Thống kê, CNTT, Hệ thống thông tin hoặc tương đương.",
+      "Tối thiểu 2 năm kinh nghiệm ở vị trí Data Analyst, Business Analyst hoặc vai trò tương đương.",
+      "Thành thạo SQL; có khả năng viết truy vấn phục vụ phân tích và kiểm tra dữ liệu.",
+      "Có kinh nghiệm sử dụng ít nhất một công cụ BI như Power BI, Tableau,…",
+      "Khả năng đọc hiểu dữ liệu, tư duy logic tốt và chú ý đến chi tiết.",
+      "Kỹ năng giao tiếp tốt, có thể chuyển đổi yêu cầu business thành phân tích rõ ràng.",
+      "Tiếng Anh tương đương 6.5 IELTS trở lên hoặc tương đương. Tự tin giao tiếp.",
+      "Ưu tiên:"
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Mức lương cạnh tranh, review lương và thăng chức 2 lần/năm; tổng thu nhập lên đến 13 tháng lương/năm.",
+      "Thời gian làm việc linh hoạt (Thứ 2 - Thứ 6, flexible check-in); hybrid, có thể remote 1 ngày/tuần.",
+      "Nghỉ phép đặc biệt dành cho nữ: 1 ngày/tháng.",
+      "Đầy đủ BHXH, BHYT, BHTN theo quy định; khám sức khỏe định kỳ hàng năm tại các bệnh viện uy tín.",
+      "Cơ hội onsite tại Nhật Bản; tham gia các dự án đa dạng với khách hàng lớn từ Nhật Bản.",
+      "Hỗ trợ chi phí học tập trên Udemy, Coursera; đào tạo nội bộ về chuyên môn, ngoại ngữ và kỹ năng mềm.",
+      "Thưởng nóng và hỗ trợ lệ phí khi đạt chứng chỉ IT.",
+      "Lộ trình phát triển rõ ràng, có mentor đồng hành; cơ hội thăng tiến và tăng thu nhập cho nhân sự gắn bó lâu dài."
      ]
     ]
    ],
@@ -599,7 +1303,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   {
    "title": "Remote - Technical Manager - Data & AI",
@@ -660,7 +1364,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   {
    "title": "Trainee - Data Analytics",
@@ -897,10 +1601,10 @@
    "tags": [
     "Data Engineer",
     "CRM",
-    "NetSuite",
     "ERP",
     "Data Warehousing",
-    "Business Intelligence"
+    "Business Intelligence",
+    "NetSuite"
    ],
    "level": [
     "senior",
@@ -1344,7 +2048,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   {
    "title": "Data Analyst (Chuyên Viên Phân Tích Dữ Liệu)",
@@ -1878,7 +2582,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   {
    "title": "Data Engineer",
@@ -2661,7 +3365,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   {
    "title": "Intern Digital Marketing - Big Data Agency",
@@ -2717,7 +3421,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   {
    "title": "Chuyên Viên Phân Tích Dữ Liệu Social Listening",
@@ -2781,7 +3485,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   {
    "title": "Engineering Manager (IDM/ Integrated Data Mart Project)",
@@ -4144,7 +4848,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   {
    "title": "Middle to Senior Data Analyst (SaaS, US product)",
@@ -4356,7 +5060,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   {
    "title": "Data Engineer (Onsite) - Thu Nhập Upto 27 Triệu",
@@ -4421,7 +5125,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   {
    "title": "Business Data & Process Transformation (Quản Lý Chuyển Đổi Dữ Liệu Và Quy Trình Kinh Doanh)",
@@ -5191,7 +5895,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   {
    "title": "Customer Data Intern",
@@ -5311,7 +6015,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   {
    "title": "Chuyên Viên Cao Cấp Khách Hàng Cá Nhân - (Có Sẵn Book & Data – Hà Nội 306 Tây Sơn)",
@@ -5335,7 +6039,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   {
    "title": "Chuyên Viên Quản Lý Khách Hàng (KHCN/KHƯT) – Có Sẵn Book & Data – Hà Nội (306 Tây Sơn)",
@@ -5356,7 +6060,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   {
    "title": "Software Architect (Cloud, Data Engineering)",
@@ -6289,7 +6993,8 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07",
+   "location": ""
   },
   {
    "title": "Data Engineer",
@@ -7026,7 +7731,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   {
    "title": "Data Engineer",
@@ -7093,7 +7798,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   {
    "title": "Head of Data (Data Engineer/AI/ML)",
@@ -7681,7 +8386,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   {
    "title": "Chuyên Viên Cao Cấp Khách Hàng Cá Nhân - (Có Sẵn Book & Data – Hà Nội 306 Tây Sơn)",
@@ -7705,7 +8410,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   {
    "title": "Nhân Viên Tổng Đài Nhắc Hẹn - Data Ngân Hàng",
@@ -7971,7 +8676,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   {
    "title": "Data Analyst - Middle",
@@ -8046,7 +8751,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   {
    "title": "Data Analyst (SQL, PowerBI, Looker)",
@@ -8266,11 +8971,11 @@
    "logo": "https://itviec.com/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTc2NDk1MCwicHVyIjoiYmxvYl9pZCJ9fQ==--4c8de5768592e11fd27c3c38e48b796644c1da1f/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZml0IjpbMTAwLDEwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--2c09c01614b0eadd76dc50ef69cc03e9b7dc664e/Logo-min.png",
    "tags": [
     "PostgreSql",
+    "Redis",
+    "C#",
     "Kafka",
     ".NET",
-    "ELK",
-    "Redis",
-    "C#"
+    "ELK"
    ],
    "level": [
     "senior"
@@ -9288,8 +9993,8 @@
     "Data Privacy / Compliance",
     "Data Lineage",
     "Data Catalog",
-    "IT Governance",
-    "Governance, Risk & Compliance"
+    "Governance, Risk & Compliance",
+    "IT Governance"
    ],
    "exp": "0–1 năm",
    "level": [
@@ -11573,7 +12278,8 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07",
+   "location": ""
   },
   {
    "title": "Senior Data Scientist",
@@ -11967,7 +12673,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   {
    "title": "Chuyên Viên Quản Lý Khách Hàng (KHCN/KHƯT) – Có Sẵn Book & Data – Hà Nội (306 Tây Sơn)",
@@ -12020,7 +12726,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07"
   },
   {
    "title": "Nhân Viên Đối Chiếu Số Liệu (Data Central)",
@@ -12324,9 +13030,9 @@
    "logo": "https://itviec.com/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NjY2NDkwOSwicHVyIjoiYmxvYl9pZCJ9fQ==--ddbe61279547bfa37eb6c2f8aa6ec51c62d37409/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGciLCJyZXNpemVfdG9fZml0IjpbMTAwLDEwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--38cf628da18014271cd7a04458be413e21f554ca/GFT%20avatar.jpg",
    "tags": [
     "SQL",
+    "AWS",
     "Python",
-    "Tableau",
-    "AWS"
+    "Tableau"
    ],
    "level": [
     "senior"
@@ -13526,7 +14232,8 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-07",
+   "location": ""
   },
   {
    "title": "Senior Data Security - Data Division",
