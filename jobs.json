@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:13+00:00",
+ "updated": "2026-12-10T22:30+00:00",
  "jobs": [
   {
    "title": "CVCC/Chuyên Gia - Phòng Quản Trị Và Khai Thác Dữ Liệu - Khối Công Nghệ",
@@ -52,6 +52,214 @@
       "Nghỉ Lễ, Tết đầy đủ theo quy định của Nhà nước.",
       "Thường xuyên tham gia các chương trình đào tạo nâng cao chuyên môn, nghiệp vụ và kỹ năng cùng đội ngũ giảng viên giàu kinh nghiệm.",
       "Nhận thưởng sinh nhật CBNV, sinh nhật Ngân hàng cùng nhiều chương trình phúc lợi khác."
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-10"
+  },
+  {
+   "title": "Kỹ Sư Dữ Liệu (DE)",
+   "company": "Tập đoàn Bưu chính Viễn thông Việt Nam (VNPT)",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://www.vietnamworks.com/ky-su-du-lieu-de-1794205592977688070-2129102-jv",
+   "source": "VietnamWorks",
+   "date": "2026-12-10",
+   "logo": "https://images.vietnamworks.com/pictureofcompany/64/11474031.png",
+   "salary": "Thỏa thuận",
+   "exp": "1+ năm",
+   "level": [
+    "junior"
+   ],
+   "skills": [
+    "Hadoop",
+    "Spark",
+    "Kafka",
+    "NoSQL"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "1. Nghiên cứu và phát triển Bigdata",
+      "Nghiên cứu, tối ưu và phát triển thuật toán trên các nền tảng công nghệ BigData như: Hadoop, HBase, Spark, Kafka, Elasticsearch, Hive…",
+      "Làm việc với các công cụ xử lý dữ liệu như Spark, PySpark",
+      "Làm việc với các hệ quản trị cơ sở dữ liệu..."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Tốt nghiệp Đại học trở lên các ngành đào tạo sau đây: Công nghệ thông tin, An toàn thông tin, Bảo mật thông tin, Khoa học máy tính, Mạng máy tính và truyền thông dữ liệu, Kỹ thuật phần mềm, Phát…"
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Đầy đủ các chế độ BHXH, BHYT, BHTN. Khám sức khỏe định kỳ hàng năm",
+      "12++ ngày phép/năm, ngày phép tăng theo thâm niên làm việc",
+      "Phát triển không giới hạn: Đào tạo liên tục, mentorship từ chuyên gia đầu ngành"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-10"
+  },
+  {
+   "title": "Kỹ Sư Phân Tích Dữ Liệu (DA)",
+   "company": "Tập đoàn Bưu chính Viễn thông Việt Nam (VNPT)",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://www.vietnamworks.com/ky-su-phan-tich-du-lieu-da-1794205616956061662-2129103-jv",
+   "source": "VietnamWorks",
+   "date": "2026-12-10",
+   "logo": "https://images.vietnamworks.com/pictureofcompany/64/11474031.png",
+   "salary": "Thỏa thuận",
+   "exp": "1+ năm",
+   "level": [
+    "junior"
+   ],
+   "skills": [],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "1. Nghiên cứu & phát triển",
+      "Thực hiện các hoạt động nghiên cứu chuyên môn, công nghệ được giao.",
+      "Áp dụng công nghệ, kỹ thuật cho sản phẩm dịch vụ cung cấp.",
+      "Làm đề tài, sáng kiến theo các đợt phát động của tập đoàn, tổng công ty và công ty.",
+      "Tham gia các..."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Tốt nghiệp Đại học trở lên các ngành đào tạo sau đây: Công nghệ thông tin, An toàn thông tin, Bảo mật thông tin, Khoa học máy tính, Mạng máy tính và truyền thông dữ liệu, Kỹ thuật phần mềm, Phát…"
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Đầy đủ các chế độ BHXH, BHYT, BHTN. Khám sức khỏe định kỳ hàng năm",
+      "12++ ngày phép/năm, ngày phép tăng theo thâm niên làm việc",
+      "Phát triển không giới hạn: Đào tạo liên tục, mentorship từ chuyên gia đầu ngành"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-10"
+  },
+  {
+   "title": "Senior Data Analyst – Process & Service Management",
+   "company": "FE CREDIT",
+   "location": "Hồ Chí Minh",
+   "region": "VN",
+   "url": "https://careerviet.vn/vi/tim-viec-lam/senior-data-analyst-process-service-management.35C9056C.html",
+   "source": "CareerViet",
+   "date": "2026-12-10",
+   "logo": "https://images.careerviet.vn/employer_folders/lot2/85702/115503logo_fullcolor.png",
+   "salary": "Thỏa thuận",
+   "level": [
+    "senior"
+   ],
+   "exp": "3+ năm",
+   "skills": [
+    "Data Quality",
+    "Thống kê",
+    "SQL",
+    "Excel",
+    "Data Modeling",
+    "Data Warehouse",
+    "ETL",
+    "BigQuery",
+    "Power BI",
+    "Python",
+    "SAS"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "We are looking for a Senior Data Analyst to strengthen the data foundation and analytical capabilities of the Operations Division.",
+      "The role focuses on exploring and structuring operational data, developing a comprehensive Data Dictionary, ensuring data quality and consistency, and delivering actionable insights to support…",
+      "Data Exploration & Processing: Explore, extract, query, combine, clean, transform and reconcile data from multiple systems and databases within the Operations Division's access scope.",
+      "Data Foundation & Governance: Develop and maintain the Operations Data Dictionary, including data sources, tables, fields, business definitions, relationships, mapping and data lineage.",
+      "Data Quality Management: Establish validation and reconciliation controls to ensure data accuracy, completeness, consistency and reliability.",
+      "Operations Analytics & Reporting: Develop operational KPIs, reports and analytical datasets to monitor workload, productivity, capacity, turnaround time (TAT), service quality and operational…",
+      "Management Insights: Identify trends, anomalies, bottlenecks and performance gaps through structured data analysis; translate findings into meaningful management insights.",
+      "Process Optimization & Transformation: Provide data and analytical support for process reviews, operational improvement, automation, digitalization and re-engineering initiatives."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Laptop",
+      "Chế độ bảo hiểm",
+      "Chế độ thưởng",
+      "Chăm sóc sức khỏe",
+      "Đào tạo",
+      "Nghỉ phép năm"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-10"
+  },
+  {
+   "title": "Senior Data Analyst – Process & Service Management",
+   "company": "FE CREDIT",
+   "location": "Ho Chi Minh City, Vietnam",
+   "region": "VN",
+   "url": "https://www.linkedin.com/jobs/view/4500805624",
+   "source": "LinkedIn",
+   "date": "2026-12-10",
+   "logo": "https://media.licdn.com/dms/image/v2/D560BAQFfr-E2r2ko9w/company-logo_100_100/B56Z6GayspKwAI-/0/1780371631079/fe_credit_logo?e=2147483647&v=beta&t=FEOsvKoPCe9NmS-S0FFRMKG3nZig3h2SNVzyQA6X8Bc",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "Data Quality",
+    "Thống kê",
+    "SQL",
+    "Excel",
+    "Data Modeling",
+    "Data Warehouse",
+    "ETL",
+    "BigQuery",
+    "Power BI",
+    "Python",
+    "SAS"
+   ],
+   "exp": "3+ năm",
+   "sections": [
+    [
+     "Giới thiệu",
+     [
+      "Department: Process & Service Management (PSM)",
+      "Division: Operations"
+     ]
+    ],
+    [
+     "Mô tả công việc",
+     [
+      "We are looking for a Senior Data Analyst to strengthen the data foundation and analytical capabilities of the Operations Division.",
+      "The role focuses on exploring and structuring operational data, developing a comprehensive Data Dictionary, ensuring data quality and consistency, and delivering actionable insights to support…",
+      "Data Exploration & Processing: Explore, extract, query, combine, clean, transform and reconcile data from multiple systems and databases within the Operations Division's access scope.",
+      "Data Foundation & Governance: Develop and maintain the Operations Data Dictionary, including data sources, tables, fields, business definitions, relationships, mapping and data lineage.",
+      "Data Quality Management: Establish validation and reconciliation controls to ensure data accuracy, completeness, consistency and reliability.",
+      "Operations Analytics & Reporting: Develop operational KPIs, reports and analytical datasets to monitor workload, productivity, capacity, turnaround time (TAT), service quality and operational…",
+      "Management Insights: Identify trends, anomalies, bottlenecks and performance gaps through structured data analysis; translate findings into meaningful management insights.",
+      "Process Optimization & Transformation: Provide data and analytical support for process reviews, operational improvement, automation, digitalization and re-engineering initiatives."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Bachelor's degree or above in Information Technology, Data Science, Management Information Systems, Mathematics, Statistics, Economics, Finance or related fields.",
+      "At least 3 years of experience in Data Analytics, Business Intelligence, MIS, Data Management or related roles.",
+      "Strong SQL skills, with the ability to independently write, optimize and execute complex queries on large databases.",
+      "Advanced Microsoft Excel skills, including complex formulas, PivotTables, data cleansing, transformation, reconciliation and analysis of large datasets.",
+      "Good understanding of database structures, data modeling, data warehousing and ETL/ELT concepts.",
+      "Experience in data mapping, Data Dictionary development, data lineage, business definitions or data quality management is an advantage.",
+      "Experience with Oracle, SQL Server, Presto, BigQuery or equivalent database platforms.",
+      "Experience with Power BI or equivalent BI tools is an advantage."
      ]
     ]
    ],
@@ -6007,7 +6215,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Senior Data Engineer",
@@ -6152,6 +6360,55 @@
     ]
    ],
    "last_seen": "2026-12-09"
+  },
+  {
+   "title": "Senior AI Engineer",
+   "company": "VIB",
+   "location": "Hồ Chí Minh",
+   "region": "VN",
+   "url": "https://careers.vib.com.vn/careers/job/35064/senior-ai-engineer",
+   "source": "Trang công ty",
+   "date": "2026-11-30",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "LLM / GenAI",
+    "Python",
+    "AWS",
+    "Azure",
+    "GCP"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Xây dựng và vận hành nền tảng AI nội bộ, cùng các AI Assistant phục vụ nhân viên trên Slack, Teams và Web App.",
+      "Trọng tâm là để trợ lý trả lời đúng, nhanh, tiết kiệm chi phí và dựa trên nguồn tri thức đáng tin cậy, kết hợp LLM với SLM đúng chỗ.",
+      "Trách nhiệm chính",
+      "Thiết kế, xây dựng và vận hành AI Platform: orchestration, agent/tool, quản lý prompt, quan sát và đánh giá chất lượng.",
+      "Phát triển AI Assistant tích hợp Slack, Teams và Web App.",
+      "Thiết kế workflow và xây dựng AI Assistant hỗ trợ phê duyệt các quy trình nghiệp vụ, có kiểm soát và lưu vết.",
+      "Xây dựng và quản lý skill (năng lực/công cụ đóng gói) để AI Assistant thực hiện các tác vụ và quy trình cụ thể.",
+      "Xây dựng và tối ưu Knowledge Base: ingest dữ liệu, chunking, embedding, retrieval, reranking, phân quyền truy cập."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Đã từng build và đưa vào vận hành AI Platform hoặc AI Assistant (ưu tiên có tích hợp Slack/Teams/Web App).",
+      "Kinh nghiệm thực tế với RAG, vector DB, tối ưu retrieval và knowledge base.",
+      "Thành thạo Python (hoặc TypeScript), làm việc với LLM API (Claude, OpenAI, Gemini...) và SLM/open-weight model (Llama, Qwen, Phi, Gemma, Mistral...).",
+      "Kinh nghiệm fine-tuning (LoRA/QLoRA), quantization và serving SLM (vLLM, Ollama, llama.cpp, hoặc Bedrock/SageMaker).",
+      "Hiểu và thiết kế được workflow, quy trình nghiệp vụ nhiều bước, cơ chế phê duyệt và human-in-the-loop.",
+      "Hiểu về tool use/agent, đánh giá LLM, bảo mật và phân quyền dữ liệu.",
+      "Có kinh nghiệm cloud (AWS/Azure/GCP) và CI/CD.",
+      "Ưu tiên thêm"
+     ]
+    ]
+   ],
+   "logo": "logos/vib.png",
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Expert, Actuary (Techcom Insurance)",
@@ -9748,7 +10005,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "CV CAO CẤP KHOA HỌC DỮ LIỆU - PHÒNG KIẾN TRÚC VÀ NGHIÊN CỨU GIẢI PHÁP - KHỐI CÔNG NGHỆ THÔNG TIN",
@@ -9839,7 +10096,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Data Enginner",
@@ -13370,7 +13627,7 @@
     ]
    ],
    "logo": "logos/nab-innovation-centre-vietnam.png",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Nhân Viên Xử Lý Dữ Liệu Tiếng Đức - German",
@@ -18308,7 +18565,7 @@
     ]
    ],
    "logo": "logos/abbott.png",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Data Pipeline Lead, Player One",
@@ -19481,7 +19738,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "title": "Senior Machine Learning & Industrial Data Specialist",
@@ -21629,6 +21886,7 @@
   }
  ],
  "rejected": [
+  "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Vietnam---Bien-Hoa/XMLNAME--South-East--Senior--MT-Sales-Supervisor_31167553",
   "https://careerviet.vn/vi/tim-viec-lam/hr-consulting-trainee.35C90365.html",
   "https://jobs.msb.com.vn/jobs/mt8-management-trainee-kh%E1%BB%91i-qu%E1%BA%A3n-l%C3%BD-r%E1%BB%A7i-ro-mrrb-6856",
   "https://tuyendung.tpb.vn/vi/jobs/RkrBxP",
@@ -21642,7 +21900,6 @@
   "https://www.vietnamworks.com/goertek-management-trainee-program-2027-1795084473567799099-2133267-jv",
   "https://www.vietnamworks.com/hr-trainee-1796720962747023851-2139420-jv",
   "https://www.vietnamworks.com/industrial-trainee-coffee-operations-full-time-job-1796198612968621996-2137727-jv",
-  "https://www.vietnamworks.com/marketing-trainee-1794281048012739690-2129588-jv",
   "https://www.vietnamworks.com/marketing-trainee-6-month-contract-1794458673776283842-2130590-jv",
   "https://www.vietnamworks.com/mechanical-engineer-trainee-kcn-long-hau-2130018-jv",
   "https://www.vietnamworks.com/project-commercial-trainee-1794544609040301720-2131056-jv",
@@ -21653,6 +21910,7 @@
   "https://www.vietnamworks.com/trade-analyst-trainee-2139140-jv",
   "https://www.vietnamworks.com/transshipment-trainee-2139227-jv",
   "https://www.vietnamworks.com/urgent-store-manager-trainee-1796007154307003878-2135360-jv",
-  "https://ybox.vn/tuyen-dung/bac-ninh-cong-ty-co-phan-cung-ung-nhan-luc-toan-cau-nic-tuyen-dung-ky-su-tap-su-full-time-2026-6b162a37b7a5fa31ce5747b6"
+  "https://ybox.vn/tuyen-dung/hcm-cong-ty-quoc-te-minh-viet-tuyen-dung-nhan-vien-sales-trainee-full-time-2026-6b1a47bd6e297c6b9c547221",
+  "https://ybox.vn/tuyen-dung/hn-hcm-tap-doan-kinh-doanh-nong-san-wilmar-clv-tuyen-dung-nhan-vien-giam-sat-ban-hang-kenh-mt-logistics-chuyen-vien-phat-trien-kinh-doanh-ke-toan-full-time-2026-6b1a6a789df52c6bbbec94fa"
  ]
 }
