@@ -1,5 +1,5 @@
 """Kiểm tra bộ lọc và cách đọc thông tin hiển thị trên web. Chạy: python test_scrape.py (không cần mạng)."""
-from scrape import exp_label, experience, is_data_job, job, levels, lines, months, sections, skills
+from scrape import WORLD_RE, _RATES, exp_label, experience, is_data_job, job, levels, lines, months, sections, skills, vnd
 
 # nghề quant: giữ
 for t in ["Quant Researcher", "Chuyên viên Phân tích định lượng (Quant)", "Nhà Nghiên Cứu Định Lượng", "Appointed Actuary",
@@ -92,4 +92,11 @@ long = "1. Vận hành nền tảng dữ liệu, đảm bảo chất lượng v�
 assert lines(long) == ["1. Vận hành nền tảng dữ liệu, đảm bảo chất lượng và độ ổn định cho toàn hệ thống.",
                        "2. Phối hợp với các khối nghiệp vụ để xây dựng báo cáo.", "Mức lương cứng từ 12 - 16 triệu.",
                        "Thưởng quý, thưởng năm theo kết quả."], lines(long)
+
+# lương tin remote (tỷ giá cố định để không cần mạng): số thập phân dấu phẩy, lương năm, lương giờ (160 giờ/tháng)
+_RATES.update(USD=1, VND=26000)
+assert vnd("$35,3k- $52k") == "≈76–113 triệu" and vnd("$50-$75 /hour") == "≈208–312 triệu" and vnd("1,500-2,500 USD") == "≈39–65 triệu"
+# remote: chỉ giữ tin người ở Việt Nam ứng tuyển được
+assert all(WORLD_RE.search(s) for s in ["Worldwide", "Anywhere in the World", "Asia Only", "LATAM, Europe, USA, Canada, APAC", "Global", "Vietnam"])
+assert not any(WORLD_RE.search(s) for s in ["USA Only", "Europe", "Time zone: CET (+/- 3 hours)", "Canada", "Japan - Remote", "US Only"])
 print("OK")

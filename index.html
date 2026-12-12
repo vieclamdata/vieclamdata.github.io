@@ -47,6 +47,17 @@
   .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--fresh); }
   .dot.stale { background: var(--stale); }
 
+  /* Hai mục: việc làm tại Việt Nam / remote (radio thuộc form #f qua thuộc tính form=, nên lưu lên URL như bộ lọc) */
+  .tabs { display: inline-flex; gap: 4px; padding: 3px; background: var(--raised); border-radius: 8px; }
+  .tabs label {
+    display: flex; align-items: center; gap: 6px; height: 30px; padding: 0 12px; border-radius: 6px;
+    font-weight: 500; color: var(--text2); cursor: pointer; -webkit-tap-highlight-color: transparent; transition: background-color .15s, color .15s;
+  }
+  .tabs input { position: absolute; opacity: 0; pointer-events: none; }
+  .tabs label:has(:checked) { background: var(--surface); color: var(--text); box-shadow: 0 1px 2px rgb(0 0 0 / .08); }
+  .tabs label:has(:focus-visible) { outline: 2px solid var(--text); outline-offset: 1px; }
+  .tabs .n { font-size: 12px; font-weight: 400; color: var(--muted); }
+
   /* Thanh tìm kiếm + bộ lọc: một hàng dưới tiêu đề, dính khi cuộn (nền đặc, kẻ một đường khi đã dính) */
   .bar {
     position: sticky; top: 0; z-index: 2; display: grid; grid-template-columns: minmax(260px, 1fr) auto; gap: var(--gap);
@@ -177,6 +188,7 @@
     :root { --gutter: 16px; }
     .head { padding: 24px 0 12px; }
     input, select { height: 44px; font-size: 16px; } /* 16px: iOS không phóng to khi chạm */
+    .tabs label { height: 38px; }
   }
   /* không đủ chỗ cho tìm kiếm + 5 bộ lọc trên một hàng: bộ lọc xuống hàng dưới, vuốt ngang, tràn tới mép màn hình */
   @media (max-width: 1180px) {
@@ -187,7 +199,7 @@
     }
     .filters::-webkit-scrollbar { display: none; }
   }
-  @media (prefers-reduced-motion: reduce) { .card, .bar, .reset, .apply { transition: none; } .card:active { transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .card, .bar, .reset, .apply, .tabs label { transition: none; } .card:active { transform: none; } }
   @media (prefers-contrast: more) { :root { --border: #8a8a8a; } }
 </style>
 </head>
@@ -204,6 +216,11 @@
     </div>
     <p class="updated" id="updated" hidden><span class="dot" id="dot"></span><span id="since"></span></p>
   </header>
+
+  <div class="tabs" id="tabs" role="radiogroup" aria-label="Khu vực">
+    <label><input type="radio" name="tab" value="" form="f" checked>Việt Nam <span class="n" id="n-vn"></span></label>
+    <label><input type="radio" name="tab" value="remote" form="f">Remote <span class="n" id="n-remote"></span></label>
+  </div>
 
   <form id="f" class="bar" role="search" autocomplete="off">
     <label class="search">
@@ -458,12 +475,41 @@ list.addEventListener("focusout", () => { if (!qv.matches(":modal")) qvHide(); }
 // ---------- Lọc ----------
 
 let jobs = [];
+const isRemote = (j) => j.region === "REMOTE"; // scrape.py: REMOTE
+const options = (sel, entries) => sel.append(...entries.map(([v, label]) => new Option(label, v)));
+
+// đổi mục: nguồn, tỉnh thành, dòng giới thiệu theo tin của mục đó; giữ lựa chọn nếu mục mới cũng có
+let tabNow = null;
+function choices(remote) {
+  if (remote === tabNow) return;
+  tabNow = remote;
+  const pool = jobs.filter((j) => isRemote(j) === remote);
+  const refill = (sel, entries) => {
+    const v = sel.value;
+    sel.options.length = 1;
+    options(sel, entries);
+    sel.value = v;
+    if (sel.selectedIndex < 0) sel.selectedIndex = 0;
+  };
+  refill(form.source, [...new Set(pool.map((j) => j.source))].sort().map((s) => [s, s]));
+  // tỉnh có trong dữ liệu, nhiều tin xếp trước (Hà Nội, Hồ Chí Minh...); mục remote không lọc theo tỉnh
+  const freq = {};
+  for (const j of pool) for (const p of j._provinces) freq[p] = (freq[p] || 0) + 1;
+  refill(form.province, Object.keys(freq).sort((a, b) => freq[b] - freq[a]).map((p) => [p, p]));
+  if (remote) form.province.value = "";
+  form.province.hidden = remote;
+  const fresh = pool.filter((j) => j._days <= 0).length;
+  $("sub").replaceChildren(...(fresh ? [el("b", "", `${fresh} tin mới hôm nay`), " · "] : []),
+    `${pool.length.toLocaleString("vi-VN")} ${remote ? "việc làm data remote, ứng tuyển được từ Việt Nam" : "việc làm ngành data tại Việt Nam"}`);
+}
 
 function render(s) {
   if (!qv.matches(":modal")) qvHide();
   const words = norm(s.q).split(/\s+/).filter(Boolean);
-  const active = Object.values(s).some(Boolean);
+  const { tab, ...filters } = s;
+  const active = Object.values(filters).some(Boolean);
   const shown = jobs.filter((j) =>
+    isRemote(j) === (tab === "remote") &&
     (!s.salary || salaryIn(j._salary, s.salary)) &&
     (!s.province || j._provinces.includes(s.province)) &&
     (!s.posted || j._days <= +s.posted) &&
@@ -498,6 +544,7 @@ function render(s) {
 
 // lưu bộ lọc lên URL để chia sẻ được link đã lọc
 function update() {
+  choices(form.elements.tab.value === "remote");
   const s = Object.fromEntries(new FormData(form));
   const qs = new URLSearchParams(Object.entries(s).filter(([, v]) => v)).toString();
   history.replaceState(null, "", qs ? `?${qs}` : location.pathname);
@@ -525,7 +572,13 @@ async function loadJson(path) {
 }
 
 form.addEventListener("submit", (e) => { e.preventDefault(); form.q.blur(); }); // Enter: ẩn bàn phím trên điện thoại
-addEventListener("click", (e) => { if (e.target.closest(".reset")) { form.reset(); update(); } });
+addEventListener("click", (e) => {
+  if (!e.target.closest(".reset")) return;
+  const tab = form.elements.tab.value; // xóa bộ lọc nhưng vẫn ở mục đang xem
+  form.reset();
+  form.elements.tab.value = tab;
+  update();
+});
 addEventListener("keydown", (e) => {
   if (e.key === "/" && !e.target.closest("input, select, textarea")) { e.preventDefault(); form.q.focus(); }
 });
@@ -555,19 +608,12 @@ new IntersectionObserver(([e]) => form.classList.toggle("stuck", e.intersectionR
                _search: norm([j.title, j.company, j.location, j.source, levelText(j), expText(j), ...skills].join(" ")) };
     });
 
-  const options = (sel, entries) => sel.append(...entries.map(([v, label]) => new Option(label, v)));
   options(form.salary, Object.entries(SALARY));
   options(form.posted, Object.entries(POSTED));
   options(form.level, Object.entries(LEVELS));
-  options(form.source, [...new Set(jobs.map((j) => j.source))].sort().map((s) => [s, s]));
-  // tỉnh có trong dữ liệu, nhiều tin xếp trước (Hà Nội, Hồ Chí Minh...)
-  const freq = {};
-  for (const j of jobs) for (const p of j._provinces) freq[p] = (freq[p] || 0) + 1;
-  options(form.province, Object.keys(freq).sort((a, b) => freq[b] - freq[a]).map((p) => [p, p]));
-
-  const fresh = jobs.filter((j) => j._days <= 0).length;
-  $("sub").replaceChildren(...(fresh ? [el("b", "", `${fresh} tin mới hôm nay`), " · "] : []),
-    `${jobs.length.toLocaleString("vi-VN")} việc làm ngành data tại Việt Nam`);
+  const remoteCount = jobs.filter(isRemote).length;
+  $("n-vn").textContent = (jobs.length - remoteCount).toLocaleString("vi-VN");
+  $("n-remote").textContent = remoteCount.toLocaleString("vi-VN");
   const updated = [main?.updated, local?.updated].filter(Boolean).sort().at(-1);
   if (updated) {
     const h = (Date.now() - new Date(updated)) / 36e5;
@@ -577,10 +623,12 @@ new IntersectionObserver(([e]) => form.classList.toggle("stuck", e.intersectionR
   }
 
   const params = new URLSearchParams(location.search);
+  choices(params.get("tab") === "remote"); // có danh sách nguồn của mục trước, rồi mới chọn được nguồn trên link
   for (const [k, v] of params) if (form.elements[k]) form.elements[k].value = v;
   for (const sel of form.querySelectorAll("select")) if (sel.selectedIndex < 0) sel.selectedIndex = 0; // giá trị trên link không còn
 
   form.addEventListener("input", update);
+  $("tabs").addEventListener("input", update); // radio nằm ngoài <form>: sự kiện không nổi lên form
   update();
 })();
 </script>

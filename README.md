@@ -4,9 +4,9 @@ Website tổng hợp việc làm ngành data tại Việt Nam. Lương được 
 
 | File | Việc |
 |---|---|
-| `scrape.py` | Lấy job từ VietnamWorks, CareerViet, LinkedIn Jobs, Ybox, TopDev, Glints và trang tuyển dụng của các công ty: 19 ngân hàng (Vietcombank, VietinBank, Techcombank, VPBank, ACB, VIB…), chứng khoán (SSI, VNDIRECT, TCBS), VNPAY, VNG, MoMo, VNPT, NashTech, Grab, NVIDIA, NAB, Prudential… |
-| `local.py` | Lấy job từ ITviec, TopCV, CareerLink, JobsGo, Vieclam24h và trang tuyển dụng VietinBank (các trang chặn máy chủ GitHub) |
-| `index.html` | Trang web: lưới thẻ việc làm, rê chuột (hoặc chạm trên điện thoại) để xem nhanh, tìm kiếm (gõ không dấu cũng được), lọc theo mức lương, tỉnh thành, thời điểm đăng, kinh nghiệm, nguồn |
+| `scrape.py` | Lấy job từ VietnamWorks, CareerViet, LinkedIn Jobs, Ybox, TopDev, Glints và trang tuyển dụng của các công ty: 19 ngân hàng (Vietcombank, VietinBank, Techcombank, VPBank, ACB, VIB…), chứng khoán (SSI, VNDIRECT, TCBS), VNPAY, VNG, MoMo, VNPT, NashTech, Grab, Endava, Samsung, NVIDIA, NAB, Prudential…; và job remote (xem mục Remote) |
+| `local.py` | Lấy job từ ITviec, TopCV, CareerLink, JobsGo, Vieclam24h, ViecOi và trang tuyển dụng VietinBank (các trang chặn máy chủ GitHub) |
+| `index.html` | Trang web: hai mục Việt Nam / Remote, lưới thẻ việc làm, rê chuột (hoặc chạm trên điện thoại) để xem nhanh, tìm kiếm (gõ không dấu cũng được), lọc theo mức lương, tỉnh thành, thời điểm đăng, kinh nghiệm, nguồn |
 | `archive/` | Kho lưu trữ mọi job từng thấy, kể cả đã quá 30 ngày (trang web chỉ hiện 30 ngày gần nhất) |
 | `archive.py` | Gộp kho thành cơ sở dữ liệu SQLite `archive.db` để truy vấn |
 
@@ -32,6 +32,16 @@ Cấp bậc kinh nghiệm được đoán từ tên vị trí ("Senior", "Trư�
 
 **Nghề định lượng** (Quant Analyst/Researcher/Developer, Actuary / định phí, mô hình rủi ro, kiểm định mô hình, kinh tế lượng) được giữ như tin data, xem `QUANT` trong `scrape.py`. "Định lượng" đứng một mình không tính vì còn là việc bếp, kho.
 
+## Remote
+
+Mục **Remote** trên trang web hiện job data làm từ xa, lấy từ các trang việc làm remote trong [awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) có API hoặc RSS công khai: We Work Remotely, Remote OK, Remotive, Working Nomads, Real Work From Anywhere, Remote First Jobs (JobsCollider). Job remote nằm chung `jobs.json` với `region = "REMOTE"` (job Việt Nam là `"VN"`).
+
+Chỉ giữ tin **người ở Việt Nam ứng tuyển được**: tin ghi toàn cầu (Worldwide, Anywhere), châu Á, APAC hoặc Việt Nam, xem `WORLD_RE` trong `scrape.py`. Tin "US Only", "Europe", "CET ± 3 giờ"... bị bỏ, nên mỗi lần chỉ còn khoảng 80–90 tin. Lương ngoại tệ quy đổi sang triệu VNĐ/tháng như tin Việt Nam; lương theo giờ tính 160 giờ/tháng.
+
+Remotive, Remote OK, Remote First Jobs cho dùng API miễn phí với điều kiện ghi nguồn và link về tin gốc (trang web đã làm: dòng nguồn trên thẻ, nút ứng tuyển). Remotive xin gọi tối đa 4 lần/ngày, đúng nhịp 6 tiếng/lần của bot.
+
+Đã thử nhưng không lấy: AI Dev Jobs (gần như toàn tin chỉ tuyển ở Mỹ), các trang còn lại trong danh sách không có API/RSS hoặc phải trả phí.
+
 ## Kho lưu trữ (cơ sở dữ liệu)
 
 `jobs.json` / `local.json` chỉ giữ job 30 ngày gần nhất cho trang web. Mỗi lần chạy, mọi job còn được ghi vào kho `archive/<nguồn>-<tháng thấy lần đầu>.jsonl` (mỗi dòng một job). Bot ghi `archive/jobs-*`, `local.py` ghi `archive/local-*`, nên hai bên không xung đột.
@@ -48,6 +58,8 @@ Kho được dựng lại từ lịch sử git từ tháng 9/2026; job bị xóa
 
 ## Chưa hỗ trợ
 
-- **Indeed**: Cloudflare chặn cả trình duyệt thật.
-- **FPT, Tiki**: trang tuyển dụng không hiện danh sách tin công khai.
+- **Indeed**: trang 1 đọc được (12/2026) nhưng từ trang 2 bị chặn; tìm "BI" khớp cả "thiết bị".
+- **Glassdoor**: xếp theo độ liên quan (tin cũ hàng trăm ngày lên đầu), phần lớn lấy lại từ Indeed.
+- **FPT, Tiki, Shopee**: trang tuyển dụng không hiện danh sách tin công khai (Shopee tải bằng JavaScript, không có API mở).
+- **Devwork**: ẩn tên công ty khi chưa đăng nhập. **Navigos Search, Robert Walters, HRchannels**: chặn hoặc không có trang tìm kiếm.
 - **123job, Joboko, Timviec365**: chủ yếu đăng lại tin từ trang khác → trùng lặp, nên không lấy.

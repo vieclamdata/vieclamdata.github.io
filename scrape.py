@@ -355,11 +355,13 @@ def vnd(s):
     cur = "USD" if "$" in s else "EUR" if "€" in s else code[1] if code and code[1] in ("USD", "EUR", "SGD", "JPY", "GBP", "AUD", "KRW") else "VND"
     if cur == "VND" and re.search(r"triệu|\d\s*(?:tr|m)\b", low):  # số đã tính bằng triệu, dấu phẩy là thập phân
         nums = [float(n.replace(",", ".")) for n in re.findall(r"\d+(?:[.,]\d+)?", s)]
-    else:  # "1,500" / "15.000.000" / "60k": dấu phẩy, chấm là phân cách hàng nghìn
-        nums = [float(re.sub(r"[.,](?=\d{3}\b)", "", n.rstrip("kK"))) * (1000 if n[-1] in "kK" else 1)
+    else:  # "1,500" / "15.000.000" / "60k": dấu phẩy, chấm là phân cách hàng nghìn; còn lại là thập phân ("$35,3k")
+        nums = [float(re.sub(r"[.,](?=\d{3}\b)", "", n.rstrip("kK")).replace(",", ".")) * (1000 if n[-1] in "kK" else 1)
                 for n in re.findall(r"\d[\d.,]*[kK]?", s)]
         nums = [n * rate(cur) / 1e6 for n in nums]
     nums = list(dict.fromkeys(n for n in nums if n))
+    if re.search(r"hour|/\s*hr\b", low):  # tin remote: "$50-$75 /hour" → 160 giờ/tháng
+        nums = [n * 160 for n in nums]
     if nums and (re.search(r"năm|year|annual", low) or max(nums) > 500 and "tháng" not in low):  # lương năm ("$60K – $90K")
         nums = [n / 12 for n in nums]
     if not nums or max(nums) < 0.5 or max(nums) > 2000:  # dữ liệu nguồn sai (vd 1–2 USD) → bỏ
@@ -530,6 +532,75 @@ def glints():
                                exp=(lo, hi) if lo is not None and hi and hi <= 25 else None, raw=j))
             if not d.get("hasMore"):
                 break
+    return out
+
+
+# ---------- Remote: trang việc làm từ xa trong github.com/lukasz-madon/awesome-remote-job (trang nào có API / RSS công khai) ----------
+# Chỉ giữ tin người ở Việt Nam ứng tuyển được: toàn cầu, châu Á, APAC, Việt Nam; tin "US Only", "Europe"... bỏ. Lọc ở run() cùng bộ lọc
+# ngành data, không lọc trong hàm nguồn: nguồn trả 0 tin = hỏng (nguồn ít tin như Remote OK có lúc không có tin toàn cầu nào).
+# Remotive, Remote OK, Remote First Jobs yêu cầu ghi nguồn + link về tin gốc: source, url của job() đã làm việc đó.
+REMOTE = "REMOTE"  # region của tin remote; trang web hiện ở mục riêng
+WORLD_RE = re.compile(r"worldwide|anywhere|global|\bapac\b|asia|viet ?nam|việt nam|south ?east|\bsea\b|(?:utc|gmt) ?\+ ?7", re.I)
+# ponytail: tin ghi "Anywhere" nhưng tên lại ghi "| US |" vẫn lọt; thêm bộ lọc theo tên nếu gặp nhiều
+
+
+def weworkremotely():
+    """RSS theo nhóm (không có nhóm data riêng, tin data nằm rải ở các nhóm lập trình). Tên tin dạng 'Công ty: Vị trí'."""
+    out = []
+    for cat in ("full-stack-programming", "back-end-programming", "programming", "devops-sysadmin", "management-and-finance", "product"):
+        for it in ET.fromstring(get(f"https://weworkremotely.com/categories/remote-{cat}-jobs.rss")).iter("item"):
+            company, _, title = it.findtext("title").partition(": ")
+            logo = it.find("{http://search.yahoo.com/mrss}content")
+            out.append(job(title or company, company if title else "", it.findtext("region") or "", REMOTE, it.findtext("link").split("?")[0],
+                           "We Work Remotely", parsedate_to_datetime(it.findtext("pubDate")).date().isoformat(),
+                           logo=logo.get("url") if logo is not None else "", desc=it.findtext("description"), raw=it))
+    return out
+
+
+def remoteok():
+    return [job(j["position"], j["company"], j["location"], REMOTE, j["url"], "Remote OK", day(j["date"]), logo=j.get("company_logo") or j.get("logo") or "",
+                salary=amount(j.get("salary_min"), j.get("salary_max"), "USD"), tags=j.get("tags") or (), desc=j.get("description"), raw=j)
+            for j in get_json("https://remoteok.com/api")[1:]]  # phần tử đầu là thông báo pháp lý
+
+
+def remotive():
+    """API miễn phí: tin trễ 24 giờ, Remotive xin gọi tối đa 4 lần/ngày (bot chạy 6 tiếng/lần)."""
+    return [job(j["title"], j["company_name"], j["candidate_required_location"], REMOTE, j["url"], "Remotive", day(j["publication_date"]),
+                logo=j.get("company_logo") or "", salary=j.get("salary"), tags=j.get("tags") or (), desc=j.get("description"), raw=j)
+            for j in get_json("https://remotive.com/api/remote-jobs")["jobs"]]
+
+
+def workingnomads():
+    return [job(j["title"], j["company_name"], j["location"], REMOTE, j["url"], "Working Nomads", day(j["pub_date"]),
+                tags=(j.get("tags") or "").split(",")[:6], desc=j.get("description"), raw=j)
+            for j in get_json("https://www.workingnomads.com/api/exposed_jobs/")]
+
+
+def realworkfromanywhere():
+    """Mọi tin đều làm từ bất kỳ đâu. RSS có '&' chưa mã hóa (link ảnh) → sửa trước khi đọc. Tên tin dạng 'Vị trí at Công ty'."""
+    xml = re.sub(r"&(?!#?\w+;)", "&amp;", get("https://www.realworkfromanywhere.com/rss.xml"))
+    out = []
+    for it in ET.fromstring(xml).iter("item"):
+        company = html.unescape(it.findtext("author") or "")
+        title = re.sub(rf"\s+at\s+{re.escape(company)}\s*$", "", html.unescape(it.findtext("title")), flags=re.I)
+        img = it.find("enclosure")
+        out.append(job(title, company, "Anywhere", REMOTE, it.findtext("link"), "Real Work From Anywhere",
+                       parsedate_to_datetime(it.findtext("pubDate")).date().isoformat(), logo=img.get("url") if img is not None else "",
+                       desc=html.unescape(it.findtext("description") or ""), raw=it))
+    return out
+
+
+def remotefirstjobs():
+    """API của Remote First Jobs (JobsCollider), nhóm data: tối đa 5 trang × 100 tin, tin trễ 24 giờ."""
+    out = []
+    for page in range(5):
+        jobs = get_json(f"https://jobscollider.com/api/search-jobs?category=data&page={page}")["jobs"]
+        out += [job(j["title"], j["company_name"], ", ".join(j["locations"]), REMOTE, j["url"], "Remote First Jobs", day(j["published_at"]),
+                    logo=j.get("company_logo") or "", salary=amount(j.get("salary_min"), j.get("salary_max"), "USD"), hint=j.get("seniority"),
+                    desc=j.get("description"), raw=j)
+                for j in jobs]
+        if len(jobs) < 100:
+            break
     return out
 
 
@@ -710,9 +781,11 @@ COMPANIES = [
     (smartrecruiters, "BoschGroup", "Bosch Vietnam"),
     (smartrecruiters, "Gameloft", "Gameloft"),
     (smartrecruiters, "Ubisoft2", "Ubisoft"),
+    (smartrecruiters, "Endava", "Endava"),
+    (smartrecruiters, "fundiin", "Fundiin"),
     (greenhouse, "axon", "Axon"),
-    (greenhouse, "thoughtworks", "Thoughtworks"),
     (greenhouse, "agoda", "Agoda"),
+    (greenhouse, "binance", "Binance"),
     (lever, "ninjavan", "Ninja Van"),
     (ashby, "skymavis", "Sky Mavis"),
     (ashby, "airwallex", "Airwallex"),
@@ -727,6 +800,9 @@ COMPANIES = [
     (workday, "pwc.wd3/Global_Experienced_Careers", "PwC"),
     (workday, "unilever.wd3/Unilever_Experienced_Professionals", "Unilever"),
     (workday, "pg.wd5/1000", "P&G"),
+    (workday, "sec.wd3/Samsung_Careers", "Samsung Vietnam"),
+    (workday, "citi.wd5/2", "Citi"),
+    (workday, "sunlife.wd3/Experienced-Jobs", "Sun Life Vietnam"),
     (workday, "abbott.wd5/abbottcareers", "Abbott"),
 ]
 
@@ -880,7 +956,8 @@ def vnpay():
     return out
 
 
-SOURCES = [vietnamworks, careerviet, linkedin, ybox, topdev, glints, companies, vng, momo, be, vnpt, nashtech, seabank, msb, ssi, tcbs, vnpay]
+SOURCES = [vietnamworks, careerviet, linkedin, ybox, topdev, glints, companies, vng, momo, be, vnpt, nashtech, seabank, msb, ssi, tcbs, vnpay,
+           weworkremotely, remoteok, remotive, workingnomads, realworkfromanywhere, remotefirstjobs]
 
 
 # ---------- Logo ----------
@@ -1053,7 +1130,8 @@ def run(sources, path):
     """Chạy các nguồn, gộp vào file json ở path, trả về tên các nguồn hỏng. local.py dùng lại cho local.json."""
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     new, broken = [], []
-    candidate = lambda j: is_data_job(j["title"]) or TRAINEE_RE.search(j["title"])  # chương trình MT: đọc chi tiết xong mới biết có giữ không
+    candidate = lambda j: ((is_data_job(j["title"]) or TRAINEE_RE.search(j["title"]))  # chương trình MT: đọc chi tiết xong mới biết có giữ không
+                           and (j.get("region") != REMOTE or WORLD_RE.search(j.get("location", ""))))  # remote: ứng tuyển được từ Việt Nam
     for src in sources:
         try:
             raw = src()
@@ -1067,8 +1145,8 @@ def run(sources, path):
         except Exception as e:
             print(f"{src.__name__}: LỖI {e!r}")
             broken.append(src.__name__)
-    # sửa bộ lọc / cách ghi lương thì job cũ cũng được lọc, quy đổi lại; chỉ giữ việc làm ở Việt Nam
-    old = [{**j, "salary": vnd(j.get("salary"))} for j in load(path) if candidate(j) and j.get("region") == "VN"]
+    # sửa bộ lọc / cách ghi lương thì job cũ cũng được lọc, quy đổi lại; chỉ giữ việc làm ở Việt Nam và remote
+    old = [{**j, "salary": vnd(j.get("salary"))} for j in load(path) if candidate(j) and j.get("region") in ("VN", REMOTE)]
     old = [{k: v for k, v in j.items() if v != ""} for j in old]  # lương rỗng thì bỏ trường, như job()
     # chương trình MT đã đọc chi tiết và không cần kỹ năng data: không đọc lại mỗi lần chạy. Chỉ nhớ các tin nguồn còn đăng.
     rejected = set(load(path, "rejected")) & {j["url"] for j in new}

@@ -96,6 +96,19 @@ def jobsgo():
     return out
 
 
+def viecoi():
+    """Không ghi ngày đăng trên thẻ tin → ngày thấy lần đầu. Nhiều tin sales "sẵn data": bộ lọc tên tin (NOT_DATA_RE) loại."""
+    out = []
+    for page in range(1, PAGES + 1):
+        for c in soup(f"https://viecoi.vn/tim-viec/key-data.html?page={page}&keyword=data").select("article.public-job-card"):
+            a = c.select_one("a.title_container")
+            img = c.select_one(".jobs-image-item img")
+            out.append(job(text(c, ".job-title-name"), text(c, ".company-name a"), text(c, ".location-container", ", "), "VN",
+                           urllib.parse.urljoin("https://viecoi.vn", a["href"]), "ViecOi", TODAY, logo=img["src"] if img else "",
+                           salary=text(c, ".hight-light-txt"), raw=c))
+    return out
+
+
 def vietinbank():
     """Trả 502 với máy chủ GitHub (10/2026). Nhiều tin tuyển cho chi nhánh: địa chỉ thường để trống → dùng tên chi nhánh/phòng ban."""
     return [job(text(c, ".c-line-jobtitle"), "VietinBank", text(c, ".c-line-address") or text(c, ".c-line-jobcontent"), "VN", url,
@@ -103,7 +116,7 @@ def vietinbank():
             for c, a, url in paged("https://tuyendung.vietinbank.vn/tuyen-dung?page={}", ".c-card", "a.btn-apply-ut", 40)]
 
 
-LOCAL_SOURCES = [itviec, topcv, careerlink, jobsgo, vieclam24h, vietinbank]
+LOCAL_SOURCES = [itviec, topcv, careerlink, jobsgo, vieclam24h, viecoi, vietinbank]
 
 
 def git(*args):
