@@ -666,6 +666,7 @@ def workday(board, name):
         for j in d["jobPostings"]:
             if not (is_data_job(j.get("title", "")) or TRAINEE_RE.search(j.get("title", ""))):  # có tin ẩn chỉ còn mã tin, không có tên
                 continue
+            time.sleep(1)  # đọc chi tiết liên tục dễ bị Workday trả 429
             info = get_json(api + j["externalPath"])["jobPostingInfo"]
             locs = [info.get("location", "")] + info.get("additionalLocations", [])
             if VN_RE.search((info.get("country") or {}).get("descriptor", "")) or any(VN_RE.search(l) for l in locs):
@@ -815,6 +816,12 @@ def companies():
     for fetch, slug, name in COMPANIES:
         try:
             out += fetch(slug, name)
+        except urllib.error.HTTPError as e:
+            if e.code == 429:  # Workday giới hạn tốc độ theo IP (IP máy chủ GitHub dùng chung) → tạm thời, không phải hỏng
+                print(f"  {name}: tạm bị chặn (429), bỏ qua lần này")
+                continue
+            print(f"  {name}: LỖI {e!r}")
+            FAILED_COMPANIES.append(name)
         except Exception as e:  # một công ty đổi hệ thống tuyển dụng không làm mất các công ty khác
             print(f"  {name}: LỖI {e!r}")
             FAILED_COMPANIES.append(name)
@@ -956,7 +963,7 @@ def vnpay():
     return out
 
 
-SOURCES = [vietnamworks, careerviet, linkedin, ybox, topdev, glints, companies, vng, momo, be, vnpt, nashtech, seabank, msb, ssi, tcbs, vnpay,
+SOURCES = [vietnamworks, careerviet, linkedin, ybox, glints, companies, vng, momo, be, vnpt, nashtech, seabank, msb, ssi, tcbs, vnpay,
            weworkremotely, remoteok, remotive, workingnomads, realworkfromanywhere, remotefirstjobs]
 
 

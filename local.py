@@ -1,7 +1,7 @@
 """Nguồn phải cào bằng máy của bạn → local.json, rồi tự commit + push lên GitHub.
 
 Vì sao không chạy trên GitHub Actions: đã thử (10/2026), ITviec, TopCV, JobsGo, Vieclam24h trả 403, VietinBank trả 502 với máy chủ GitHub,
-CareerLink trả trang rỗng. Máy bạn có IP Việt Nam. Không cần trình duyệt: get() của scrape.py dùng Scrapling giả lập Chrome
+CareerLink trả trang rỗng; TopDev trả 403 (12/2026). Máy bạn có IP Việt Nam. Không cần trình duyệt: get() của scrape.py dùng Scrapling giả lập Chrome
 nên qua được Cloudflare của TopCV, JobsGo.
 Bot GitHub ghi jobs.json, script này ghi local.json → hai bên không bao giờ sửa chung một file, không bị xung đột khi push.
 
@@ -18,7 +18,7 @@ from pathlib import Path
 
 from bs4 import BeautifulSoup
 
-from scrape import COMPANY_SOURCE, PAGES, TODAY, ago, amount, day, dmy, experience, get, job, paged, run, soup, text
+from scrape import COMPANY_SOURCE, PAGES, TODAY, ago, amount, day, dmy, experience, get, job, paged, run, soup, text, topdev
 
 HERE = Path(__file__).parent
 
@@ -116,7 +116,7 @@ def vietinbank():
             for c, a, url in paged("https://tuyendung.vietinbank.vn/tuyen-dung?page={}", ".c-card", "a.btn-apply-ut", 40)]
 
 
-LOCAL_SOURCES = [itviec, topcv, careerlink, jobsgo, vieclam24h, viecoi, vietinbank]
+LOCAL_SOURCES = [itviec, topcv, careerlink, jobsgo, vieclam24h, viecoi, vietinbank, topdev]  # topdev ở scrape.py
 
 
 def git(*args):

@@ -4,8 +4,8 @@ Website tổng hợp việc làm ngành data tại Việt Nam. Lương được 
 
 | File | Việc |
 |---|---|
-| `scrape.py` | Lấy job từ VietnamWorks, CareerViet, LinkedIn Jobs, Ybox, TopDev, Glints và trang tuyển dụng của các công ty: 19 ngân hàng (Vietcombank, VietinBank, Techcombank, VPBank, ACB, VIB…), chứng khoán (SSI, VNDIRECT, TCBS), VNPAY, VNG, MoMo, VNPT, NashTech, Grab, Endava, Samsung, NVIDIA, NAB, Prudential…; và job remote (xem mục Remote) |
-| `local.py` | Lấy job từ ITviec, TopCV, CareerLink, JobsGo, Vieclam24h, ViecOi và trang tuyển dụng VietinBank (các trang chặn máy chủ GitHub) |
+| `scrape.py` | Lấy job từ VietnamWorks, CareerViet, LinkedIn Jobs, Ybox, Glints và trang tuyển dụng của các công ty: 19 ngân hàng (Vietcombank, VietinBank, Techcombank, VPBank, ACB, VIB…), chứng khoán (SSI, VNDIRECT, TCBS), VNPAY, VNG, MoMo, VNPT, NashTech, Grab, Endava, Samsung, NVIDIA, NAB, Prudential…; và job remote (xem mục Remote) |
+| `local.py` | Lấy job từ ITviec, TopCV, CareerLink, JobsGo, Vieclam24h, ViecOi, TopDev và trang tuyển dụng VietinBank (các trang chặn máy chủ GitHub) |
 | `index.html` | Trang web: hai mục Việt Nam / Remote, lưới thẻ việc làm, rê chuột (hoặc chạm trên điện thoại) để xem nhanh, tìm kiếm (gõ không dấu cũng được), lọc theo mức lương, tỉnh thành, thời điểm đăng, kinh nghiệm, nguồn |
 | `archive/` | Kho lưu trữ mọi job từng thấy, kể cả đã quá 30 ngày (trang web chỉ hiện 30 ngày gần nhất) |
 | `archive.py` | Gộp kho thành cơ sở dữ liệu SQLite `archive.db` để truy vấn |
