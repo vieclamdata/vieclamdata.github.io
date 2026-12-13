@@ -1,6 +1,577 @@
 {
- "updated": "2026-12-13T04:42+00:00",
+ "updated": "2026-12-13T21:40+00:00",
  "jobs": [
+  {
+   "title": "Data Pipeline Lead, Player One",
+   "company": "VNG",
+   "location": "Thành phố Hồ Chí Minh",
+   "region": "VN",
+   "url": "https://career.vng.com.vn/tim-kiem-viec-lam/chi-tiet/6957-data-pipeline-lead-player-one-vi",
+   "source": "Trang công ty",
+   "date": "2026-12-13",
+   "level": [
+    "lead"
+   ],
+   "skills": [
+    "Data Quality",
+    "Machine Learning",
+    "Python",
+    "SQL"
+   ],
+   "sections": [
+    [
+     "Giới thiệu",
+     [
+      "About the Operation This role sits inside VNG's egocentric physical AI data collection operation, a joint venture born from VNG's strategic partnership with a leading global hardware partner.",
+      "We collect large-scale, real-world data from factory floors, hotels, logistics centres, and beyond, and deliver it as training-ready datasets to frontier AI customers including OpenAI Lab.",
+      "Our stack: partner head-mounted cameras and tactile gloves for capture; our US technical partner for data enrichment and pipeline methodology;"
+     ]
+    ],
+    [
+     "Mô tả công việc",
+     [
+      "1. Pipeline Architecture & Build Design the full pipeline from device capture to customer delivery: sync, ingestion, processing, QC, labeling, format conversion, export.",
+      "Define storage architecture to handle 20-25 GB/hour per device and scale to petabytes across millions of collected hours.",
+      "Build or integrate automated processing stages: AI segmentation, task labeling, privacy blurring (face/plate anonymisation), quality scoring.",
+      "Establish data delivery formats: LeRobot, VLA, video-generative, and custom buyer formats.",
+      "2. Quality Control Design and implement automated QC: completeness checks, blur/motion-artefact detection, label consistency, qualification scoring.",
+      "Build manual review workflows for borderline episodes and new scenario types.",
+      "Define and maintain 'qualified hour' standards -- the threshold that determines what gets delivered and billed.",
+      "Track qualification rates across factories, scenarios, and device configs; feed results back into operations."
+     ]
+    ]
+   ],
+   "logo": "logos/vng.png",
+   "last_seen": "2026-12-13"
+  },
+  {
+   "title": "Senior Business Intelligence Analyst (User Growth), Zalopay",
+   "company": "VNG",
+   "location": "Thành phố Hồ Chí Minh",
+   "region": "VN",
+   "url": "https://career.vng.com.vn/tim-kiem-viec-lam/chi-tiet/6910-senior-business-intelligence-analyst-zalopay-vi",
+   "source": "Trang công ty",
+   "date": "2026-12-13",
+   "exp": "2+ năm",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "A/B Testing",
+    "Data Quality",
+    "SQL",
+    "Python",
+    "Thống kê",
+    "Power BI",
+    "Tableau",
+    "Looker",
+    "Google Analytics",
+    "Machine Learning"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "﻿ We are looking for a Senior Business Intelligence Analyst to join our User Growth team and play a key role in driving data-informed growth decisions for our e-wallet platform.",
+      "This role goes beyond traditional reporting and data analysis. You will work closely with Growth, Product, Technology, Data team and other stakeholders to understand user behavior, identify growth…",
+      "You will also take ownership of cross-functional analytical projects, including A/B testing, new product launches, advertising event tracking, and analytics infrastructure development, helping…",
+      "We are looking for someone who combines strong analytical capabilities, structured problem-solving, business acumen, and a proactive ownership mindset. Key Responsibilities",
+      "1.",
+      "Growth Analytics & Experimentation",
+      "User",
+      "Behavior & Growth Analytics"
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Minimum 2 years of relevant experience in Business Intelligence, Data Analytics, Product Analytics,",
+      "Growth Analytics, or a related field (excluding internships).",
+      "Strong SQL skills with the ability to independently extract, transform, and analyze large datasets.",
+      "Having knowledge in relation to",
+      "Python for data analysis and statistical analysis.",
+      "Understanding analytical methodologies, including funnel analysis, cohort analysis, segmentation, retention analysis, and hypothesis testing.",
+      "Experience with BI and data visualization tools such as Power BI, Tableau, or Looker.",
+      "Strong business acumen, structured problem-solving skills, and the ability to translate complex data into clear business insights."
+     ]
+    ]
+   ],
+   "logo": "logos/vng.png",
+   "last_seen": "2026-12-13"
+  },
+  {
+   "title": "AI Engineer, GreenNode",
+   "company": "VNG",
+   "location": "Thành phố Hồ Chí Minh",
+   "region": "VN",
+   "url": "https://career.vng.com.vn/tim-kiem-viec-lam/chi-tiet/6879-ai-engineer-greennode-vi",
+   "source": "Trang công ty",
+   "date": "2026-12-13",
+   "exp": "2–4 năm",
+   "level": [
+    "mid"
+   ],
+   "skills": [
+    "LLM / GenAI",
+    "NLP",
+    "Machine Learning",
+    "Python",
+    "PyTorch",
+    "Tiếng Anh"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "﻿Nghiên cứu, xây dựng hệ thống Content Safety & Guardrails: input/output moderation, phát hiện prompt injection & jailbreak, phát hiện và che (redact) PII, kiểm soát chủ đề, giảm thiểu hallucination.",
+      "Xây dựng hoặc fine-tune các moderation/guard model (classifier, guard model dạng Llama Guard...) tối ưu cho tiếng Việt và đa ngôn ngữ.",
+      "Thiết kế guardrails framework tích hợp vào pipeline agent/RAG và API serving (NeMo Guardrails, Guardrails AI hoặc tự xây), tối ưu độ trễ của lớp safety.",
+      "Xây dựng benchmark safety và quy trình red-teaming: bộ dữ liệu đánh giá, adversarial testing tự động, theo dõi attack patterns mới.",
+      "Cân bằng giữa an toàn và hữu ích: đo lường và giảm over-refusal, tinh chỉnh policy theo từng sản phẩm.",
+      "Phối hợp với các team sản phẩm và pháp lý để định nghĩa taxonomy và policy nội dung phù hợp với thị trường Việt Nam và quốc tế.",
+      "﻿Từ 2 năm (Middle) đến 4+ năm (Senior) kinh nghiệm NLP/ML Engineering; có kinh nghiệm xây dựng hệ thống text classification/moderation hoặc làm việc về LLM safety.",
+      "Thành thạo Python, PyTorch và hệ sinh thái transformers; có kinh nghiệm fine-tune model phân loại và LLM."
+     ]
+    ]
+   ],
+   "logo": "logos/vng.png",
+   "last_seen": "2026-12-13"
+  },
+  {
+   "title": "Senior AI Engineer, GreenNode",
+   "company": "VNG",
+   "location": "Thành phố Hồ Chí Minh",
+   "region": "VN",
+   "url": "https://career.vng.com.vn/tim-kiem-viec-lam/chi-tiet/6880-ai-engineer-greennode-vi",
+   "source": "Trang công ty",
+   "date": "2026-12-13",
+   "exp": "2–4 năm",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "LLM / GenAI",
+    "Machine Learning",
+    "Python",
+    "Tiếng Anh"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "﻿Nghiên cứu, thiết kế và tối ưu kiến trúc AI Agent: planning, tool-use / function calling, memory, multi-agent orchestration cho RAGEngine và các sản phẩm AI của GreenNode.",
+      "Xây dựng và tối ưu pipeline Agentic RAG end-to-end: ingestion, chunking, embedding, hybrid retrieval (dense/sparse), reranking, query rewriting/decomposition, iterative & self-reflective retrieval.",
+      "Thiết kế hệ thống đánh giá chất lượng agent và RAG: faithfulness, answer relevancy, retrieval precision/recall; xây dựng benchmark và quy trình đánh giá tự động (LLM-as-a-judge, RAGAS hoặc tương…",
+      "Tối ưu đồng thời chất lượng – độ trễ – chi phí: semantic caching, model routing, prompt optimization, context management/compression.",
+      "Phối hợp với các team sản phẩm và hạ tầng để đưa kết quả nghiên cứu vào production trên nền tảng mô hình self-host của GreenNode.",
+      "Theo dõi các nghiên cứu và chuẩn mới (agent frameworks, MCP, A2A, deep research patterns...) và đề xuất áp dụng vào sản phẩm.",
+      "﻿Từ 2 năm (Middle) đến 4+ năm (Senior) kinh nghiệm AI/ML Engineering, trong đó tối thiểu 1–2 năm làm việc trực tiếp với ứng dụng LLM.",
+      "Thành thạo Python; có kinh nghiệm với các framework agent/RAG (LangChain/LangGraph, LlamaIndex, AutoGen, CrewAI...) hoặc tự xây dựng hệ thống agent từ đầu."
+     ]
+    ]
+   ],
+   "logo": "logos/vng.png",
+   "last_seen": "2026-12-13"
+  },
+  {
+   "title": "Senior - Data Scientist (Multiple Teams)",
+   "company": "MoMo",
+   "location": "Hồ Chí Minh",
+   "region": "VN",
+   "url": "https://momo.careers/jobs/senior-data-scientist-16901",
+   "source": "Trang công ty",
+   "date": "2026-12-13",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "Python",
+    "SQL",
+    "Thống kê",
+    "MLOps"
+   ],
+   "exp": "5+ năm",
+   "sections": [
+    [
+     "Giới thiệu",
+     [
+      "Company Introduction",
+      "Momo is one of Vietnam's leading fintech companies, serving more than 30 million users across payments, financial services, and everyday digital needs.",
+      "Our ambition is to become an AI-powered Financial Assistant for every Vietnamese."
+     ]
+    ],
+    [
+     "Mô tả công việc",
+     [
+      "As a Senior Data Scientist at MoMo, you will lead high-impact data science work across personalization, growth, risk, fraud, credit, or customer intelligence.",
+      "You will turn open-ended business questions into measurable solutions used at scale.",
+      "You will own projects from problem framing to production impact, influence product decisions, and help raise the quality of the wider Data Science community.",
+      "Personalization, recommendation, and customer growth",
+      "Risk, fraud, credit, and financial-services intelligence",
+      "Experimentation, forecasting, and strategic product analytics",
+      "Why work with us",
+      "Build products for more than 30 million users at one of Vietnam's leading fintech companies."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Experience in fintech, recommendation, risk, fraud, or credit.",
+      "Experience with large-scale data platforms, MLOps, or model monitoring."
+     ]
+    ]
+   ],
+   "logo": "logos/momo.png",
+   "last_seen": "2026-12-13"
+  },
+  {
+   "title": "Senior/Lead - Software Engineer, AI & Data Team",
+   "company": "MoMo",
+   "location": "Hồ Chí Minh",
+   "region": "VN",
+   "url": "https://momo.careers/jobs/senior-lead-software-engineer-ai-data-team-18479",
+   "source": "Trang công ty",
+   "date": "2026-12-13",
+   "level": [
+    "senior",
+    "lead"
+   ],
+   "skills": [
+    "Machine Learning",
+    "Data Quality",
+    "Python",
+    "MLOps",
+    "Kubernetes"
+   ],
+   "exp": "3–5 năm",
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "MoMo is the market leader in mobile payments in Vietnam.",
+      "We strive to make every transaction fast, easy, and safe.",
+      "Machine Learning is a core capability across our products, powering fraud detection, risk management, financial services, personalization, and many other experiences that impact millions of users…",
+      "We are looking for an experienced Machine Learning Engineer to join our Big Data & AI team.",
+      "In this role, you will bridge the gap between Machine Learning research and production systems, helping turn models into reliable, scalable, and high-impact products.",
+      "Build a large scale and high traffic microservices system;",
+      "Design, build, and maintain scalable ML systems that serve real-time and batch predictions at scale;",
+      "Develop feature pipelines, feature stores, model serving infrastructure, and data processing frameworks that power ML applications;"
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "3-5+ years of experience in software engineering, machine learning engineering, or related fields;",
+      "Strong software engineering fundamentals, including system design, distributed systems, APIs, testing, observability, and production operations;",
+      "Experience building and operating production-grade Machine Learning systems at scale;",
+      "Hands-on experience with data processing frameworks, ML pipelines, and model deployment infrastructure;",
+      "Solid understanding of Machine Learning concepts and the practical challenges of deploying and maintaining ML models in production;",
+      "Proficiency in Python and experience with modern ML and data engineering ecosystems;",
+      "Strong ownership mindset with a passion for building reliable, high-quality systems that deliver business impact;",
+      "Collaborative and pragmatic approach to working with Data Scientists, Engineers, Product Managers, and other stakeholders;"
+     ]
+    ]
+   ],
+   "logo": "logos/momo.png",
+   "last_seen": "2026-12-13"
+  },
+  {
+   "title": "Data Scientist II",
+   "company": "MoMo",
+   "location": "Hồ Chí Minh",
+   "region": "VN",
+   "url": "https://momo.careers/jobs/data-scientist-ii-19313",
+   "source": "Trang công ty",
+   "date": "2026-12-13",
+   "level": [
+    "mid"
+   ],
+   "skills": [
+    "Thống kê",
+    "Machine Learning",
+    "Mô hình rủi ro"
+   ],
+   "exp": "3+ năm",
+   "sections": [
+    [
+     "Giới thiệu",
+     [
+      "Company Introduction",
+      "Momo is one of Vietnam's leading fintech companies, serving more than 30 million users across payments, financial services, and everyday digital needs.",
+      "Our ambition is to become an AI-powered Financial Assistant for every Vietnamese."
+     ]
+    ],
+    [
+     "Mô tả công việc",
+     [
+      "Join MoMo's Data Science community to solve product and financial-services problems with statistics, experimentation, and machine learning.",
+      "Depending on your strengths, you may work on personalization, growth, risk, fraud, credit, or customer intelligence.",
+      "At level I, you will deliver well-scoped analyses and models with guidance.",
+      "At level II, you will own larger problem areas, work more independently, and partner with product and engineering teams to move solutions into production.",
+      "Recommendation, personalization, and customer growth",
+      "Risk, fraud, credit, and customer intelligence",
+      "Segmentation, forecasting, experimentation, and product measurement",
+      "Why work with us"
+     ]
+    ]
+   ],
+   "logo": "logos/momo.png",
+   "last_seen": "2026-12-13"
+  },
+  {
+   "title": "Data Engineer II",
+   "company": "MoMo",
+   "location": "Hồ Chí Minh",
+   "region": "VN",
+   "url": "https://momo.careers/jobs/data-engineer-ii-18840",
+   "source": "Trang công ty",
+   "date": "2026-12-13",
+   "level": [
+    "mid"
+   ],
+   "skills": [
+    "Machine Learning",
+    "Mô hình rủi ro",
+    "Java",
+    "Python",
+    "Spark",
+    "Docker",
+    "NoSQL",
+    "SQL"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "With an AI-first vision, MoMo’s data organization is scaling for many people, each with their own data needs.",
+      "Within AI & CreditTech, the Data is the backbone for MoMo's lending, credit risk, recovery, and decisioning products.",
+      "The team’s mission is to build the platform that makes their data's life easy: reliable pipelines, trustworthy risk-critical data, and self-service tools that let every credit and lending team move…",
+      "Cooperate with data stakeholders to define data models that fit their needs.",
+      "Develop batch and real-time data pipelines that feed our hungry Data Consumers (Data Analysts, ML Engineers, Data Scientists, Risk) that power credit scoring, fraud detection, lending decisions, and…",
+      "Monitor and maintain the data platform ecosystem to ensure the committed data SLAs with our Data Consumers.",
+      "Develop services and tools that enable data discovery across MoMo.",
+      "Develop services and tools for data observability and quality, so risk-critical credit data can be trusted before it drives a lending decision."
+     ]
+    ]
+   ],
+   "logo": "logos/momo.png",
+   "last_seen": "2026-12-13"
+  },
+  {
+   "title": "Data Scientist I, Hà Nội",
+   "company": "MoMo",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://momo.careers/jobs/data-scientist-i-18601",
+   "source": "Trang công ty",
+   "date": "2026-12-13",
+   "skills": [
+    "Machine Learning",
+    "A/B Testing",
+    "Mô hình rủi ro"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "MoMo is a FinTech startup that offers a mobile, electronic wallet and payment application for iOS and Android devices.",
+      "Its products help customers in Vietnam make nationwide cash transfers, pay more than 100 types of bills, recharge mobile phone accounts, settle personal loans, and purchase services such as software…",
+      "The Data Science team in Hanoi, part of the Technology Center, is responsible for developing Artificial Intelligence and Machine Learning systems like Recommendation Platform, Face Payment System,…",
+      "We do those systems by analyzing users’ behaviors and by extracting insights to design and implement new Machine Learning algorithms to help our users seamlessly engage with the MoMo app.",
+      "Recently, the team is trying to incorporate social signals by leveraging Social Graphs and Graph Mining techniques to support the user base growth and sales in MoMo",
+      "As a Senior Data Scientist in our dynamic Data Science team, you will play a crucial role in leveraging data-driven insights to enhance our products and services.",
+      "Building Machine Learning models using your core expertise.",
+      "Collaborate with Product and Business to define the Machine Learning product, focus on Personalization, Growth"
+     ]
+    ]
+   ],
+   "logo": "logos/momo.png",
+   "last_seen": "2026-12-13"
+  },
+  {
+   "title": "Senior - Machine Learning Engineer",
+   "company": "MoMo",
+   "location": "Hồ Chí Minh",
+   "region": "VN",
+   "url": "https://momo.careers/jobs/senior-machine-learning-engineer-engagement-personalization-18478",
+   "source": "Trang công ty",
+   "date": "2026-12-13",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "Machine Learning",
+    "A/B Testing",
+    "Python",
+    "Pandas",
+    "Scikit-learn",
+    "PyTorch",
+    "TensorFlow",
+    "Deep Learning"
+   ],
+   "exp": "3+ năm",
+   "sections": [
+    [
+     "Giới thiệu",
+     [
+      "Company Introduction",
+      "Momo is one of Vietnam's leading fintech companies, serving more than 30 million users across payments, financial services, and everyday digital needs.",
+      "Our ambition is to become an AI-powered Financial Assistant for every Vietnamese."
+     ]
+    ],
+    [
+     "Mô tả công việc",
+     [
+      "As a Senior Machine Learning Engineer, you will own the architecture and operation of production ML systems used at MoMo scale.",
+      "You will connect research and modeling work with dependable software, data, and platform foundations.",
+      "You will lead complex delivery, make key technical decisions, and mentor engineers while keeping model quality, reliability, speed, and cost in balance.",
+      "Large-scale personalization and recommendation systems",
+      "Reusable ML platforms, feature pipelines, and model serving",
+      "Reliability, monitoring, governance, and efficient model operations",
+      "Why work with us",
+      "Build products for more than 30 million users at one of Vietnam's leading fintech companies."
+     ]
+    ]
+   ],
+   "logo": "logos/momo.png",
+   "last_seen": "2026-12-13"
+  },
+  {
+   "title": "Senior AI Engineer, Inference",
+   "company": "MoMo",
+   "location": "Hồ Chí Minh",
+   "region": "VN",
+   "url": "https://momo.careers/jobs/ai-agent-engineer-ii-16905",
+   "source": "Trang công ty",
+   "date": "2026-12-13",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "LLM / GenAI",
+    "Computer Vision",
+    "Kubernetes",
+    "Python",
+    "AWS",
+    "GCP",
+    "Azure",
+    "SQL",
+    "NoSQL"
+   ],
+   "exp": "4+ năm",
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "We are seeking a Senior AI Engineer (Inference) to design, optimize, and scale high-performance AI inference systems in production;",
+      "This role focuses on serving large-scale AI models (LLMs, VLMs, Computer Vision models) with high throughput, low latency, and strong reliability.",
+      "You will work closely with AI researchers, backend engineers, and platform teams to deliver real-time AI capabilities powering millions of requests;",
+      "You are expected to deeply understand model inference optimization, distributed systems, GPU utilization, and production-grade deployment.",
+      "1. Inference System Design & Optimization",
+      "Design and implement high-performance inference pipelines for LLM/VLM/Computer Vision models;",
+      "Optimize latency, throughput, and memory usage (batching, caching, KV cache, quantization);",
+      "Deploy and tune inference engines such as: vLLM / Triton Inference Server / SGLang."
+     ]
+    ]
+   ],
+   "logo": "logos/momo.png",
+   "last_seen": "2026-12-13"
+  },
+  {
+   "title": "Staff Software, Engineering – Analytics Engineering, Core Data Science",
+   "company": "Pinterest",
+   "location": "Anywhere in the World",
+   "region": "REMOTE",
+   "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineering-analytics-engineering-core-data-science",
+   "source": "We Work Remotely",
+   "date": "2026-12-13",
+   "logo": "https://wwr-pro.s3.amazonaws.com/logos/0161/4203/logo.gif",
+   "exp": "6+ năm",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "Data Quality",
+    "SQL",
+    "Python",
+    "R",
+    "ETL",
+    "Thống kê"
+   ],
+   "sections": [
+    [
+     "Giới thiệu",
+     [
+      "Headquarters: San Francisco, CA, US; Remote, US",
+      "About Pinterest:",
+      "Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime."
+     ]
+    ],
+    [
+     "Mô tả công việc",
+     [
+      "Lead by example, and mentor a diverse team of analytics engineers with an inclusive culture.",
+      "Develop best practices for instrumentation and experimentation and communicate those to product engineering teams.",
+      "Build and prototype AI tools and analysis pipelines iteratively to provide insights at scale while developing comprehensive knowledge of data structures and metrics, advocating for changes where…",
+      "Use AI to accelerate analysis, prototyping, and iteration—drafting pipelines, exploring approaches, and automating repeatable documentation and QA—while applying judgment and verification to ensure…",
+      "Work closely with Data Scientists and Engineers to build tools and processes that enable self-service of key datasets, insights, and metric investigations.",
+      "Contribute to comprehensive documentation of tools and datasets, and drive the strategy for better data quality and data democratization within Pinterest.",
+      "Work cross-functionally to build and communicate key insights, collaborating with product managers, engineers, designers, and researchers to help build the next experiences on Pinterest."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "6+ years of experience working with data in a fast-paced, data-driven environment.",
+      "Ability to manipulate large data sets with high dimensionality and complexity; fluency in SQL (or other database languages) and a scripting language (Python or R), including nested data structure…",
+      "Experience conducting workflow orchestration and ETL/ELT with huge, complicated datasets and handling DAG data dependencies.",
+      "Consistent track record of supplying analytics solutions to existing teams, with the ability to take open-ended goals and scope them into defined, impactful objectives.",
+      "A team player able to partner with cross-functional leadership to quickly turn insights into actions, and an accountable operator who proactively identifies project opportunities amid competing…",
+      "Demonstrated ability to use AI to improve speed and quality in your day-to-day workflow, with a strong track record of critical evaluation and verification of AI-assisted work (testing,…",
+      "High integrity and ownership: you protect sensitive data, avoid over-reliance on AI, and remain accountable for final decisions and deliverables.",
+      "Bachelor's, Master's, or PhD in a quantitative field such as Computer Science, Statistics, Mathematics, or a related discipline, or equivalent experience."
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-13"
+  },
+  {
+   "title": "Staff Software Engineer, Infrastructure Data Engineering",
+   "company": "Pinterest",
+   "location": "Anywhere in the World",
+   "region": "REMOTE",
+   "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-infrastructure-data-engineering",
+   "source": "We Work Remotely",
+   "date": "2026-12-13",
+   "logo": "https://wwr-pro.s3.amazonaws.com/logos/0161/4203/logo.gif",
+   "level": [
+    "lead"
+   ],
+   "skills": [
+    "Python",
+    "SQL",
+    "ETL",
+    "Data Modeling",
+    "AWS",
+    "dbt"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Headquarters: New York, NY, US; Remote, US",
+      "About Pinterest:",
+      "Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime.",
+      "At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.",
+      "Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the flexibility to do your best work.",
+      "Creating a career you love?",
+      "It’s Possible.",
+      "At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we’re looking for candidates who are excited to be a part of that."
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-13"
+  },
   {
    "title": "Staff Software Engineer, Big Data Storage",
    "company": "Pinterest",
@@ -398,6 +969,116 @@
    "last_seen": "2026-12-13"
   },
   {
+   "title": "Nhân viên data (admin)",
+   "company": "CÔNG TY TRÁCH NHIỆM HỮU HẠN FM SUPPLY CHAIN VIỆT NAM",
+   "location": "Hưng Yên",
+   "region": "VN",
+   "url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-data-admin.35C8A738.html",
+   "source": "CareerViet",
+   "date": "2026-12-12",
+   "logo": "https://images.careerviet.vn/employer_folders/lot9/255299/113652tc_logo_fmlogistic_flat_nobackground.png",
+   "salary": "10–13 triệu",
+   "exp": "1+ năm",
+   "level": [
+    "junior"
+   ],
+   "skills": [
+    "Excel"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Làm việc với các khách hàng để nhận lịch giao hàng hằng ngày.",
+      "Phối hợp với đội ngũ vận hành thực hiện kế hoạch phân loại, xuất hàng và nhập hàng hằng ngày trên hệ thống.",
+      "Quản lý, kiểm soát chứng từ, tài liệu.",
+      "Nhập dữ liệu kịp thời trên hệ thống và bảo đảm tính chính xác của dữ liệu.",
+      "Đảm bảo tất cả các báo cáo được duy trì và cập nhật kịp thời.",
+      "Đảm bảo việc tuân thủ Kỷ luật, các quy định về An toàn, An ninh, Đảm bảo chất lượng và Vệ sinh.",
+      "Các công việc khác liên quan theo yêu cầu của Giám sát.",
+      "Làm việc theo ca:"
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Laptop",
+      "Chế độ bảo hiểm",
+      "Du Lịch",
+      "Phụ cấp",
+      "Đồng phục",
+      "Chế độ thưởng",
+      "Chăm sóc sức khỏe",
+      "Đào tạo"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-13"
+  },
+  {
+   "title": "Chuyên viên Phân tích định lượng (Quant)",
+   "company": "CÔNG TY CỔ PHẦN CHỨNG KHOÁN ASEAN",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-phan-tich-dinh-luong-quant.35C8A504.html",
+   "source": "CareerViet",
+   "date": "2026-12-12",
+   "logo": "https://images.careerviet.vn/employer_folders/lot0/292480/112704vuong.png",
+   "salary": "Thỏa thuận",
+   "skills": [
+    "Thống kê",
+    "Chuỗi thời gian",
+    "Python",
+    "Tiếng Anh"
+   ],
+   "exp": "1+ năm",
+   "level": [
+    "junior"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "1. Mục tiêu: Nghiên cứu và xây dựng các mô hình định lượng từ dữ liệu tài chính và thị trường chứng khoán.",
+      "Cung cấp cơ sở phân tích phục vụ lựa chọn cổ phiếu, xây dựng danh mục và đánh giá chiến lược đầu tư của Công ty.",
+      "2. Các nhiệm vụ:",
+      "a. Nghiên cứu và phát triển mô hình đầu tư",
+      "Thu thập, làm sạch và chuẩn hóa dữ liệu giá, khối lượng giao dịch, báo cáo tài chính và các dữ liệu liên quan; phối hợp với bộ phận dữ liệu để kiểm tra chất lượng và cập nhật dữ liệu phục vụ nghiên…",
+      "Nghiên cứu các yếu tố ảnh hưởng đến lợi suất và rủi ro; xây dựng mô hình sàng lọc, chấm điểm cổ phiếu, tín hiệu đầu tư hoặc phân bổ danh mục theo mục tiêu được giao.",
+      "b. Kiểm định và đánh giá mô hình",
+      "Thực hiện kiểm thử chiến lược trên dữ liệu lịch sử (backtest), kiểm định trên dữ liệu ngoài mẫu và phân tích các kịch bản thị trường."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "BẮT BUỘC - Thành thạo Python để xử lý dữ liệu và xây dựng mô hình",
+      "BẮT BUỘC - Ứng dụng AI trong công việc",
+      "Có khả năng nghiên cứu độc lập, tư duy phản biện và kiểm tra tính hợp lý của kết quả. Cẩn trọng trong xử lý dữ liệu và trình bày giả định.",
+      "Trình bày được kết quả phân tích cho người không chuyên về mô hình.",
+      "Đọc hiểu tài liệu chuyên môn và tài liệu kỹ thuật bằng tiếng Anh.",
+      "BẮT BUỘC:",
+      "Gửi kèm 01 sản phẩm liên quan đến đầu tư như danh mục đầu tư, bộ lọc cổ phiếu...",
+      "Ngành nghề: Chứng khoán, Tài chính / Đầu tư, Ngân hàng"
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Chế độ bảo hiểm",
+      "Du Lịch",
+      "Phụ cấp",
+      "Chế độ thưởng",
+      "Chăm sóc sức khỏe",
+      "Đào tạo",
+      "Tăng lương",
+      "Nghỉ phép năm"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-13"
+  },
+  {
    "title": "Senior Machine Learning & Industrial Data Specialist",
    "company": "Công Ty TNHH Mi-Jack Manufacturing Global Viet Nam",
    "location": "Hồ Chí Minh",
@@ -599,7 +1280,7 @@
    "source": "LinkedIn",
    "date": "2026-12-11",
    "logo": "https://media.licdn.com/dms/image/v2/D560BAQFkIb5S3ndNmw/company-logo_100_100/company-logo_100_100/0/1687408258858?e=2147483647&v=beta&t=J6Ul71teijMBiRRV3Zx1ljOmEijBb-2pkSKUDNbSLh4",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "skills": [
     "Power BI",
     "Tableau",
@@ -645,7 +1326,7 @@
    "level": [
     "senior"
    ],
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "skills": [
     "Machine Learning",
     "Thống kê",
@@ -922,7 +1603,7 @@
     ]
    ],
    "logo": "logos/nvidia.png",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-13"
   },
   {
    "title": "Nhân Viên Chăm Sóc Khách Hàng (Vận Hành Phần Mềm/Nghiệp Vụ Kế Toán)/Business Analyst (Omni-Channel/Accounting Software/AI Applications)/Chief Product Officer - CPO/Data Engineer/Data Engineer (Senior)/Tư Vấn Gia Hạn/Process Quality Assurance (PQA) (Junior)/Lái Xe Văn Phòng/Lễ Tân Văn Phòng/Manual Tester/Data Analyst/Process Quality Assurance (IT)/Talent Acquisition Business Partner (BO/IT)",
@@ -1220,6 +1901,119 @@
      ]
     ]
    ],
+   "last_seen": "2026-12-13"
+  },
+  {
+   "title": "BUSINESS INTELLIGENCE",
+   "company": "WeCopy Trade",
+   "location": "Thành phố Hồ Chí Minh",
+   "region": "VN",
+   "url": "https://glints.com/vn/opportunities/jobs/business-intelligence/502ee2a8-0d85-480f-ab28-e9f52a7e29c8",
+   "source": "Glints",
+   "date": "2026-12-11",
+   "logo": "https://images.glints.com/unsafe/glints-dashboard.oss-ap-southeast-1-internal.aliyuncs.com/company-logo/99bb63160f6cfcf768e55bc56194af09.png",
+   "exp": "1+ năm",
+   "level": [
+    "junior"
+   ],
+   "skills": [
+    "Power BI",
+    "SQL",
+    "Power Query / DAX",
+    "Data Quality",
+    "Thống kê",
+    "Data Modeling",
+    "Python",
+    "Excel",
+    "Tableau"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Data Analysis & Business Reporting",
+      "Gather and analyze reporting requirements from business teams, including Sales, Finance, Operations, and Customer Service.",
+      "Analyze sales, revenue, inventory, customer, and operational data to support business decision-making.",
+      "Develop and maintain KPI reports and performance dashboards.",
+      "Identify trends, anomalies, and business opportunities through data analysis.",
+      "Reconcile data between reports and source systems, investigate discrepancies, and support issue resolution.",
+      "BI Dashboard Development",
+      "Design, develop, and maintain dashboards and management reports using Power BI."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Salary: Negotiable",
+      "Equipment: Company provides full working devices and tools.",
+      "Career development: High promotion opportunities.",
+      "Welfare: Health insurance and other benefits according to company policy.",
+      "Additional perks: Company trip, regular Happy Hour, Year-End Party (YEP), etc.",
+      "Location and time:",
+      "WORK LOCATION: 45 Nguyễn Quý Cảnh Street, Bình Trưng Ward, Ho Chi Minh City",
+      "WORKING HOURS: Monday to Friday (weekends off), from 8:45 AM to 6:00 PM, lunch break from 12:00 PM – 1:00 PM"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-13"
+  },
+  {
+   "title": "Chuyên gia Kiến trúc dữ liệu (Data & AI Architect) - Hà Nội - TA105",
+   "company": "VPBank",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Chuy%C3%AAn-gia-Ki%E1%BA%BFn-tr%C3%BAc-d%E1%BB%AF-li%E1%BB%87u-%28Data-&-AI-Architect%29-H%C3%A0-N%E1%BB%99i-TA105/1367370866/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Trang công ty",
+   "date": "2026-12-11",
+   "exp": "7+ năm",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "Machine Learning",
+    "LLM / GenAI",
+    "MLOps",
+    "Data Warehouse",
+    "Data Governance",
+    "Data Modeling",
+    "SQL",
+    "NoSQL",
+    "Hadoop",
+    "ETL",
+    "Spark",
+    "Python",
+    "Scala",
+    "Tiếng Anh"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Các trách nhiệm chính",
+      "Directly support in completing the following tasks:",
+      "1a. Develop action plans related to data architecture, and related strategic initiatives.",
+      "1b. Build and approve operating procedures, accompanying professional documentation for data reporting service products",
+      "Fulfill the role of the main lead in the execution of:",
+      "2b. Propose target data architecture for specific requirements (CR/Projects) - design phase at Logical/Physical levels.",
+      "2c. Collaborate with internal EDA teams and related units during the implementation of relevant data initiatives (CR/Projects) - deployment phase.",
+      "2d. Provide periodic/ad-hoc consultations to the leadership regarding technology trends related to Data to choose suitable solutions for VPBank."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Thu nhập hấp dẫn, lương thưởng cạnh tranh theo năng lực",
+      "Thưởng các Ngày lễ, Tết (theo chính sách ngân hàng từng thời kỳ)",
+      "Được vay ưu đãi theo chính sách ngân hàng từng thời kỳ",
+      "Chế độ ngày phép hấp dẫn theo cấp bậc công việc",
+      "Bảo hiểm bắt buộc theo luật lao động + Bảo hiểm VPBank care cho CBNV tùy theo cấp bậc và thời gian công tác",
+      "Được tham gia các khóa đào tạo tùy thuộc vào Khung đào tạo cho từng vị trí",
+      "Thời gian làm việc: từ thứ 2 – thứ 6 & sáng thứ 7",
+      "Môi trường làm việc năng động, thân thiện, có nhiều cơ hội học đào tạo, học hỏi và phát triển; được tham gia nhiều hoạt động văn hóa thú vị (cuộc thi về thể thao, tài năng, hoạt động teambuiding...)"
+     ]
+    ]
+   ],
+   "logo": "logos/vpbank.png",
    "last_seen": "2026-12-13"
   },
   {
@@ -2254,7 +3048,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   {
    "title": "Chuyên Viên Phân Tích Dữ Liệu (Data Analyst)",
@@ -2314,7 +3108,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   {
    "title": "Data Engineer (Azure Databricks)",
@@ -2376,7 +3170,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   {
    "title": "CVCC Quản trị dữ liệu TSBĐ- Hà Nội- TA084",
@@ -3115,7 +3909,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   {
    "title": "Senior Data Scientist, Platform",
@@ -4138,6 +4932,72 @@
       "Creating a career you love?",
       "It’s Possible.",
       "At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we’re looking for candidates who are excited to be a part of that."
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-13"
+  },
+  {
+   "title": "ERP/CRM Data Operations Executive",
+   "company": "Source Of Asia",
+   "location": "Thành phố Hồ Chí Minh",
+   "region": "VN",
+   "url": "https://glints.com/vn/opportunities/jobs/erp-crm-data-operations-executive/4f63f9b0-4351-4740-bc45-7bcf02ee5de3",
+   "source": "Glints",
+   "date": "2026-12-07",
+   "logo": "https://images.glints.com/unsafe/glints-dashboard.oss-ap-southeast-1-internal.aliyuncs.com/company-logo/6c924f87ed6ac6239274182531d28eb8.jpg",
+   "exp": "1+ năm",
+   "level": [
+    "junior"
+   ],
+   "skills": [
+    "Data Quality",
+    "Data Governance",
+    "Excel",
+    "Thống kê",
+    "Google Sheets",
+    "Power Query / DAX",
+    "SQL",
+    "Tableau",
+    "Power BI",
+    "Python"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "1. Data quality management",
+      "Define and maintain data quality rules (completeness, accuracy, uniqueness, consistency, timeliness) for contacts, companies, leads, opportunities, products, vendors and projects.",
+      "Run regular audits; detect and merge duplicates, fix missing or wrong fields, standardise naming, addresses, phone numbers, industries and tags",
+      "Build and monitor data quality dashboards and share a monthly data health report.",
+      "2. Data governance",
+      "Write and maintain the data dictionary, naming conventions and data entry guidelines.",
+      "Define data ownership per object and department, and manage access rights with the Odoo admin.",
+      "Ensure compliance with Vietnam's Personal Data Protection Decree (Decree 13/2023) and GDPR for EU clients' data: consent, retention, deletion requests."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Bachelor's degree in Information Systems, Computer Science, Business Administration, Statistics or a related field",
+      "2–3 years of experience in data management, data quality, CRM/ERP administration or business analysis.",
+      "Hands-on experience with at least one ERP/CRM (Odoo strongly preferred; Salesforce, HubSpot, SAP, Dynamics accepted).",
+      "Advanced Excel / Google Sheets (pivot tables, XLOOKUP, Power Query); working knowledge of SQL.",
+      "Experience with data import/export, cleansing and migration projects.",
+      "Professional English (written and spoken); Vietnamese is a strong plus. French is a bonus"
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "We champion your growth, offering pathways to advance your career and celebrating your milestones along the way.",
+      "Our benefits package is designed to support your well-being, ensuring you feel valued and part of a team that's always moving forward.",
+      "Our consultancy transcends boundaries, tailored to meet the unique needs of each client, ensuring that your work is always fresh and impactful.",
+      "With us, every day is a new chapter of discovery. Our agile approach to business means you'll enjoy a rich variety of missions, constantly expanding your horizons.",
+      "We are a multicultural company located in Thao Dien, offering breathtaking views of Landmark 81 that inspire creativity and innovation.",
+      "career growth",
+      "vacation and leaves",
+      "flexible work hours"
      ]
     ]
    ],
@@ -5627,7 +6487,7 @@
    "level": [
     "senior"
    ],
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "skills": [
     "ETL",
     "Spark",
@@ -6196,7 +7056,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   {
    "title": "Cargowise Technical Trainee",
@@ -7311,7 +8171,7 @@
    "source": "LinkedIn",
    "date": "2026-12-03",
    "logo": "https://media.licdn.com/dms/image/v2/D560BAQFEYpC0UW-pZg/company-logo_100_100/B56aELTWs6HIAI-/0/1791190985760/hello_keheto_logo?e=2147483647&v=beta&t=ljl5Y0yXxvFyrt9mVAFmOi35lThUxJXuRrd7C9265aA",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "skills": [
     "Data Warehouse"
    ],
@@ -7406,7 +8266,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   {
    "title": "Data Scientist, Enterprise Analytics",
@@ -7556,6 +8416,20 @@
       "Annual Off-Sites"
      ]
     ]
+   ],
+   "last_seen": "2026-12-13"
+  },
+  {
+   "title": "Senior Power BI Developer",
+   "company": "Damen",
+   "location": "Haiphong",
+   "region": "VN",
+   "url": "https://www.linkedin.com/jobs/view/4465633503",
+   "source": "LinkedIn",
+   "date": "2026-12-03",
+   "logo": "https://media.licdn.com/dms/image/v2/C560BAQGrc9R5PBMStg/company-logo_100_100/company-logo_100_100/0/1630636269921?e=2147483647&v=beta&t=fC7T6zKnBkK6BqcZTECuwQ7bUvwtVhClsS-1mZaXIkI",
+   "level": [
+    "senior"
    ],
    "last_seen": "2026-12-13"
   },
@@ -10490,7 +11364,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   {
    "title": "AI Engineer",
@@ -10535,7 +11409,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   {
    "title": "Senior AI Engineer",
@@ -11546,7 +12420,7 @@
    "level": [
     "senior"
    ],
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "skills": [
     "Machine Learning",
     "Data Quality",
@@ -11665,7 +12539,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   {
    "title": "Cộng Tác Viên Thu Thập Dữ Liệu",
@@ -12740,7 +13614,7 @@
    "source": "LinkedIn",
    "date": "2026-11-27",
    "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHNV1DPBFCCEw/company-logo_100_100/company-logo_100_100/0/1719587181974/ntt_data_inc_logo?e=2147483647&v=beta&t=8j9xIeED4Yfu6ShBiPz8DmEvpcgcaqz5yQV5QIlnong",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "skills": [
     "LLM / GenAI",
     "Data Quality",
@@ -12848,7 +13722,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   {
    "title": "Engineering Manager, Analytics",
@@ -13889,7 +14763,7 @@
    "source": "LinkedIn",
    "date": "2026-11-26",
    "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQE7MK0289c3WQ/company-logo_100_100/B4DZ48c1XBJUAI-/0/1779130652451/concentrix_logo?e=2147483647&v=beta&t=CdZ0Yg3DL4LwH11dXhnRgc6uIagFF7i1oHfYvffcOC0",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "skills": [
     "SQL",
     "ETL",
@@ -15072,6 +15946,20 @@
    "last_seen": "2026-12-13"
   },
   {
+   "title": "CRM Senior Data Analyst",
+   "company": "Abbott",
+   "location": "Ho Chi Minh City Metropolitan Area",
+   "region": "VN",
+   "url": "https://www.linkedin.com/jobs/view/4490327396",
+   "source": "LinkedIn",
+   "date": "2026-11-25",
+   "logo": "https://media.licdn.com/dms/image/v2/D560BAQFgKiVB5rm6zQ/company-logo_100_100/B56Zi9acl2HMAQ-/0/1755524485091/abbott__logo?e=2147483647&v=beta&t=DGP3UC753Z_3loRAudC6V5JuXBxEYqRObh5RVhTO-OE",
+   "level": [
+    "senior"
+   ],
+   "last_seen": "2026-12-13"
+  },
+  {
    "title": "Senior Data Engineer",
    "company": "Amaris Consulting  | Part of Mantu",
    "location": "Ho Chi Minh City",
@@ -15181,7 +16069,7 @@
    "source": "LinkedIn",
    "date": "2026-11-24",
    "logo": "https://media.licdn.com/dms/image/v2/D560BAQGrzoZ-_b6rNw/company-logo_100_100/B56Z880LM4HcAM-/0/1783431738372/opswat_logo?e=2147483647&v=beta&t=MMnDo2aTGcWiTifyaaWEJuYgs8TVGjQtt3DW1QJTK6Y",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "skills": [
     "dbt",
     "Azure",
@@ -15880,7 +16768,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   {
    "title": "Thực Tập Sinh Data Analytics",
@@ -17880,7 +18768,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   {
    "title": "Thực Tập Sinh Marketing Data",
@@ -19551,7 +20439,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   {
    "title": "Senior Data Engineer (Databricks, GCP)",
@@ -20162,7 +21050,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   {
    "title": "Data Analyst - Tableau",
@@ -21779,7 +22667,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   {
    "title": "Head of Data Analytics & AI",
@@ -22786,7 +23674,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   {
    "title": "Data Scientist – ID2643",
@@ -23966,7 +24854,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   {
    "title": "Senior Data Scientist",
@@ -24322,7 +25210,6 @@
   "https://www.vietnamworks.com/goertek-management-trainee-program-2027-1795084473567799099-2133267-jv",
   "https://www.vietnamworks.com/hr-trainee-1796720962747023851-2139420-jv",
   "https://www.vietnamworks.com/industrial-trainee-coffee-operations-full-time-job-1796198612968621996-2137727-jv",
-  "https://www.vietnamworks.com/project-commercial-trainee-1794544609040301720-2131056-jv",
   "https://www.vietnamworks.com/sales-coordinator-trainee-2139232-jv",
   "https://www.vietnamworks.com/sales-trainee-concrete-2126239-jv",
   "https://www.vietnamworks.com/sales-trainee-nationwide-1796032618274205474-2134261-jv",
