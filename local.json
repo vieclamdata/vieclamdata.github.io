@@ -1,6 +1,361 @@
 {
- "updated": "2026-12-15T12:01+00:00",
+ "updated": "2026-12-16T06:01+00:00",
  "jobs": [
+  {
+   "title": "Automation Tester– Data & AI Products",
+   "company": "Công ty Cổ phần Công nghệ KiotViet",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://www.topcv.vn/viec-lam/automation-tester-data-ai-products/2353159.html",
+   "source": "TopCV",
+   "date": "2026-12-16",
+   "logo": "https://cdn-new.topcv.vn/unsafe/150x/https://static.topcv.vn/company_logos/cong-ty-co-phan-cong-nghe-kiotviet-64085ad510ded.jpg",
+   "salary": "20–25 triệu",
+   "exp": "2+ năm",
+   "level": [
+    "mid"
+   ],
+   "skills": [
+    "SQL",
+    "Python",
+    "Git"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Về KiotViet:",
+      "Sản phẩm công nghệ của KiotViet được nghiên cứu và sáng tạo tại Việt Nam, bởi kỹ sư phần mềm Việt, dựa vào đóng góp từ hàng trăm nghìn chủ doanh nghiệp, với sứ mệnh mang lại giá trị cho cộng đồng…",
+      "KiotViet cam kết đồng hành cùng cộng đồng kinh doanh vừa, nhỏ và siêu nhỏ.",
+      "Với hơn 15 năm và trên 1,500 con người để tạo nên một KiotViet của ngày hôm nay, chúng tôi hiểu rằng các thành viên, từ quá khứ tới tương lai, là nền tảng cho KiotViet của ngày hôm nay và bệ phóng để…",
+      "KiotViet cam kết một môi trường làm việc chia sẻ thành công, cùng chung trách nhiệm.",
+      "Bạn sẽ làm gì:",
+      "Tham gia xây dựng và duy trì hệ thống đánh giá chất lượng cho các sản phẩm AI Agent.",
+      "Vai trò tập trung vào việc đảm bảo sản phẩm AI mang lại giá trị thực tế cho khách hàng, xác định và cải thiện các vấn đề chất lượng thông qua phân tích dữ liệu và đánh giá liên tục."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "B1. Năng lực kiểm thử - bắt buộc",
+      "Automation là công cụ; tư duy kiểm thử mới là nghề;",
+      "SQL & API testing: sử dụng thành thạo SQL để truy vấn, đối chiếu và xác minh dữ liệu; kiểm thử API (Postman, REST...) để kiểm tra logic phía backend độc lập với giao diện;",
+      "Tư duy phân tích & risk-based testing: biết ưu tiên vùng rủi ro cao trong phạm vi được giao khi thời gian có hạn;",
+      "Kiến thức miền: hiểu nghiệp vụ bán lẻ/POS (bán hàng, hoá đơn, tồn kho, thanh toán...) là một lợi thế ;",
+      "Độ nhạy bén phát hiện lỗi:",
+      "Đánh giá được bất thường ngay cả khi tính năng đã \"đúng theo spec\";",
+      "Tư duy phản biện - hỏi \"nếu... thì sao?\", không mặc định tài liệu là chân lý;"
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Bạn sẽ nhận được gì:",
+      "Mức lương khởi điểm đứng đầu thị trường, tương xứng với năng lực và kinh nghiệm làm việc;",
+      "Thưởng hiệu quả làm việc lên đến 2 tháng lương; Thưởng cuối năm;",
+      "Làm việc từ Thứ 2 – Thứ 6, giờ làm việc linh hoạt;",
+      "Được hưởng các quyền lợi và chế độ theo luật quy định (Các ngày nghỉ lễ, BHXH, BHYT...)",
+      "Thưởng lễ, Tết, sinh nhật các chế độ đãi ngộ dành cho người thân, và các hoạt động thú vị khác trong năm;",
+      "Chăm sóc sức khoẻ : Khám sức khoẻ định kỳ hàng năm, Bảo hiểm sức khoẻ cao cấp dành cho Level 3-3 trở lên theo quy định của công ty;",
+      "Làm việc trong môi trường trẻ trung, năng động; Không gian làm việc đẹp, không gian pantry rộng rãi;"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-16"
+  },
+  {
+   "title": "Trưởng Nhóm Data Scientist Credit Scoring",
+   "company": "CÔNG TY CỔ PHẦN DỊCH VỤ FINCON GLOBAL",
+   "location": "Hồ Chí Minh (mới)",
+   "region": "VN",
+   "url": "https://www.topcv.vn/viec-lam/truong-nhom-data-scientist-credit-scoring/2379056.html",
+   "source": "TopCV",
+   "date": "2026-12-16",
+   "logo": "https://cdn-new.topcv.vn/unsafe/150x/https://static.topcv.vn/company_logos/7ZzOY6aHWlFUP11do1sZizbcrWJ2yerN_1795761842____073c5535ffb1d2609cc2b1322778504c.jpg",
+   "salary": "Đến 60 triệu",
+   "level": [
+    "lead"
+   ],
+   "exp": "3+ năm",
+   "skills": [
+    "Mô hình rủi ro",
+    "Machine Learning",
+    "Thống kê",
+    "Data Quality",
+    "Kinh tế lượng",
+    "SQL",
+    "Python",
+    "Pandas",
+    "Scikit-learn",
+    "Tiếng Anh",
+    "Data Governance"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Fincon đang xây dựng bộ mô hình chấm điểm tín dụng riêng, gồm điểm hồ sơ (A-Score), điểm hành vi (B-Score) và điểm thu hồi nợ (C-Score), áp dụng cho các sản phẩm cho vay số của khách hàng cá nhân và…",
+      "Chuyên viên Khoa học dữ liệu là lực lượng trực tiếp xây dựng, kiểm định và vận hành các mô hình này dưới sự điều hành của Credit Risk Lead.",
+      "Đây là những vị trí đầu tiên của đội, tham gia từ giai đoạn chuẩn bị dữ liệu và định hình phương pháp.",
+      "A. Xây dựng mô hình",
+      "Xây dựng mô hình chấm điểm theo phương pháp thẻ điểm: phân nhóm biến, WoE, IV, hồi quy logistic, quy đổi điểm và lý do điểm.",
+      "Xây dựng mô hình đối chứng bằng học máy (như LightGBM, XGBoost) và so sánh công bằng với thẻ điểm.",
+      "Thiết kế biến từ dữ liệu giải ngân, trả nợ, tất toán, quá hạn và hồ sơ; xử lý dữ liệu khai báo chưa xác minh.",
+      "Tham gia xây dựng A-Score, B-Score và C-Score theo lộ trình của Credit Risk Lead."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Kinh nghiệm và kỹ năng",
+      "Tốt nghiệp đại học trở lên các ngành Toán, Thống kê, Khoa học dữ liệu, Kinh tế lượng, Tài chính hoặc tương đương.",
+      "Tối thiểu 3 năm kinh nghiệm khoa học dữ liệu hoặc phân tích rủi ro tín dụng, trong đó đã tham gia xây dựng hoặc giám sát ít nhất một mô hình chấm điểm tín dụng.",
+      "Thành thạo SQL và Python (pandas, scikit-learn).",
+      "Hiểu phương pháp thẻ điểm, hồi quy logistic và các chỉ số KS, Gini, PSI; biết các mô hình học máy dạng cây.",
+      "Viết được báo cáo và tài liệu mô hình rõ ràng; đọc hiểu tài liệu chuyên môn tiếng Anh.",
+      "Ưu tiên",
+      "Kinh nghiệm tại ngân hàng, công ty tài chính tiêu dùng hoặc công ty công nghệ tài chính; với dữ liệu khoản vay, trả nợ, quá hạn và thu hồi."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Làm việc từ thứ Hai đến thứ Sáu, 08h30–12h00 và 13h00–17h30.",
+      "Trực tiếp xây dựng bộ mô hình chấm điểm tín dụng từ đầu của công ty, được hướng dẫn trực tiếp bởi Credit Risk Lead.",
+      "Lương tháng 13 và thưởng hiệu quả công việc theo chính sách công ty.",
+      "Tham gia bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp theo quy định của pháp luật. Các chính sách phúc lợi theo quy định nhà nước.",
+      "Phúc lợi riêng gồm khám sức khỏe, bảo hiểm sức khỏe, du lịch,.....",
+      "Làm việc từ thứ Hai đến thứ Sáu, 08h30–12h00 và 13h00–17h30.",
+      "Trực tiếp xây dựng bộ mô hình chấm điểm tín dụng từ đầu của công ty, được hướng dẫn trực tiếp bởi Credit Risk Lead.",
+      "Lương tháng 13 và thưởng hiệu quả công việc theo chính sách công ty."
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-16"
+  },
+  {
+   "title": "Chuyên Viên Master Data",
+   "company": "Tập Đoàn Vàng Bạc Đá Quý DOJI",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://www.topcv.vn/viec-lam/chuyen-vien-master-data/2380141.html",
+   "source": "TopCV",
+   "date": "2026-12-16",
+   "logo": "https://cdn-new.topcv.vn/unsafe/150x/https://static.topcv.vn/company_logos/90u6JbOSkoB2QOGNNOm7DatkACIY36j5_1703823314____c2186b0a69379e9fbc5aab78625f74c5.png",
+   "salary": "Thỏa thuận",
+   "exp": "2+ năm",
+   "level": [
+    "mid"
+   ],
+   "skills": [
+    "Data Governance",
+    "Power Query / DAX",
+    "Excel",
+    "Tiếng Anh"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Tiếp nhận, phân tích và xử lý yêu cầu tạo mới, chỉnh sửa mã từ các phòng ban theo thời hạn cam kết (SLA).",
+      "Tạo mới, cập nhật, khóa và mở khóa dữ liệu trên SAP S/4HANA gồm Material Master (Article Master), Business Partner, Pricing Condition, BOM, Purchasing Info Record và Source List.",
+      "Duy trì nhóm và loại vật tư, đơn vị tính, tỷ lệ quy đổi, nhóm định giá, thuế, số lô, số sê-ri, đặc tính và phân loại vật tư.",
+      "Đảm bảo mã hàng, mã vạch, giá bán, khuyến mãi, danh mục cửa hàng và nhân viên bán hàng được đồng bộ đầy đủ, chính xác sang hệ thống POS.",
+      "Theo dõi luồng tích hợp qua IDoc, API hoặc middleware, phối hợp với bộ phận CNTT xử lý lỗi và đối soát dữ liệu giữa SAP S/4HANA và POS hằng tuần.",
+      "Thiết lập, cập nhật giá mua, giá bán và chương trình khuyến mãi theo phê duyệt của bộ phận Kinh doanh hoặc Marketing. Kiểm tra giá trên POS trước ngày áp dụng.",
+      "Rà soát, xử lý dữ liệu trùng lặp, thiếu hoặc sai chuẩn và thực hiện cập nhật hàng loạt. Xây dựng, theo dõi các chỉ số về độ đầy đủ, độ chính xác và thời gian xử lý yêu cầu.",
+      "Hướng dẫn nhân viên các phòng ban và cửa hàng áp dụng chuẩn dữ liệu. Hỗ trợ người dùng xử lý các yêu cầu về phần mềm và phân quyền."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Tốt nghiệp đại học chuyên ngành Hệ thống thông tin, Công nghệ thông tin, Kinh tế, Kế toán, Quản trị chuỗi cung ứng hoặc chuyên ngành tương đương...",
+      "Có tối thiểu 02 năm kinh nghiệm làm Master Data hoặc vận hành hệ thống SAP S/4HANA.",
+      "Ưu tiên ứng viên từng quản trị dữ liệu gốc trên ERP, CRM hoặc POS tại doanh nghiệp lớn và có kinh nghiệm quản lý yêu cầu hỗ trợ (ticket).",
+      "Hiểu cấu trúc và các màn hình dữ liệu (view) của Material Master, Business Partner và Pricing Condition.",
+      "Nắm được luồng nghiệp vụ cơ bản của phân hệ MM, SD và các nghiệp vụ FI liên quan đến dữ liệu gốc.",
+      "Hiểu cách hệ thống POS tại cửa hàng xử lý dữ liệu hàng hóa, giá bán và khuyến mãi.",
+      "Thành thạo VLOOKUP/XLOOKUP, PivotTable và Power Query trong Excel để xử lý, đối soát khối lượng dữ liệu lớn.",
+      "Đọc hiểu tài liệu tiếng Anh chuyên ngành."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "1/Lương chính: thỏa thuận theo năng lực",
+      "Lương thỏa thuận theo năng lực và kinh nghiệm thực tế của ứng viên và các loại phụ cấp theo yêu cầu công việc...;",
+      "Lương tháng 13 bằng từ 1-5 tháng lương thỏa thuận.",
+      "2/Thưởng:",
+      "Thưởng định kỳ theo kết quả kinh doanh chung của Tập đoàn theo quý và theo năm;",
+      "Thưởng đột xuất theo chương trình chung của Tập đoàn;",
+      "Thưởng đột xuất theo thành tích đặc biệt và hoặc các sáng kiến cải tiến trong công việc.",
+      "Được hưởng đầy đủ các chế độ phúc lợi cơ bản theo quy định của nhà nước ngay sau kết thúc thời gian thử việc bao gồm BHXH, BHYT, BHTN, chế độ Khám sức khỏe định kỳ...;"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-16"
+  },
+  {
+   "title": "Data Analysis Specialist",
+   "company": "CHI NHÁNH LONG BÌNH CÔNG TY TNHH OLAM VIỆT NAM",
+   "location": "Đồng Nai (mới)",
+   "region": "VN",
+   "url": "https://www.topcv.vn/viec-lam/data-analysis-specialist/2309444.html",
+   "source": "TopCV",
+   "date": "2026-12-16",
+   "logo": "https://cdn-new.topcv.vn/unsafe/150x/https://static.topcv.vn/company_logos/Mrocb6NIXPFfUqKyOIaZWanywIcG8FFO_1781764363____f8d6ef3e7846aed17bc98d5b96708653.png",
+   "salary": "Thỏa thuận",
+   "exp": "5+ năm",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "Tiếng Anh"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "As a Data Analysis Specialist, you will analyze manufacturing and operational data to identify opportunities for improving production efficiency and reducing operational costs.",
+      "You will translate complex data into actionable insights, identify key trends, and provide data-driven recommendations to support senior leadership in business decision-making.",
+      "Process Optimization: Analyze end-to-end manufacturing processes to identify bottlenecks, eliminate waste, and implement cost-saving efficiency improvements.",
+      "Data Analysis & Reporting: Monitor and evaluate manufacturing-related data to deliver comprehensive reports and insights to department leaders upon request.",
+      "Strategic Insight: Track and analyze industry trends to provide data-driven recommendations that support high-level business decisions.",
+      "Market Trends & Insights: Analyze business trends to extract actionable insights, identifying key areas for future growth and continuous improvement.",
+      "Identify market trends and strategic insights to define future priorities and operational improvements"
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Background in Finance & Accounting.",
+      "At least 5 years of experience.",
+      "Expectation working date: ASAP",
+      "Strong English communication skills (verbal and written)"
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Thưởng T13 & KPI",
+      "Cơm trưa, giữa ca tại canteen nhà máy",
+      "Quà các dịp lễ, Tết, ...",
+      "Tham gia BH đầy đủ, BH sức khỏe, BH tai nạn",
+      "Thưởng T13 & KPI",
+      "Cơm trưa, giữa ca tại canteen nhà máy",
+      "Quà các dịp lễ, Tết, ...",
+      "Tham gia BH đầy đủ, BH sức khỏe, BH tai nạn"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-16"
+  },
+  {
+   "title": "Nhân Viên Kiểm Soát Dữ Liệu - Data Clerk",
+   "company": "Công Ty TNHH Kerry Integrated Logistics (Hưng Yên)",
+   "location": "Hồ Chí Minh",
+   "region": "VN",
+   "url": "https://jobsgo.vn/viec-lam/nhan-vien-kiem-soat-du-lieu-data-clerk-30142093882.html#rc=job_list__item",
+   "source": "JobsGo",
+   "date": "2026-12-16",
+   "logo": "https://media.jobsgo.vn/media/img/employer/242091-200x200.jpg?v=1797394914",
+   "salary": "8–11 triệu",
+   "skills": [
+    "Tiếng Anh"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Thực hiện các giao dịch trong hệ thống cho các quy trình xuất hàng/nhập hàng.",
+      "Soạn thảo và quản lý tất cả các chứng từ về kiểm kê theo chu kỳ, giao nhận hàng hóa, đơn đặt hàng từ đơn vị phụ trách vận chuyển, lưu trữ tất cả hồ sơ bản mềm và bản cứng.",
+      "Giao tiếp, trao đổi với khách hàng qua email/điện thoại để tiến hành các giao dịch trên hệ thống.",
+      "Hỗ trợ hoàn tất Bảng kê dịch vụ (debit notes) & các yêu cầu đặt hàng đối với nguyên vật liệu, vật tư.",
+      "Các nhiệm vụ khác được phân công bởi quản lý.",
+      "Thực hiện các giao dịch trong hệ thống cho các quy trình xuất hàng/nhập hàng.",
+      "Soạn thảo và quản lý tất cả các chứng từ về kiểm kê theo chu kỳ, giao nhận hàng hóa, đơn đặt hàng từ đơn vị phụ trách vận chuyển, lưu trữ tất cả hồ sơ bản mềm và bản cứng.",
+      "Giao tiếp, trao đổi với khách hàng qua email/điện thoại để tiến hành các giao dịch trên hệ thống."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Bằng cấp chuyên môn: Tốt nghiệp cao đẳng/đại học trở lên.",
+      "Kinh nghiệm: Từ 6 tháng kinh nghiệm bất kỳ các vị trí ngành logistics/warehouse.",
+      "Kỹ năng: Thành thạo tin học văn phòng. Tiếng Anh đọc hiểu tốt, sử dụng được trong công việc."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Thu nhập và phúc lợi cạnh tranh.",
+      "Thử việc được nhận 100% lương như chính thức, được đóng đầy đủ BH từ thử việc.",
+      "Hưởng đầy đủ các chế độ: BHXH, BHYT theo luật định.",
+      "Thưởng lễ tết, lương tháng 13, review lương định kỳ hàng năm.",
+      "Du lịch thường niên, cấp đồng phục, trang thiết bị cần thiết trong quá trình làm việc.",
+      "Thời gian làm việc: 8h - 17h, thứ 2 - thứ 7.",
+      "Được đào tạo và phát triển trong môi trường tập đoàn quốc tế.",
+      "Cơ hội thăng tiến rõ ràng, sếp thân thiện, team hỗ trợ nhiệt tình."
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-16"
+  },
+  {
+   "title": "Nhân Viên Hỗ Trợ Sau Vay Ngân Hàng | Data Ngân Hàng Cấp | Thử Việc 2 Tháng Nhận 100% Lương",
+   "company": "Công Ty TNHH Vietnam Concentrix Services",
+   "location": "",
+   "region": "VN",
+   "url": "https://vieclam24h.vn/cham-soc-khach-hang/nhan-vien-ho-tro-sau-vay-ngan-hang-data-ngan-hang-cap-thu-viec-2-thang-nhan-100-luong-c30p210000187id201021426.html",
+   "source": "Vieclam24h",
+   "date": "2026-12-16",
+   "logo": "https://cdn1.vieclam24h.vn/images/employer_avatar/2026/02/24/cnx_full-color_177192005644.jpg?v=220513",
+   "salary": "15–20 triệu",
+   "exp": "0–1 năm",
+   "level": [
+    "intern"
+   ],
+   "skills": [],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Làm việc 100% tại văn phòng, gọi điện cho khách hàng theo danh sách công ty cung cấp sẵn.",
+      "Đại diện các ngân hàng đối tác, nhắc lịch thanh toán khoản vay và các khoản phí đến hạn.",
+      "Hướng dẫn phương thức thanh toán, giải đáp thắc mắc và hỗ trợ khách hàng.",
+      "Cập nhật kết quả cuộc gọi, ghi nhận thông tin và phản hồi trên hệ thống.",
+      "KHÔNG SALES, không tự tìm khách hàng, không đi thị trường."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Không yêu cầu kinh nghiệm, được đào tạo nghiệp vụ từ đầu.",
+      "Tốt nghiệp THCS trở lên, không yêu cầu chuyên ngành.",
+      "Giao tiếp tốt, giọng nói rõ ràng, dễ nghe.",
+      "Biết sử dụng máy tính cơ bản, có tinh thần học hỏi và trách nhiệm.",
+      "Sẵn sàng làm việc theo KPI, có khả năng trao đổi và thuyết phục khách hàng.",
+      "Phù hợp với ứng viên mới ra trường hoặc muốn chuyển sang công việc văn phòng.",
+      "Trung học"
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Tổng thu nhập: 15–20 triệu/tháng tùy hiệu quả công việc.",
+      "Lương cứng: 6.470.000đ/tháng + hoa hồng KPI + thưởng.",
+      "Giai đoạn đào tạo 2 tháng đầu: thu nhập khoảng 8–9 triệu/tháng.",
+      "Sau đào tạo: thu nhập mục tiêu 12–19 triệu/tháng, có thể cao hơn theo hiệu suất.",
+      "Được Team Lead đào tạo nghiệp vụ ngân hàng và kỹ năng xử lý tình huống.",
+      "Thử việc hưởng 100% lương cơ bản.",
+      "BHXH, BHYT, BHTN và bảo hiểm 24/7.",
+      "14 ngày phép/năm, lương tháng 13 theo chính sách."
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-16"
+  },
   {
    "title": "Cộng Tác Viên Xử Lý Dữ Liệu Hình Ảnh",
    "company": "Công ty TNHH LTS Global Digital Services",
@@ -46,7 +401,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "ETL Engineer",
@@ -96,7 +451,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Data Engineer - Data Lakehouse",
@@ -146,7 +501,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Data Analyst",
@@ -220,7 +575,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Thực Tập Sinh Data Research",
@@ -275,10 +630,10 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
-   "title": "Nhân viên Kinh doanh & Phân tích Dữ liệu (tiếng nhật N2) - OPEN FOR FRESHER",
+   "title": "Nhân Viên Kinh Doanh & Phân Tích Dữ Liệu (Tiếng Nhật N2) - Open For Fresher",
    "company": "Công Ty TNHH Reeracoen Việt Nam",
    "location": "Hồ Chí Minh",
    "region": "VN",
@@ -337,7 +692,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Nhân Viên Xử Lý Dữ Liệu (Không Phải DA/BA/DE)",
@@ -383,7 +738,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Chuyên Viên Quản Trị Dữ Liệu (Data Governance)",
@@ -443,7 +798,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Senior Data Engineer | Thưởng Sign On, Thử Việc 100% Lương",
@@ -518,7 +873,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Chuyên Viên CRM & Phân Tích Dữ Liệu - Hóc Môn/Quận 12 - Thu Nhập Cạnh Tranh + Lương/Thưởng/KPI",
@@ -580,7 +935,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Data Governance Engineer Leader",
@@ -642,7 +997,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Data Analytics & Business Intelligence Specialist",
@@ -829,7 +1184,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Chuyên Viên Bảo Vệ Dữ Liệu & Kiểm Soát Truy Cập Dữ Liệu - Data Compliance",
@@ -889,7 +1244,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Data Technical Consultant (BI/AI Agent/POC)",
@@ -945,7 +1300,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Thực Tập Sinh Phân Tích Dữ Liệu (Data Analyst Interns)",
@@ -1003,7 +1358,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "AI & Data Engineer Intern",
@@ -1067,7 +1422,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Nhân Viên Gắn Nhãn Dữ Liệu Tiếng Anh",
@@ -1180,7 +1535,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Data Engineer",
@@ -1243,7 +1598,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Data Analyst (Junior)",
@@ -1308,7 +1663,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Nhân Viên Trực Page Thẩm Mỹ  Fulltime LC 7 Triệu + Phụ Cấp + 5k/ 1 Data + Thưởng",
@@ -1360,7 +1715,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Data Product Engineer Leader",
@@ -1426,7 +1781,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Data Collection Project Coordinator",
@@ -1484,7 +1839,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Nhân Viên Kiểm Soát Dữ Liệu - Data Clerk",
@@ -1536,7 +1891,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Quality Assurance Engineer/Tester (DATA)",
@@ -1608,7 +1963,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -1676,7 +2031,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -1737,7 +2092,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -1757,7 +2112,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -1827,7 +2182,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -1848,7 +2203,7 @@
     ]
    ],
    "logo": "https://media.jobsgo.vn/media/img/employer/14813-200x200.jpg?v=1596764625",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -1871,7 +2226,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -1891,7 +2246,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -1911,7 +2266,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -1930,7 +2285,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -1993,7 +2348,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2013,7 +2368,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2038,7 +2393,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2061,7 +2416,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2085,7 +2440,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2159,7 +2514,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2179,7 +2534,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2202,7 +2557,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2226,7 +2581,7 @@
     ]
    ],
    "logo": "logos/axon.png",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2252,7 +2607,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2275,7 +2630,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2295,7 +2650,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2320,7 +2675,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2343,7 +2698,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2363,7 +2718,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2383,7 +2738,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2403,7 +2758,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2423,7 +2778,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2443,7 +2798,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2466,7 +2821,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2488,7 +2843,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Database Developer (SQL)",
@@ -2510,7 +2865,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2530,7 +2885,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2550,7 +2905,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2570,7 +2925,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2590,7 +2945,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2610,7 +2965,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2630,7 +2985,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2650,7 +3005,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2672,7 +3027,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2692,7 +3047,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2712,7 +3067,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2732,7 +3087,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2755,7 +3110,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2778,7 +3133,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2801,7 +3156,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2826,7 +3181,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2846,7 +3201,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2869,7 +3224,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2891,7 +3246,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2915,7 +3270,7 @@
     ]
    ],
    "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQHsJzS2oEQNBw/company-logo_100_100/B4EaCPcuf1IUAI-/0/1789113067763/global_fashion_group_logo?e=2147483647&v=beta&t=tWAfIzBdAMNr4or2N9-u5rUWrOaXjgSb_S3Yv46S9qk",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2935,7 +3290,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -2955,7 +3310,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -3020,7 +3375,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Chuyên Viên Quản Lý Khách Hàng (KHCN/KHƯT) – Có Sẵn Book & Data – Hà Nội (306 Tây Sơn)",
@@ -3073,7 +3428,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Chuyên Gia Phân Tích Dữ Liệu Khách Hàng Và Đánh Giá Hiệu Quả",
@@ -3130,7 +3485,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Data Analyst - Yêu Cầu Có Kinh Nghiệm Mảng Game (Middle/Senior)",
@@ -3210,7 +3565,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Nhân Viên Phòng Data (Không Yêu Cầu Kinh Nghiệm)",
@@ -3322,7 +3677,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Nhân Viên Dán Nhãn Dữ Liệu (Data Labelling) - Community Safety Representative",
@@ -3382,7 +3737,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Trưởng Phòng Big Data - Tiếng Trung",
@@ -3440,7 +3795,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Kỹ Sư Phát Triển AI & Big Data - Tiếng Trung",
@@ -3499,7 +3854,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Founding Technical Lead – AI, Data & Digital Transformation",
@@ -3628,7 +3983,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Data Engineer (Data Platform)",
@@ -3772,7 +4127,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Head Office - Data Processing Staff",
@@ -3957,7 +4312,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Data Engineer (English required, Ho Chi Minh/Ha Noi)",
@@ -4185,7 +4540,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Nhân Viên Trực Page Thẩm Mỹ  Fulltime LC 7 Triệu + Phụ Cấp + 3k/ 1 Data + Thưởng",
@@ -4305,7 +4660,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Data Engineer (AI Platform)",
@@ -4375,7 +4730,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Cộng Tác Viên Gọi Lọc Data (Làm Fulltime - Online Tại Nhà)",
@@ -4484,7 +4839,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Data Engineer Lead",
@@ -4553,7 +4908,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Data Analyst (Mid-Level)",
@@ -4627,7 +4982,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -5019,7 +5374,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Trưởng Nhóm Kiểm Thử (Data Tester)",
@@ -5267,7 +5622,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Chuyên Viên Hiệu Quả Marketing & Phân Tích Dữ Liệu - Lương Upto 22 Triệu, Nghỉ Thứ 7 Chủ Nhật",
@@ -5464,7 +5819,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -5526,7 +5881,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Chuyên Viên Kiểm Thử Dữ Liệu - Data Tester",
@@ -5587,7 +5942,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Kỹ Sư Dữ Liệu - Data Engineer (Banking Project)",
@@ -5665,7 +6020,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Data Architect (Lead)",
@@ -5997,7 +6352,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Remote - Technical Manager - Data & AI",
@@ -6058,7 +6413,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Trainee - Data Analytics",
@@ -6492,7 +6847,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Data Scientist (Upto 30M)",
@@ -6556,7 +6911,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Chuyên Viên Quản Lý Dữ Liệu - Khối Công Nghệ Ngân Hàng Số",
@@ -6742,7 +7097,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Data Analyst (Chuyên Viên Phân Tích Dữ Liệu)",
@@ -6812,7 +7167,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Data Analyst (Junior)",
@@ -6949,7 +7304,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Senior Data Analyst (AI Products)",
@@ -7017,7 +7372,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Nhân Viên Data Support",
@@ -7276,7 +7631,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Data Engineer",
@@ -8059,7 +8414,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Intern Digital Marketing - Big Data Agency",
@@ -8115,7 +8470,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Chuyên Viên Phân Tích Dữ Liệu Social Listening",
@@ -8179,7 +8534,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Nhân Viên Xử Lý Dữ Liệu (Không Phải DA/BA/DE)",
@@ -8421,7 +8776,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Data Engineer",
@@ -9450,7 +9805,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -9800,7 +10155,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Data Engineer (Onsite) - Thu Nhập Upto 27 Triệu",
@@ -9865,7 +10220,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Business Data & Process Transformation (Quản Lý Chuyển Đổi Dữ Liệu Và Quy Trình Kinh Doanh)",
@@ -9919,7 +10274,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -9981,7 +10336,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -10409,7 +10764,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Data Engineer",
@@ -11008,7 +11363,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Data Engineer",
@@ -11853,7 +12208,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "location": ""
   },
   {
@@ -12826,7 +13181,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Chuyên Viên Data Analyst - Hà Nội",
@@ -14608,7 +14963,7 @@
     ]
    ],
    "logo": "logos/vietinbank.png",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "title": "Chuyên gia Phân tích dữ liệu",
@@ -15523,81 +15878,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
-  },
-  {
-   "title": "Data Engineer (Lead)",
-   "company": "CÔNG TY CỔ PHẦN ĐẦU TƯ CÔNG NGHỆ & ĐỔI MỚI VIỆT",
-   "location": "Hà Nội",
-   "region": "VN",
-   "url": "https://www.topcv.vn/viec-lam/data-engineer-lead/2358042.html",
-   "source": "TopCV",
-   "date": "2026-11-15",
-   "logo": "https://cdn-new.topcv.vn/unsafe/150x/https://static.topcv.vn/company_logos/JtqCredOKZsQkjzY4EAb0NED7jygh0Ma_1775879516____a0079cda9a2e9d4cf07bca6c2815f9f8.png",
-   "salary": "25–35 triệu",
-   "level": [
-    "lead"
-   ],
-   "exp": "3+ năm",
-   "skills": [
-    "Data Warehouse",
-    "ETL",
-    "Data Quality",
-    "Hadoop",
-    "Spark",
-    "Kafka",
-    "Python",
-    "Scala",
-    "Java",
-    "Airflow",
-    "SQL",
-    "NoSQL",
-    "AWS",
-    "GCP",
-    "Azure",
-    "Tiếng Anh"
-   ],
-   "sections": [
-    [
-     "Mô tả công việc",
-     [
-      "Thiết kế, xây dựng và duy trì các pipeline dữ liệu (data pipelines) hiệu quả, tin cậy và có khả năng mở rộng để thu thập, xử lý và lưu trữ dữ liệu.",
-      "Xây dựng và duy trì cơ sở hạ tầng dữ liệu, bao gồm các hệ thống lưu trữ dữ liệu (data warehouses, data lakes) và các công cụ xử lý dữ liệu (ETL).",
-      "Tối ưu hóa hiệu năng của các pipeline dữ liệu và cơ sở hạ tầng dữ liệu.",
-      "Triển khai các giải pháp để đảm bảo chất lượng dữ liệu, bao gồm việc kiểm tra tính chính xác, đầy đủ và nhất quán của dữ liệu.",
-      "Phối hợp với các nhóm khác (như Data Scientists, Data Analysts) để hiểu rõ yêu cầu về dữ liệu và cung cấp các giải pháp phù hợp.",
-      "Nghiên cứu và áp dụng các công nghệ mới để cải thiện hiệu quả và khả năng mở rộng của hệ thống dữ liệu.",
-      "Tạo tài liệu kỹ thuật chi tiết về hệ thống và quy trình dữ liệu."
-     ]
-    ],
-    [
-     "Yêu cầu",
-     [
-      "Tốt nghiệp Đại học trở lên chuyên ngành Khoa học máy tính, Kỹ thuật phần mềm hoặc các ngành liên quan.",
-      "Có ít nhất 3 năm kinh nghiệm làm việc trong lĩnh vực Kỹ sư dữ liệu.",
-      "Kinh nghiệm làm việc với các hệ thống dữ liệu lớn (Big Data) và các công nghệ liên quan như Hadoop, Spark, Kafka, etc.",
-      "Có kiến thức vững chắc về các ngôn ngữ lập trình như Python, Scala hoặc Java.",
-      "Kinh nghiệm làm việc với các công cụ ETL (ví dụ: Apache Airflow, Apache NiFi).",
-      "Có kinh nghiệm về cơ sở dữ liệu (SQL, NoSQL).",
-      "Có kinh nghiệm về cloud platform như AWS, Google Cloud Platform hoặc Azure.",
-      "Có khả năng làm việc độc lập và làm việc nhóm tốt."
-     ]
-    ],
-    [
-     "Quyền lợi",
-     [
-      "Mức lương thỏa thuận theo năng lực và kinh nghiệm.",
-      "Cơ hội được làm việc trong môi trường năng động, chuyên nghiệp và thân thiện.",
-      "Cơ hội phát triển bản thân và thăng tiến trong công việc.",
-      "Được hưởng đầy đủ các chế độ bảo hiểm theo quy định của pháp luật.",
-      "Chế độ nghỉ phép, nghỉ lễ theo quy định của nhà nước.",
-      "Tham gia các hoạt động teambuilding, du lịch hàng năm.",
-      "Cơ hội được đào tạo và nâng cao kiến thức chuyên môn.",
-      "Mức lương thỏa thuận theo năng lực và kinh nghiệm."
-     ]
-    ]
-   ],
-   "last_seen": "2026-11-16"
+   "last_seen": "2026-12-16"
   }
  ],
  "rejected": []
