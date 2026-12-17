@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:02+00:00",
+ "updated": "2026-12-17T22:13+00:00",
  "jobs": [
   {
    "title": "Kỹ sư Nền tảng Dữ liệu (Senior Data Platform Engineer)",
@@ -644,6 +644,70 @@
     ]
    ],
    "logo": "logos/momo.png",
+   "last_seen": "2026-12-17"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Viettel Cyber Security",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://glints.com/vn/opportunities/jobs/data-engineer/7f1c0e92-3a4d-46f5-8676-f21acf6b13fe",
+   "source": "Glints",
+   "date": "2026-12-17",
+   "logo": "https://images.glints.com/unsafe/glints-dashboard.oss-ap-southeast-1-internal.aliyuncs.com/company-logo/4ea0c5265faab6dc0e68ec3f43f8d001.jpeg",
+   "salary": "20–30 triệu",
+   "exp": "1+ năm",
+   "level": [
+    "junior"
+   ],
+   "skills": [
+    "Data Quality",
+    "Data Governance",
+    "SQL",
+    "Python",
+    "Tiếng Anh"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "1. CHI TIẾT CÔNG VIỆC",
+      "Tham gia thiết kế, phát triển và vận hành các luồng xử lý dữ liệu (batch & streaming) trên nền tảng Big Data",
+      "Phối hợp xây dựng và tối ưu hệ thống xử lý dữ liệu thời gian thực, đảm bảo độ ổn định và hiệu năng",
+      "Xây dựng và quản lý quy trình điều phối dữ liệu (orchestration), đảm bảo dữ liệu được xử lý đúng hạn và có thể theo dõi",
+      "Thực hiện các hoạt động đảm bảo chất lượng dữ liệu, giám sát và cảnh báo khi có sự cố",
+      "Phối hợp thiết kế mô hình dữ liệu và truy vấn dữ liệu, phục vụ nhu cầu phân tích, báo cáo và các hệ thống downstream",
+      "Tuân thủ và triển khai các yêu cầu về data governance: phân quyền truy cập, quản lý metadata, truy vết dữ liệu",
+      "Chuẩn hoá và mô tả dữ liệu để phục vụ các ứng dụng AI/Chatbot, đảm bảo dữ liệu được sử dụng đúng ngữ cảnh và an toàn"
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Tốt nghiệp Đại học bằng Khá trở lên, chuyên ngành Công nghệ Thông tin, An toàn Thông tin hoặc các chuyên ngành liên quan",
+      "Có từ 3 năm kinh nghiệm trở lên làm việc ở vị trí Data Engineer",
+      "Có kinh nghiệm phát triển và vận hành hệ thống xử lý dữ liệu batch và/hoặc streaming trong môi trường production",
+      "Sử dụng tốt SQL để khai thác, xử lý và tối ưu dữ liệu",
+      "Có khả năng lập trình với Python phục vụ xử lý dữ liệu",
+      "Hiểu các khái niệm về data pipeline, data quality, monitoring và vận hành hệ thống dữ liệu",
+      "Tiếng Anh tương đương Toeic 550 trở lên",
+      "Ưu tiên:"
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Offer theo tổng thu nhập năm",
+      "12 ngày phép hàng năm theo Luật Lao Động và 3 ngày nghỉ mát, nghỉ ngày lễ 22/1",
+      "Bảo hiểm sức khỏe và tai nạn cá nhân của MIC (Hạn mức chi trả lên đến 600 triệu/năm)",
+      "Review lương định kì vào tháng 3 hàng năm",
+      "Khám sức khỏe định kì hàng năm",
+      "Giải thưởng ghi nhận năng lực, các đóng góp nổi bật kịp thời",
+      "Làm việc tại văn phòng Hạng A - tòa Landmark 72 với tổ hợp không gian xanh và khu vực riêng dành cho Tập Gym, giải trí (chơi Bi-a, Pes, Café, Đọc sách)",
+      "Thư giãn 30 phút mỗi ngày với hoạt động Happy hours (16h-16h30)"
+     ]
+    ]
+   ],
    "last_seen": "2026-12-17"
   },
   {
@@ -1293,7 +1357,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "title": "Chuyên viên Quản lý chất lượng dữ liệu - Data Quality Management Specialist - Khối Dữ liệu (2026TD450981)",
@@ -14582,7 +14646,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "title": "Senior Data Engineer",
@@ -19050,7 +19114,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "title": "CV CAO CẤP KHOA HỌC DỮ LIỆU - PHÒNG KIẾN TRÚC VÀ NGHIÊN CỨU GIẢI PHÁP - KHỐI CÔNG NGHỆ THÔNG TIN",
@@ -23311,7 +23375,31 @@
     "mid",
     "senior"
    ],
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-17",
+   "skills": [
+    "BigQuery",
+    "Databricks",
+    "Python",
+    "SQL",
+    "Power BI",
+    "ETL"
+   ],
+   "exp": "3+ năm",
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Contribute to the migration of data workflows from Google BigQuery to Databricks.",
+      "Develop, maintain, and optimise data pipelines using Python and PySpark.",
+      "Write and optimise advanced SQL queries to process and analyse large volumes of e-commerce data.",
+      "Perform data extraction, transformation, processing, and validation across multiple data sources.",
+      "Clean and structure high-volume datasets to ensure accuracy, consistency, and usability.",
+      "Support the design and implementation of reliable data-processing workflows in Databricks.",
+      "Develop and maintain Microsoft Power BI dashboards and reports based on processed data.",
+      "Investigate data-quality issues, troubleshoot pipeline errors, and improve query and processing performance."
+     ]
+    ]
+   ]
   },
   {
    "title": "Chuyên Viên Phân Tích Dữ Liệu - Data Analyst",
@@ -26090,6 +26178,7 @@
   "https://www.vietnamworks.com/trade-analyst-trainee-2139140-jv",
   "https://www.vietnamworks.com/transshipment-trainee-2139227-jv",
   "https://www.vietnamworks.com/urgent-store-manager-trainee-1796007154307003878-2135360-jv",
+  "https://ybox.vn/tuyen-dung/hcm-cong-ty-chin-media-tuyen-dung-thuc-tap-sinh-digital-marketing-trainee-full-time-2026-6b23572df3f531323a384d2f",
   "https://ybox.vn/tuyen-dung/hn-hcm-dn-cong-ty-reta-food-tuyen-dung-nhan-vien-giam-sat-kinh-doanh-kenh-mt-kinh-doanh-mt-kinh-doanh-gt-ka-fs-full-time-2026-6b20b6c17aacf71fe305f2b7"
  ]
 }
