@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:53+00:00",
+ "updated": "2026-12-18T22:23+00:00",
  "jobs": [
   {
    "title": "Data Build Specialist",
@@ -250,6 +250,83 @@
       "Strong Python and SQL, with scikit-learn, gradient boosting libraries, and at least one deep learning framework (PyTorch or TensorFlow).",
       "Working knowledge of model deployment (packaging, batch vs.",
       "real-time serving, APIs, versioning, monitoring and retraining) and the ability to write production-quality code and collaborate with engineers to ship it."
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-18"
+  },
+  {
+   "title": "Nhân Viên Phân Tích Nghiệp Vụ (Accounting Software/Omni-Channel/AI Applications)/Chief Product/Chăm Sóc Khách Hàng (Nghiệp Vụ Kế Toán)/Tư Vấn Gia Hạn/Lái Xe Văn Phòng/Manual Tester/Talent Acquisition Business Partner (BO/IT)/Data Analyst/Process Quality Assurance (Junior)/Data Engineer (Senior)",
+   "company": "Công Ty Công Nghệ SAPO",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://ybox.vn/tuyen-dung/hn-cong-ty-cong-nghe-sapo-tuyen-dung-nhan-vien-phan-tich-nghiep-vu-accounting-software-omni-channel-ai-applications-chief-product-cham-soc-khach-hang-nghiep-vu-ke-toan-tu-van-gia-han-lai-xe-van-phong-manual-tester-talent-acquisition-business-partner-bo-it-data-analyst-process-quality-assurance-junior-data-engineer-senior-full-time-2026-6b24c2cfcb6f1632402380af",
+   "source": "Ybox",
+   "date": "2026-12-18",
+   "logo": "https://static.ybox.vn/2024/9/3/1726022973084-1717382607227-Thiết-kế-chưa-có-tên-(2).png",
+   "level": [
+    "junior",
+    "senior",
+    "lead"
+   ],
+   "skills": [
+    "Airflow",
+    "dbt",
+    "Data Warehouse",
+    "Power BI",
+    "Superset",
+    "Kafka",
+    "Data Quality",
+    "SQL",
+    "Data Modeling",
+    "Python",
+    "BigQuery",
+    "Snowflake",
+    "Hadoop",
+    "Spark",
+    "NoSQL",
+    "Tiếng Anh",
+    "Machine Learning",
+    "LLM / GenAI",
+    "Excel",
+    "Thống kê",
+    "Tableau",
+    "Metabase"
+   ],
+   "exp": "2–4 năm",
+   "sections": [
+    [
+     "Giới thiệu",
+     [
+      "Được thành lập từ 20/08/2008, với khả năng và hướng đi rõ ràng, Sapo nhanh chóng khẳng định được vị trí hàng đầu trong việc xây dựng nền tảng công nghệ hỗ trợ lĩnh vực bán lẻ và TMĐT.",
+      "Tính đến tháng 3/2024, Sapo có quy mô khoảng 1000 nhân sự và có 24 chi nhánh trên toàn quốc.",
+      "Sapo đã đồng hành cùng hơn 230,000 Doanh nghiệp và chủ kinh doanh trên hành trình phát triển, trở thành Nền tảng quản lý và bán hàng đa kênh được sử dụng nhiều nhất Việt Nam."
+     ]
+    ],
+    [
+     "Mô tả công việc",
+     [
+      "Xây dựng và phát triển hệ thống Data Platform",
+      "Thiết kế, phát triển và vận hành hệ thống Data Lakehouse, phục vụ nhu cầu khai thác dữ liệu của nhiều hệ thống và phòng ban.",
+      "Xây dựng, tối ưu Data Pipeline trên Airflow, dbt và các công nghệ liên quan, đảm bảo dữ liệu được xử lý ổn định, chính xác và hiệu quả.",
+      "Phát triển, tối ưu Data Warehouse/Data Mart (đặc biệt trên ClickHouse), cung cấp dữ liệu cho các công cụ BI như Power BI, Superset.",
+      "Cải tiến cơ chế tích hợp dữ liệu với Kafka, CDC, nâng cao tính ổn định và khả năng mở rộng của hệ thống.",
+      "Tối ưu hiệu năng và đảm bảo chất lượng dữ liệu",
+      "Phân tích, tối ưu hiệu suất Data Pipeline, truy vấn SQL, tài nguyên xử lý và lưu trữ.",
+      "Xây dựng cơ chế kiểm thử, giám sát, cảnh báo để nâng cao độ tin cậy của dữ liệu; đẩy mạnh tự động hóa vận hành."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Từ 2-4 năm kinh nghiệm Data Engineering, từng trực tiếp xây dựng, tối ưu và vận hành Data Pipeline trong môi trường Production.",
+      "Thành thạo SQL và Python; có kinh nghiệm xử lý, biến đổi dữ liệu và tối ưu hiệu năng truy vấn.",
+      "Có kinh nghiệm thực tế với Apache Airflow hoặc công cụ điều phối tương đương.",
+      "Có kinh nghiệm với ClickHouse hoặc các hệ thống OLAP/Data Warehouse tương đương (StarRocks, Apache Doris, BigQuery, Snowflake...).",
+      "Hiểu biết về Data Warehouse, Data Lakehouse, Data Modeling và các mô hình xử lý Batch/Streaming.",
+      "Có kinh nghiệm với cơ sở dữ liệu quan hệ (MySQL, PostgreSQL, SQL Server hoặc tương đương).",
+      "Có khả năng phân tích, giải quyết vấn đề và chủ động đề xuất phương án cải tiến hệ thống.",
+      "Điểm cộng"
      ]
     ]
    ],
@@ -1010,6 +1087,37 @@
    "last_seen": "2026-12-18"
   },
   {
+   "title": "Kỹ sư Dữ liệu - Data Engineer - Khối Dữ liệu (2026TD450985)",
+   "company": "MBBank",
+   "location": "Hanoi Capital Region",
+   "region": "VN",
+   "url": "https://www.linkedin.com/jobs/view/4502371420",
+   "source": "LinkedIn",
+   "date": "2026-12-17",
+   "logo": "https://media.licdn.com/dms/image/v2/C510BAQE43LPFo3ryJA/company-logo_100_100/company-logo_100_100/0/1630627496642?e=2147483647&v=beta&t=OyUnoabzFJeTdrpvaDn3vC2ZlNjZloV0gYk3P8hD9lA",
+   "skills": [
+    "Tableau",
+    "AWS",
+    "Tiếng Anh"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Carry out data integration and development work, and support the operation of data technology systems in the assigned functional areas to ensure compliance with MB's processes and regulations to…",
+      "Self-develop or coordinate with suppliers to develop/deploy Data Technology solutions according to assigned tasks.",
+      "Maintain operations of assigned products/services.",
+      "Research, search, advise on Data Technology solutions/initiatives and recommend suppliers to meet job requirements.",
+      "Develop, test (Unit test), accept and support Level 2 (Level 2) of Data Technology products and services",
+      "Job requirements",
+      "Bachelor Degree in Information Technology, Electronics-Telecommunications, Mathematics, Computer Science, Data Science,...",
+      "Priority is given to candidates with one of the international vocational certificates in data programming and development about Oracle (Oracle Certified Associate (OCA), Oracle Certified Professional…"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-18"
+  },
+  {
    "title": "Data & Sustainability Staff",
    "company": "Vietnamworks' Client",
    "location": "Hồ Chí Minh",
@@ -1706,7 +1814,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-18"
   },
   {
    "title": "Data Analyst",
@@ -2286,7 +2394,59 @@
    "level": [
     "senior"
    ],
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-18",
+   "skills": [
+    "Data Governance",
+    "Data Quality",
+    "Thống kê",
+    "Tiếng Anh",
+    "SQL",
+    "AWS",
+    "Power BI",
+    "Tableau",
+    "Data Warehouse",
+    "Data Modeling",
+    "ETL",
+    "Python",
+    "Pandas"
+   ],
+   "exp": "5+ năm",
+   "sections": [
+    [
+     "Giới thiệu",
+     [
+      "OBJECTIVES",
+      "The Data Analyst Expert is responsible for leading advanced data analysis, delivering scalable dashboards, and transforming complex datasets into actionable business insights that drive portfolio…",
+      "This role requires strong expertise in data analytics and business intelligence, with a deep understanding of financial services or consumer lending, to support strategic decision-making and optimize…"
+     ]
+    ],
+    [
+     "Mô tả công việc",
+     [
+      "1.Advanced Dashboarding & Insight Delivery",
+      "Lead the design, development, and optimization of scalable dashboards that provide clear, actionable insights for business stakeholders",
+      "Standardize metric definitions and ensure consistency across all reporting layers (dashboards, datamart, and ad-hoc analysis)",
+      "Drive adoption of dashboards by aligning with business use cases and continuously improving usability and relevance",
+      "Proactively monitor dashboard performance and usage; optimize, consolidate, or decommission low-value reports to maintain an efficient reporting ecosystem",
+      "Introduce best practices in data visualization, storytelling, and KPI tracking to enhance decision-making",
+      "2.Advanced Data Analysis & Business Impact",
+      "Perform deep-dive analysis on large, complex datasets to uncover trends, behavioral patterns, and business opportunities across the customer lifecycle"
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Education",
+      "Bachelor’s or Master’s degree in Data Science, Statistics, Computer Science, Finance, or related fields.",
+      "Experience",
+      "Minimum 5+ years of experience in Data Analytics or Business Intelligence, with demonstrated ownership of end-to-end analytics solutions",
+      "Strong experience in financial services, retail banking, lending, or fintech is highly preferred",
+      "Proven track record of translating data into business impact and influencing stakeholder decisions",
+      "Fluent in English; Vietnamese proficiency is preferred",
+      "Skills"
+     ]
+    ]
+   ]
   },
   {
    "title": "Data Solution Architect (EN good)",
@@ -2297,7 +2457,62 @@
    "source": "LinkedIn",
    "date": "2026-12-16",
    "logo": "https://media.licdn.com/dms/image/v2/D560BAQG4sd5RE89M3Q/company-logo_100_100/B56ZwNqQmdHQAY-/0/1769755709290/fptsoftwareinnovation_logo?e=2147483647&v=beta&t=oT23jzM9fV3VE5JNf3H43WwxhbN9TRp3hLUMONHyXdU",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-18",
+   "skills": [
+    "AWS",
+    "Data Warehouse",
+    "Data Modeling",
+    "ETL",
+    "Data Governance",
+    "Data Quality",
+    "LLM / GenAI",
+    "GCP",
+    "Azure",
+    "Python",
+    "SQL",
+    "Spark",
+    "Machine Learning",
+    "Tiếng Anh"
+   ],
+   "exp": "7+ năm",
+   "level": [
+    "senior"
+   ],
+   "sections": [
+    [
+     "Giới thiệu",
+     [
+      "Position: Data Architect",
+      "Location: Ftown3, District 9, Ho Chi Minh City"
+     ]
+    ],
+    [
+     "Mô tả công việc",
+     [
+      "Design and define end-to-end data architecture for enterprise-scale solutions on AWS Cloud, ensuring scalability, reliability, security, and performance.",
+      "Lead the design of modern data platforms, including Data Lake, Data Warehouse, Lakehouse, and cloud-based data processing architectures.",
+      "Define data architecture standards, principles, and best practices covering data modeling, data integration, storage, processing, and consumption.",
+      "Provide technical direction for Data Engineering teams in building scalable ETL/ELT pipelines, data platforms, and data integration solutions.",
+      "Establish and implement Data Governance frameworks, including data quality, metadata management, data lineage, data catalog, data security, and access control.",
+      "Define data models and architecture patterns to support analytics, business intelligence, and enterprise data management.",
+      "Evaluate and apply AI/GenAI capabilities to enhance data platforms and enable AI-driven solutions, such as RAG, vector search, and AI-powered data processing.",
+      "Review technical designs, identify architectural risks, and ensure alignment with enterprise standards and business objectives."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "FPT Care health insurance provided by PJICO, exclusively for FPT employees.",
+      "Annual Summer Vacation following company policy.",
+      "Salary review 1–2 times per year.",
+      "International, dynamic, and friendly working environment.",
+      "Sponsorship for studying and taking international certification exams.",
+      "Opportunities for overseas onsite assignments depending on project requirements.",
+      "Shuttle bus for employees.",
+      "Contact"
+     ]
+    ]
+   ]
   },
   {
    "title": "Senior Data Architect (Data Lakehouse)",
@@ -2311,7 +2526,61 @@
    "level": [
     "senior"
    ],
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-18",
+   "skills": [
+    "AWS",
+    "LLM / GenAI",
+    "Data Governance",
+    "Data Modeling"
+   ],
+   "exp": "7+ năm",
+   "sections": [
+    [
+     "Giới thiệu",
+     [
+      "About CoderPush",
+      "CoderPush is an AI and cloud engineering company of about eighty engineers in Ho Chi Minh City and Hanoi, an AWS Advanced Partner with the Generative AI Competency, working with bank, manufacturing,…",
+      "We exist to prove that Vietnamese engineers, empowered by AI, can build the systems that run the world's most demanding industries."
+     ]
+    ],
+    [
+     "Mô tả công việc",
+     [
+      "We are looking for a Senior Data Architect to design the end-to-end architecture of an enterprise on-premises Data Lakehouse.",
+      "In this role, you will be responsible for defining the overall data architecture across the Bronze, Silver, and Gold layers, including data models, processing patterns, storage architecture,…",
+      "You will work closely with engineering teams and relevant stakeholders to ensure that architectural decisions align with both technical and business requirements.",
+      "Work location: Onsite in Hanoi",
+      "Design the end-to-end architecture of an on-premises Data Lakehouse, including Bronze, Silver, and Gold layers",
+      "Define data models and architectural patterns for batch processing and Change Data Capture (CDC)",
+      "Design data storage and table architecture using S3-compatible object storage and Apache Iceberg",
+      "Define service-level agreements (SLAs), performance, scalability, and security requirements for the data platform"
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "At least 7 years of experience in data-related roles, including at least 4 years of experience designing data architectures or data platforms",
+      "Experience designing end-to-end Data Lakehouse architectures and layered data models, including Bronze, Silver, and Gold layers",
+      "Strong understanding of data modeling, batch processing, and CDC architectural patterns",
+      "Understanding of S3-compatible object storage and Apache Iceberg",
+      "Ability to define architecture-level requirements for performance, scalability, security, and reliability",
+      "Understanding of high availability, disaster recovery, and data governance integration within enterprise data platforms",
+      "Experience designing on-premises or hybrid data platforms",
+      "Experience with large-scale enterprise data platforms or data modernization projects"
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Compensation & Rewards: Competitive salary, negotiable for strong candidates, plus performance bonus, referral bonus, and transportation allowance",
+      "Leave & Well-being: 12 days of annual leave + 3 emergency leave days, with up to 22 days of leave from your 5th year",
+      "Working Arrangement: This role currently requires onsite work. Hybrid or remote arrangements may be available for future projects, depending on project and team setup",
+      "Equipment & Development: Laptop support, certification and training allowance, 50% sponsorship for AWS Certification Vouchers, and a clear career path with ongoing coaching",
+      "Culture & Ways of Working: Open, trust-based culture with no micromanagement and access to modern AI-powered tools",
+      "Team Engagement: Team building activities, company trips, and gifts for key occasions such as onboarding, holidays, and milestones"
+     ]
+    ]
+   ]
   },
   {
    "title": "Senior Data Engineer - Risk Data- Ho Chi Minh",
@@ -5728,7 +5997,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-18"
   },
   {
    "title": "CVCC/Chuyên Gia - Phòng Quản Trị Và Khai Thác Dữ Liệu - Khối Công Nghệ",
@@ -8709,7 +8978,46 @@
    "level": [
     "senior"
    ],
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-18",
+   "skills": [
+    "Data Modeling",
+    "Thống kê",
+    "Looker",
+    "Tiếng Anh",
+    "SQL",
+    "LLM / GenAI",
+    "Python",
+    "Google Analytics",
+    "GCP"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "About Global Fashion Group",
+      "Global Fashion Group is the leading fashion and lifestyle destination in growth markets across LATAM, SEA and ANZ.",
+      "From our people to our customers and partners, we exist to empower everyone to express their true selves through fashion.",
+      "Our three e-commerce platforms: Dafiti, ZALORA and THE ICONIC connect an assortment of international, local and own brands to over 800 million consumers from diverse cultures and lifestyles.",
+      "GFG’s platforms provide seamless and inspiring customer experiences from discovery to delivery, powered by art & science that is infused with unparalleled local knowledge.",
+      "As part of the Group’s vision is to be the #1 online destination for fashion & lifestyle in growth markets, we are committed to doing this responsibly by being people and planet positive across…",
+      "Since launching in 2011, THE ICONIC has redefined the future of retail in Australia and New Zealand.",
+      "As the leading fashion, sports and lifestyle e-commerce destination in the region, our e-commerce platforms (Retail, Marketplace and Services) provide a seamless and inspiring end-to-end customer…"
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "The ability to cross train into DevOps/Platforms or Data Engineering",
+      "The unique opportunity to have a serious impact on a growing organisation",
+      "A dynamic working environment shaping the face of fashion e-commerce in growth markets",
+      "Work closely with a global talent pool with international mindset",
+      "#1 IT company to work for in Vietnam in 2021",
+      "Best practice scaled agile engineering",
+      "Amazing office and great culture! Massage chairs, table tennis, video game room, quarterly team events, yearly company trip, end of the year party",
+      "Hybrid working environment"
+     ]
+    ]
+   ]
   },
   {
    "title": "DATA ANALYST (TABLEAU)",
@@ -9795,7 +10103,53 @@
    "level": [
     "senior"
    ],
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-18",
+   "skills": [
+    "Thống kê",
+    "Chuỗi thời gian",
+    "Python",
+    "Pandas",
+    "MATLAB",
+    "Machine Learning",
+    "Tiếng Anh"
+   ],
+   "exp": "5+ năm",
+   "sections": [
+    [
+     "Giới thiệu",
+     [
+      "Our Company",
+      "We're Hitachi Digital Services, a global digital solutions and transformation business with a bold vision of our world's potential.",
+      "We're people-centric and here to power good."
+     ]
+    ],
+    [
+     "Mô tả công việc",
+     [
+      "We are seeking a Senior Data Scientist to develop scientifically rigorous mathematical and statistical methodologies that transform automotive sensor and test data into actionable engineering…",
+      "The role focuses on signal analysis, anomaly detection, trend identification, correlation analysis, and the creation of reliable engineering metrics to support data-driven vehicle development and…",
+      "Analyze multivariate vehicle sensor, telemetry, and test datasets.",
+      "Develop mathematical and statistical models for signal processing, anomaly detection, and trend analysis.",
+      "Design algorithms for feature extraction, aggregation, correlation, and time-series analytics.",
+      "Define methodologies for comparing test runs, vehicle configurations, and operating conditions.",
+      "Perform time-domain and frequency-domain analysis, including spectral analysis where applicable.",
+      "Develop derived engineering metrics, thresholds, normalization methods, and performance indicators."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Master's degree in Data Science, Statistics, Applied Mathematics, Physics, Engineering, Computer Science, or a related field.",
+      "PhD is highly preferred and considered a significant advantage.",
+      "5+ years of experience in Data Science, Scientific Computing, Applied Analytics, or a related quantitative discipline.",
+      "Proven experience converting complex engineering or sensor data into meaningful analytical insights.",
+      "Good English communication and working with UK Time is a big plus.",
+      "Automotive, mobility, or industrial IoT domain experience.",
+      "Experience working with large-scale telemetry or time-series data platforms.",
+      "Exposure to AI-ready analytical architectures and explainable analytics solutions.(empty)"
+     ]
+    ]
+   ]
   },
   {
    "title": "[QUANT]_Chuyên viên phân tích định lượng - Nhóm Phân tích rủi ro tín dụng",
@@ -25362,6 +25716,9 @@
   "https://tuyendung.tpb.vn/vi/jobs/qD2vJP",
   "https://tuyendung.tpb.vn/vi/jobs/qjG0By",
   "https://tuyendung.tpb.vn/vi/jobs/y4G3Gq",
+  "https://www.linkedin.com/jobs/view/4494659914",
+  "https://www.linkedin.com/jobs/view/4494666710",
+  "https://www.linkedin.com/jobs/view/4499948755",
   "https://www.vietnamworks.com/chuong-trinh-ky-su-tap-su-technical-diploma-trainee-1797563355131450393-2143832-jv",
   "https://www.vietnamworks.com/chuong-trinh-quan-tri-vien-tap-su-management-trainee-2027-marketing-customer-development-commercial-excellence-supply-chain-procurement-finance-people-culture-1795744466887805563-2134972-jv",
   "https://www.vietnamworks.com/customer-service-trainee-2139231-jv",
