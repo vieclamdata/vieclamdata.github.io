@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:10+00:00",
+ "updated": "2026-12-19T12:18+00:00",
  "jobs": [
   {
    "title": "Data Build Specialist",
@@ -327,6 +327,103 @@
       "Có kinh nghiệm với cơ sở dữ liệu quan hệ (MySQL, PostgreSQL, SQL Server hoặc tương đương).",
       "Có khả năng phân tích, giải quyết vấn đề và chủ động đề xuất phương án cải tiến hệ thống.",
       "Điểm cộng"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-19"
+  },
+  {
+   "title": "Data Governance Manager",
+   "company": "LOTTE FINANCE VIETNAM",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://careerviet.vn/vi/tim-viec-lam/data-governance-manager.35C8E2FF.html",
+   "source": "CareerViet",
+   "date": "2026-12-18",
+   "logo": "https://images.careerviet.vn/employer_folders/lot9/211479/lotte_crv.png",
+   "salary": "Thỏa thuận",
+   "level": [
+    "lead"
+   ],
+   "exp": "5+ năm",
+   "skills": [
+    "Data Governance",
+    "Data Quality",
+    "Informatica"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "'1. Governance Framework & Policy",
+      "Design, implement, and maintain the enterprise-wide Data Governance Framework, aligning with corporate strategy and regulatory requirements.",
+      "Define and enforce data policies, standards, and procedures for data quality, data lifecycle management, metadata management, and data access.",
+      "Establish a data ownership and stewardship model, ensuring accountability for data assets across business units.",
+      "2. Data Quality & Compliance",
+      "Develop and monitor data quality metrics and KPIs, identify data quality issues, and coordinate remediation actions.",
+      "Ensure compliance with data-related regulations (e.g., GDPR, local data privacy laws, SBV/State Bank of Vietnam requirements for financial institutions).",
+      "Partner with IT, Risk, and Compliance teams to manage data security, privacy, and classification standards."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Chế độ bảo hiểm",
+      "Phụ cấp",
+      "Chế độ thưởng",
+      "Chăm sóc sức khỏe",
+      "Đào tạo",
+      "Tăng lương",
+      "Công tác phí",
+      "Phụ cấp thâm niên"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-19"
+  },
+  {
+   "title": "Operational Data & Process Executive",
+   "company": "CÔNG TY TNHH ENTOBEL BÀ RỊA - VŨNG TÀU",
+   "location": "Bà Rịa - Vũng Tàu",
+   "region": "VN",
+   "url": "https://careerviet.vn/vi/tim-viec-lam/operational-data-process-executive.35C8E19D.html",
+   "source": "CareerViet",
+   "date": "2026-12-18",
+   "logo": "https://images.careerviet.vn/employer_folders/lot1/319521/115634entobel_logo_color.png",
+   "salary": "Thỏa thuận",
+   "exp": "2+ năm",
+   "level": [
+    "mid"
+   ],
+   "skills": [
+    "Excel",
+    "Thống kê"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "As an Operational Data & Process Excutive, you will play a critical to build up data-driven and excellence operation system at the Dat Do Factory.",
+      "KEY ACTIVITIES:",
+      "Support key decisions by providing timely, data-driven insights and recommendations. Be a trusted analytical partner in daily operations and strategic discussions",
+      "Gather, verify, and maintain operational data across departments (production, maintenance, quality, planning).",
+      "Prepare clear weekly and monthly performance reports",
+      "Analyze performance and drive improvement, suggest practical solutions, and help factory teams take action to improve efficiency and results",
+      "Work with Entobel’s data team on larger analysis projects and company-wide initiatives, ensuring factory data contributes to high-impact decisions",
+      "Improve the quality and consistency of data by refining collection tools (Excel files, manual logs). Empower factory teams to better understand and use their own data"
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Laptop",
+      "Chế độ bảo hiểm",
+      "Du Lịch",
+      "Xe đưa đón",
+      "Đồng phục",
+      "Chế độ thưởng",
+      "Chăm sóc sức khỏe",
+      "Đào tạo"
      ]
     ]
    ],
@@ -1112,6 +1209,67 @@
       "Job requirements",
       "Bachelor Degree in Information Technology, Electronics-Telecommunications, Mathematics, Computer Science, Data Science,...",
       "Priority is given to candidates with one of the international vocational certificates in data programming and development about Oracle (Oracle Certified Associate (OCA), Oracle Certified Professional…"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-19"
+  },
+  {
+   "title": "Data Engineer (Azure Databrick)",
+   "company": "Amaris Consulting  | Part of Mantu",
+   "location": "Ho Chi Minh City",
+   "region": "VN",
+   "url": "https://www.linkedin.com/jobs/view/4503477699",
+   "source": "LinkedIn",
+   "date": "2026-12-17",
+   "logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHsB8-V6fxAMA/company-logo_100_100/company-logo_100_100/0/1729584227309/amaris_logo?e=2147483647&v=beta&t=Gas7jHUA97blxh3l23UWbQ8ly62Bj0PZgTYzH66bTzo",
+   "skills": [
+    "Azure",
+    "SQL",
+    "Python",
+    "Databricks",
+    "ETL",
+    "Data Modeling",
+    "Data Quality",
+    "Git"
+   ],
+   "exp": "2+ năm",
+   "level": [
+    "mid"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Is this you?",
+      "You build data solutions that remain reliable after they reach production.",
+      "With hands-on experience in SQL, Python, Databricks, and Azure Cloud, you are ready to strengthen data capabilities from ingestion through operational support."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "At least 2 years of professional experience in data engineering or a similar role.",
+      "Hands-on experience building and maintaining ETL/ELT pipelines and data ingestion processes.",
+      "Hands-on experience with Databricks and Azure Cloud, including Azure Data Factory and Azure Synapse Analytics.",
+      "Strong command of SQL and Python for data transformation, analysis, and automation.",
+      "Practical knowledge of data modeling, data quality, performance optimization, and production support.",
+      "Experience with Git and CI/CD practices.",
+      "Experience working in Agile delivery teams.",
+      "Apply anyway"
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "14+ days of annual leave per year.",
+      "Premium healthcare insurance starting from the probation period.",
+      "A tailor-made career path, with project reviews and yearly performance appraisals.",
+      "Technical workshops and training courses.",
+      "Our process",
+      "Our process typically begins with a brief virtual conversation.",
+      "You'll meet your future manager and key stakeholders across 2–3 interviews.",
+      "Depending on the role, we may ask for a case study or a technical assessment."
      ]
     ]
    ],
@@ -5513,7 +5671,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   {
    "title": "Chuyên Viên/ Chuyên Viên Cao Cấp Định Phí Bảo Hiểm Actuary",
@@ -6544,7 +6702,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-19"
   },
   {
    "title": "CG/CVCC Kiểm Định Mô Hình – ID11717",
@@ -8319,6 +8477,82 @@
      ]
     ]
    ]
+  },
+  {
+   "title": "DATA ANALYST",
+   "company": "MH Solution",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://glints.com/vn/opportunities/jobs/data-analyst/f84f6e99-c607-4f6e-a25c-1e40e937b692",
+   "source": "Glints",
+   "date": "2026-12-08",
+   "logo": "https://images.glints.com/unsafe/glints-dashboard.oss-ap-southeast-1-internal.aliyuncs.com/company-logo/72abf4c2343aa7016b9b4216df0434fe.png",
+   "salary": "15–20 triệu",
+   "exp": "1+ năm",
+   "level": [
+    "junior"
+   ],
+   "skills": [
+    "ETL",
+    "Airflow",
+    "Data Warehouse",
+    "Machine Learning",
+    "Thống kê",
+    "SQL",
+    "Python",
+    "R",
+    "Power BI",
+    "Tableau",
+    "Looker",
+    "Superset",
+    "BigQuery",
+    "Snowflake",
+    "Data Modeling",
+    "Data Quality",
+    "Excel"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Thu thập, tổng hợp và phân tích dữ liệu lớn từ nhiều nguồn nội bộ và bên ngoài nhằm phục vụ mục tiêu kinh doanh.",
+      "Phân tích hành vi khách hàng, xu hướng sản phẩm/dịch vụ, các chỉ số KPI và hiệu quả hoạt động; đưa ra insight và đề xuất giải pháp cải thiện.",
+      "Xây dựng, vận hành và tối ưu Dashboard, báo cáo định kỳ và báo cáo phát sinh bằng các công cụ trực quan hóa dữ liệu.",
+      "Phát triển, vận hành và tối ưu Data Pipeline, các quy trình ETL nhằm thu thập, xử lý và đồng bộ dữ liệu từ nhiều nguồn; ưu tiên ứng dụng Apache Airflow.",
+      "Tham gia xây dựng, nâng cấp hệ thống Data Warehouse, quản lý Data Dictionary và các chỉ số đo lường dữ liệu (Data Metric).",
+      "Nghiên cứu, xây dựng và ứng dụng các mô hình dự báo, AI/ML nhằm hỗ trợ tự động hóa phân tích và nâng cao hiệu quả hoạt động.",
+      "Phối hợp với các bộ phận Marketing, Sales, BA và Kỹ thuật để tiếp nhận yêu cầu, phân tích bài toán và triển khai các giải pháp dữ liệu.",
+      "Trao đổi trực tiếp với khách hàng, trình bày kết quả phân tích, đề xuất giải pháp và phối hợp bàn giao sản phẩm."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Tốt nghiệp Đại học chuyên ngành Công nghệ thông tin, Toán học, Thống kê, Khoa học dữ liệu, Kinh tế, Tài chính hoặc các ngành liên quan.",
+      "Có tối thiểu 2 - 3 năm kinh nghiệm ở vị trí Data Analyst, Data Engineer hoặc các vị trí liên quan.",
+      "Thành thạo SQL, Python hoặc R; có khả năng xử lý dữ liệu, tối ưu truy vấn và phân tích dữ liệu.",
+      "Có kinh nghiệm xây dựng Dashboard, báo cáo và trực quan hóa dữ liệu bằng Power BI, Tableau hoặc Looker; ưu tiên ứng viên có kinh nghiệm sử dụng Apache Superset.",
+      "Hiểu biết về các hệ quản trị cơ sở dữ liệu như MySQL, PostgreSQL, SQL Server, ClickHouse và các nền tảng dữ liệu lớn như BigQuery, Snowflake.",
+      "Có kinh nghiệm xây dựng, vận hành Data Pipeline và quy trình ETL; ưu tiên ứng viên có kinh nghiệm sử dụng Apache Airflow.",
+      "Có kiến thức về Data Warehouse, Data Modeling, Data Dictionary và quản lý chất lượng dữ liệu.",
+      "Có khả năng xây dựng mô hình dự báo hoặc ứng dụng AI/ML vào phân tích dữ liệu là một lợi thế."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Thu nhập: 15.000.000 – 25.000.000",
+      "Được hưởng mức lương cạnh tranh theo năng lực làm việc.",
+      "Nghỉ phép 12 ngày/năm.",
+      "Thưởng dự án: Chế độ thưởng theo từng dự án cụ thể, đảm bảo thu nhập đột phá theo năng lực và khối lượng công việc.",
+      "Được review lương định kỳ.",
+      "Được cung cấp đồ ngủ trưa nhân viên (thảm, gối, chăn).",
+      "Các chế độ BHXH, BHYT, BHTN đầy đủ khi ký HĐLĐ chính thức.",
+      "Cơ hội tham gia gắn kết với tập thể với các hoạt động team building thú vị."
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-19"
   },
   {
    "title": "BI Analyst – Business Intelligence (Data & Analytics) / Phân Tích BI",
@@ -15751,7 +15985,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-19"
   },
   {
    "title": "Senior AI Engineer",
@@ -24364,7 +24598,6 @@
   }
  ],
  "rejected": [
-  "https://careerviet.vn/vi/tim-viec-lam/hr-consulting-trainee.35C90365.html",
   "https://jobs.msb.com.vn/jobs/mt8-management-trainee-kh%E1%BB%91i-qu%E1%BA%A3n-l%C3%BD-r%E1%BB%A7i-ro-mrrb-6856",
   "https://tuyendung.tpb.vn/vi/jobs/P6gM5R",
   "https://tuyendung.tpb.vn/vi/jobs/RZm7oP",
@@ -24380,7 +24613,7 @@
   "https://www.vietnamworks.com/engineer-trainee-fresher-2126423-jv",
   "https://www.vietnamworks.com/goertek-management-trainee-program-2027-1795084473567799099-2133267-jv",
   "https://www.vietnamworks.com/hr-trainee-1796720962747023851-2139420-jv",
-  "https://www.vietnamworks.com/industrial-trainee-coffee-operations-full-time-job-1796198612968621996-2137727-jv",
+  "https://www.vietnamworks.com/industrial-trainee-coffee-operations-full-time-job-2137727-jv",
   "https://www.vietnamworks.com/sales-coordinator-trainee-2139232-jv",
   "https://www.vietnamworks.com/sales-trainee-nationwide-1796032618274205474-2134261-jv",
   "https://www.vietnamworks.com/tob-tog-quan-tri-vien-tap-su-bo-phan-kinh-doanh-khach-hang-lon-1796803669016425780-2140279-jv",
