@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:30+00:00",
+ "updated": "2026-12-19T21:36+00:00",
  "jobs": [
   {
    "title": "Data Build Specialist",
@@ -9326,7 +9326,7 @@
    "url": "https://careerviet.vn/vi/tim-viec-lam/data-analyst-tableau.35C8D283.html",
    "source": "CareerViet",
    "date": "2026-12-06",
-   "logo": "https://images.careerviet.vn/employer_folders/lot1/180771/Logo%20hci%20grop.jpg",
+   "logo": "https://static.careerviet.vn/themes/kiemviecv32/images/graphics/logo-default.png",
    "salary": "20–25 triệu",
    "exp": "3+ năm",
    "level": [
@@ -16690,6 +16690,59 @@
    "last_seen": "2026-12-19"
   },
   {
+   "title": "Senior Data Analyst",
+   "company": "MoMo (M_Service)",
+   "location": "Ho Chi Minh City, Vietnam",
+   "region": "VN",
+   "url": "https://www.linkedin.com/jobs/view/4494284487",
+   "source": "LinkedIn",
+   "date": "2026-11-29",
+   "logo": "https://media.licdn.com/dms/image/v2/D560BAQEF_JqUDJGYyg/company-logo_100_100/company-logo_100_100/0/1730363997972/momo_mservice_logo?e=2147483647&v=beta&t=JMtRR1cn2z_f5Jhd8283fcw61zkXKk4cgtnsujNrSuM",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "Machine Learning",
+    "SQL",
+    "Python"
+   ],
+   "sections": [
+    [
+     "Giới thiệu",
+     [
+      "At MoMo, we are not just processing transactions - we are building the data intelligence layer that powers smarter decisions across Vietnam's leading fintech platform.",
+      "We are looking for a Senior Data Analyst who goes beyond reporting: someone who proactively hunts for high-value problems, builds AI-driven data agents, and translates complex data into strategies…",
+      "In this role, you will work at the intersection of analytics, automation, and business strategy - partnering closely with product, ML, and business teams to deliver insights that matter."
+     ]
+    ],
+    [
+     "Mô tả công việc",
+     [
+      "You bring deep technical skills and a product-minded approach to data - comfortable going from raw data to a deployed agent to a boardroom recommendation.",
+      "You think in systems, not just queries: designing agentic workflows that automate decisions, reduce manual overhead, and scale analytical impact far beyond what any single analyst could deliver alone.",
+      "Proactively identify and scope high-value analytical problems; deliver insights and strategies that drive measurable business outcomes;",
+      "Design and ship production-ready data agents that automate repetitive workflows and scale analytical capacity across the team;",
+      "Build forecasting models and KPI frameworks that support real operational and business planning decisions;",
+      "Own data solutions end-to-end - reliable, documented, and reusable across stakeholders;",
+      "Mentor peers and contribute to team knowledge through internal sharing and continuous learning."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "3+ years as a data analyst, analytics engineer, or equivalent;",
+      "Advanced SQL and Python - data wrangling, modeling, pipeline work;",
+      "Hands-on experience building AI agents or automated data workflows;",
+      "Familiar with semantic/metrics layers (metric definitions, dimensions) to ensure consistency across analyses and dashboards;",
+      "\"Data as a Product\" mindset - you build data solutions that are reliable, documented, and reusable;",
+      "Strategic communicator - translates complex findings into clear business recommendations;",
+      "Self-directed, outcome-oriented, and collaborative by default."
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-19"
+  },
+  {
    "title": "Data Engineer",
    "company": "Concentrix",
    "location": "District 12",
@@ -23365,7 +23418,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-11-23"
+   "last_seen": "2026-12-19"
   },
   {
    "title": "Data Analyst – Business Intelligence & Audit Automation",
@@ -24602,7 +24655,6 @@
   "https://tuyendung.tpb.vn/vi/jobs/P6gM5R",
   "https://tuyendung.tpb.vn/vi/jobs/RZm7oP",
   "https://tuyendung.tpb.vn/vi/jobs/qD2vJP",
-  "https://tuyendung.tpb.vn/vi/jobs/qjG0By",
   "https://tuyendung.tpb.vn/vi/jobs/y4G3Gq",
   "https://www.linkedin.com/jobs/view/4494659914",
   "https://www.linkedin.com/jobs/view/4494666710",
@@ -24611,7 +24663,6 @@
   "https://www.vietnamworks.com/chuong-trinh-quan-tri-vien-tap-su-management-trainee-2027-marketing-customer-development-commercial-excellence-supply-chain-procurement-finance-people-culture-1795744466887805563-2134972-jv",
   "https://www.vietnamworks.com/customer-service-trainee-2139231-jv",
   "https://www.vietnamworks.com/engineer-trainee-fresher-2126423-jv",
-  "https://www.vietnamworks.com/goertek-management-trainee-program-2027-1795084473567799099-2133267-jv",
   "https://www.vietnamworks.com/hr-trainee-1796720962747023851-2139420-jv",
   "https://www.vietnamworks.com/industrial-trainee-coffee-operations-full-time-job-2137727-jv",
   "https://www.vietnamworks.com/sales-coordinator-trainee-2139232-jv",
