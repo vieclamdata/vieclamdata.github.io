@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:52+00:00",
+ "updated": "2026-12-20T12:03+00:00",
  "jobs": [
   {
    "title": "Data Build Specialist",
@@ -424,6 +424,64 @@
       "Chế độ thưởng",
       "Chăm sóc sức khỏe",
       "Đào tạo"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-20"
+  },
+  {
+   "title": "Senior Database / Data Migration Engineer (PostgreSQL)",
+   "company": "Pippin Title",
+   "location": "Anywhere",
+   "region": "REMOTE",
+   "url": "https://www.realworkfromanywhere.com/jobs/senior-database-data-migration-engineer-postgresql-pippin-title-982",
+   "source": "Real Work From Anywhere",
+   "date": "2026-12-18",
+   "logo": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://pippintitle.com&size=128",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "SQL",
+    "ETL",
+    "Python",
+    "AWS"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Re-architect legacy relational MySQL schemas into a scalable, natively multitenant PostgreSQL database with strict tenant isolation.",
+      "Design hybrid relational and JSONB data models that combine strict ACID integrity with high-throughput JSONB columns, GIN/partial indexes, and audit logging structures.",
+      "Architect, build, and automate fault-tolerant, idempotent ETL pipelines to extract, cleanse, normalize, and load existing MySQL datasets into the new PostgreSQL schema.",
+      "Develop automated validation frameworks (row-count verification, cryptographic checksums, schema and constraint auditors) to ensure zero data loss during cutover.",
+      "Profile slow queries, optimize indexing and vacuum/autovacuum strategies, configure connection pooling (e.g., PgBouncer), and eliminate locking bottlenecks under concurrent workloads.",
+      "Use AI-assisted development tools (Cursor, Claude Code, Copilot) to accelerate DDL translation, complex SQL/ETL transformation scripts, and synthetic data validation tests."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "5+ years of production database engineering or data engineering experience supporting high-concurrency transactional systems.",
+      "Deep architectural expertise in both PostgreSQL (v15+) and MySQL (v5.7 / 8.0), including engine differences, data-type normalization, and MVCC/concurrency behavior.",
+      "Proven experience designing multitenant database architectures from the ground up, including Row-Level Security (RLS), partitioning, and tenant isolation performance tuning.",
+      "Expert command of PostgreSQL internals: JSONB modeling, GIN/GiST/BRIN indexing, CTEs and others.",
+      "Demonstrated track record building production ETL / data migration pipelines using Python, Node.js/TypeScript, SQL, or CDC tooling such as AWS DMS.",
+      "Strong understanding of database security best practices.",
+      "Experience managing cloud-hosted relational databases and Infrastructure-as-Code.",
+      "Familiarity with versioned schema migration frameworks (Flyway, Liquibase, or Prisma/Knex/TypeORM migrations)."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Fully remote, global opportunity, with working hours overlapping US Eastern Time (EST).",
+      "Highly competitive compensation, negotiable based on experience, with no set budget cap for the right candidate.",
+      "Opportunity to join a venture-backed real estate technology company that is actively scaling.",
+      "Ownership of a greenfield re-architecture: design a natively multitenant PostgreSQL data tier and lead the migration of live production data from a legacy MySQL platform.",
+      "Work in a modern engineering environment that embraces AI-assisted development tools (Cursor, Claude Code, Copilot).",
+      "A role where technical excellence, ownership, and data integrity directly contribute to client success.",
+      "Package is discussed individually."
      ]
     ]
    ],
@@ -1270,6 +1328,53 @@
       "Our process typically begins with a brief virtual conversation.",
       "You'll meet your future manager and key stakeholders across 2–3 interviews.",
       "Depending on the role, we may ask for a case study or a technical assessment."
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-20"
+  },
+  {
+   "title": "Product Manager, Data Platform",
+   "company": "Enveritas",
+   "location": "Anywhere",
+   "region": "REMOTE",
+   "url": "https://www.realworkfromanywhere.com/jobs/product-manager-data-platform-enveritas-6760",
+   "source": "Real Work From Anywhere",
+   "date": "2026-12-17",
+   "logo": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://enveritas.org&size=128",
+   "exp": "4+ năm",
+   "level": [
+    "lead"
+   ],
+   "skills": [
+    "Snowflake",
+    "Looker"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Do you want to work for a mission-driven non-profit, building data products that improve the livelihoods of smallholder coffee farmers?",
+      "Enveritas is a 501(c)(3) non-profit and Y Combinator-backed organization hiring a Data Platform Product Manager.",
+      "Enveritas is a global non-profit of approximately 180 team members, with field operations across approximately 34 countries.",
+      "You'll join a product management team of four, embedded within an engineering and data team of about 35.",
+      "What you'll be doing",
+      "Owning the product roadmap for the Data Platform team, shaped with Ops, Impact, fellow PMs and the Data team.",
+      "Putting forward big-swing proposals for how Enveritas' data can be used and visualized for internal and external stakeholders.",
+      "Crisply articulating problems and business value as ShapeUp pitches for what will often be quite technical features, then shaping solutions with engineers and data professionals."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "At least 4 years of professional product management experience in relevant, data-heavy environments.",
+      "A background in data engineering, data science or analytics.",
+      "Comfortable prototyping hands-on with data tools (Snowflake, Hex, Looker or similar).",
+      "Able to turn ambiguous, fragmented information into clear and concise product specs.",
+      "Good judgment about what is good enough for a given situation, balancing urgency, stakeholder needs and engineering capacity.",
+      "Strong communication skills and the ability to build support for initiatives across teams.",
+      "Experience working with very international colleagues across backgrounds, languages, working styles, and time zones.",
+      "Comfortable with tools for visualizing information (Figma or similar) and for managing a roadmap and backlog (Notion, Jira, Asana or similar)."
      ]
     ]
    ],
@@ -2979,7 +3084,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-20"
   },
   {
    "title": "Thực tập sinh, Tình nguyện viên Data Part-time",
@@ -23990,7 +24095,6 @@
   "https://www.linkedin.com/jobs/view/4494659914",
   "https://www.linkedin.com/jobs/view/4494666710",
   "https://www.linkedin.com/jobs/view/4497288860",
-  "https://www.linkedin.com/jobs/view/4498036459",
   "https://www.linkedin.com/jobs/view/4499948755",
   "https://www.vietnamworks.com/chuong-trinh-ky-su-tap-su-technical-diploma-trainee-1797563355131450393-2143832-jv",
   "https://www.vietnamworks.com/chuong-trinh-quan-tri-vien-tap-su-management-trainee-2027-marketing-customer-development-commercial-excellence-supply-chain-procurement-finance-people-culture-1795744466887805563-2134972-jv",
