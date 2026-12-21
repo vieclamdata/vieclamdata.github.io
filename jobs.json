@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:29+00:00",
+ "updated": "2026-12-21T15:09+00:00",
  "jobs": [
   {
    "title": "AI Engineer",
@@ -10,7 +10,7 @@
    "source": "Glints",
    "date": "2026-12-21",
    "logo": "https://images.glints.com/unsafe/glints-dashboard.oss-ap-southeast-1-internal.aliyuncs.com/company-logo/36463b0a75eedbbe86a6282de1db951c.jpeg",
-   "exp": "1+ năm",
+   "exp": "1–3 năm",
    "level": [
     "junior"
    ],
@@ -131,6 +131,342 @@
     ]
    ],
    "logo": "logos/grab.png",
+   "last_seen": "2026-12-21"
+  },
+  {
+   "title": "Senior Market Analyst (Business Intelligence, Market Researcher B2B)",
+   "company": "Navigos Search",
+   "location": "Hồ Chí Minh",
+   "region": "VN",
+   "url": "https://www.vietnamworks.com/senior-market-analyst-business-intelligence-market-researcher-b2b-1797851241715237263-2144612-jv",
+   "source": "VietnamWorks",
+   "date": "2026-12-21",
+   "logo": "https://images.vietnamworks.com/pictureofcompany/ee/11272016.png",
+   "salary": "≈39–65 triệu",
+   "exp": "5+ năm",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "Thống kê",
+    "Excel",
+    "Power BI",
+    "SQL"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Job Summary",
+      "We are seeking an experienced Senior Market Analyst to provide market intelligence, competitor analysis, pricing insights, and customer data analysis to support business and commercial strategies.",
+      "The role will transform market and internal business data into actionable recommendations to identify growth opportunities, optimize pricing, and improve profitability across domestic and…",
+      "Conduct..."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Bachelor's degree in Economics, International Business, Statistics, Business Administration, Data Science, or related fields.",
+      "At least 5 years of experience in Market Analysis, Business Analysis, or Market Research.",
+      "Experience in manufacturing or B2B export-oriented businesses is preferred.",
+      "Strong expertise in market research, competitor intelligence, pricing analysis, and data analytics.",
+      "Proficiency in Advanced Excel, Power BI, ERP/CRM systems; SQL..."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Fixed 13th and KPI bonuses"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-21"
+  },
+  {
+   "title": "Nhân viên Data Engineer",
+   "company": "CÔNG TY TNHH THƯƠNG MẠI DỊCH VỤ ẨM THỰC ICOOL",
+   "location": "Hồ Chí Minh",
+   "region": "VN",
+   "url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-data-engineer.35C9118F.html",
+   "source": "CareerViet",
+   "date": "2026-12-21",
+   "logo": "https://images.careerviet.vn/employer_folders/lot9/191489/115717logo.png",
+   "salary": "12–15 triệu",
+   "exp": "1+ năm",
+   "level": [
+    "junior"
+   ],
+   "skills": [
+    "Data Warehouse",
+    "ETL",
+    "Data Modeling",
+    "Data Quality",
+    "Machine Learning",
+    "LLM / GenAI",
+    "SQL",
+    "Python",
+    "Airflow",
+    "Docker",
+    "Kafka",
+    "Spark"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Thu thập, kết nối và đồng bộ dữ liệu từ nhiều nguồn (Database, API, POS, CRM, ERP, Website...) nhằm xây dựng hệ thống dữ liệu tập trung phục vụ hoạt động quản trị và kinh doanh.",
+      "Thiết kế, xây dựng, vận hành và tối ưu Data Warehouse/Data Lake, các quy trình ETL/ELT và Data Pipeline, đảm bảo dữ liệu được xử lý, lưu trữ và cập nhật tự động, chính xác, ổn định.",
+      "Xây dựng và tối ưu cấu trúc dữ liệu (Data Modeling), chuẩn hóa dữ liệu và nâng cao hiệu suất truy vấn, khai thác dữ liệu.",
+      "Phối hợp với bộ phận Data Analyst và các bộ phận liên quan để cung cấp dữ liệu phục vụ báo cáo, Dashboard, phân tích kinh doanh và hỗ trợ ra quyết định.",
+      "Tích hợp hệ thống dữ liệu với Database, API và các ứng dụng nội bộ nhằm nâng cao hiệu quả khai thác dữ liệu và tự động hóa quy trình nghiệp vụ.",
+      "Giám sát, kiểm soát chất lượng dữ liệu; phát hiện và xử lý các lỗi phát sinh trong quá trình đồng bộ, đảm bảo tính toàn vẹn, bảo mật, ổn định và khả năng mở rộng của hệ thống dữ liệu.",
+      "Nghiên cứu, tìm hiểu các công nghệ AI/ML, Generative AI, LLM, RAG, AI Agent và đề xuất khả năng ứng dụng phù hợp vào hoạt động quản trị, vận hành và kinh doanh của doanh nghiệp.",
+      "Phối hợp hỗ trợ tích hợp các giải pháp AI/ML vào hệ thống dữ liệu và ứng dụng nội bộ theo nhu cầu thực tế."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Chế độ bảo hiểm",
+      "Du Lịch",
+      "Chế độ thưởng",
+      "Chăm sóc sức khỏe",
+      "Đào tạo",
+      "Tăng lương",
+      "Công tác phí",
+      "Phụ cấp thâm niên"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-21"
+  },
+  {
+   "title": "VN | CW | Senior Data Engineer",
+   "company": "CBTW APAC",
+   "location": "Ho Chi Minh City Metropolitan Area",
+   "region": "VN",
+   "url": "https://www.linkedin.com/jobs/view/4504565673",
+   "source": "LinkedIn",
+   "date": "2026-12-21",
+   "logo": "https://media.licdn.com/dms/image/v2/D560BAQFYfsuRMxa3dg/company-logo_100_100/B56ZkDFXiNIAAU-/0/1756693363254/cbtw_apac_logo?e=2147483647&v=beta&t=J3FUdH4zLP9XI519eo6IKWOwVXtZXILD3twoE9EsJCg",
+   "level": [
+    "senior"
+   ],
+   "last_seen": "2026-12-21"
+  },
+  {
+   "title": "Data Analyst - Junior level",
+   "company": "KAMEREO",
+   "location": "Hanoi Capital Region",
+   "region": "VN",
+   "url": "https://www.linkedin.com/jobs/view/4503623993",
+   "source": "LinkedIn",
+   "date": "2026-12-21",
+   "logo": "https://media.licdn.com/dms/image/v2/C4E0BAQEdZesigs7Oxg/company-logo_100_100/company-logo_100_100/0/1631316350019?e=2147483647&v=beta&t=Lbi1NmRJrHHyOAV2V74r24Vuxs6bKLgBazlNUT29K2A",
+   "level": [
+    "junior"
+   ],
+   "last_seen": "2026-12-21"
+  },
+  {
+   "title": "Quantitative Researcher",
+   "company": "XCapital Technology",
+   "location": "Ho Chi Minh City, Vietnam",
+   "region": "VN",
+   "url": "https://www.linkedin.com/jobs/view/4503655450",
+   "source": "LinkedIn",
+   "date": "2026-12-21",
+   "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQGpoiAqUNsdeQ/company-logo_100_100/B4EZqWJY4aHcAQ-/0/1763455635671/vietnam_invest_tech_logo?e=2147483647&v=beta&t=H9tI9oHdh-lhM-mqJGZLwBPIgzyooXtnSGlL68rhuTk",
+   "last_seen": "2026-12-21"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Công Ty Chứng Khoán Acb",
+   "location": "Thành phố Hồ Chí Minh",
+   "region": "VN",
+   "url": "https://glints.com/vn/opportunities/jobs/data-engineer/e95fa32b-0e53-4728-8f00-7e7963f41b6a",
+   "source": "Glints",
+   "date": "2026-12-21",
+   "logo": "https://images.glints.com/unsafe/glints-dashboard.oss-ap-southeast-1-internal.aliyuncs.com/company-logo/02227ced40baf7f2d2530137832c408e.jpg",
+   "exp": "3+ năm",
+   "level": [
+    "mid"
+   ],
+   "skills": [
+    "Data Warehouse",
+    "ETL",
+    "Data Quality",
+    "SQL",
+    "Python",
+    "Java",
+    "Airflow",
+    "dbt",
+    "AWS",
+    "GCP",
+    "Git",
+    "Data Governance"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Tham gia thiết kế, xây dựng và vận hành hệ thống Data Warehouse/Data Lake phục vụ khai thác và phân tích dữ liệu của Công ty.",
+      "Xây dựng, tối ưu và giám sát các ETL/ELT pipeline (batch và streaming), đảm bảo dữ liệu được tích hợp ổn định từ nhiều nguồn.",
+      "Đảm bảo chất lượng dữ liệu, tính toàn vẹn và bảo mật dữ liệu trong toàn bộ hệ thống.",
+      "Phối hợp với các bộ phận BI, Data Analyst, AI/Analytics và nghiệp vụ để đáp ứng nhu cầu khai thác dữ liệu.",
+      "Tối ưu hiệu năng hệ thống dữ liệu, truy vấn và hạ tầng xử lý dữ liệu.",
+      "Xây dựng tài liệu kỹ thuật, tiêu chuẩn dữ liệu và quy trình vận hành liên quan đến hệ thống dữ liệu.",
+      "Phối hợp với các bộ phận BI, Data Analyst, AI/Analytics và nghiệp vụ để đáp ứng nhu cầu khai thác dữ liệu."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Trình độ Đại học – Tốt nghiệp Đại học trở lên, ưu tiên chuyên ngành CNTT, Khoa học dữ liệu, Khoa học máy tính hoặc các ngành có liên quan.",
+      "Có từ 03 năm kinh nghiệm trở lên về mảng Data Engineer, ưu tiên ứng viên có kinh nghiệm trong lĩnh vực tài chính, chứng khoán, ngân hàng hoặc các hệ thống dữ liệu lớn.",
+      "Kiến thức tốt về lập trình, cấu trúc dữ liệu, thuật toán; tư duy xử lý dữ liệu quy mô lớn và phân tán.",
+      "Thành thạo SQL, có kinh nghiệm với Oracle/SQL Server/PostgreSQL và lập trình Python hoặc Java.",
+      "Có kinh nghiệm xây dựng ETL/ELT pipeline, xử lý dữ liệu batch và streaming.",
+      "Hiểu mô hình dữ liệu (fact/dimension, star schema, SCD) và các hệ thống Data Warehouse/Data Lake.",
+      "Có kinh nghiệm với các công cụ như Airflow, dbt, NiFi hoặc tương đương.",
+      "Ưu tiên có kinh nghiệm làm việc với AWS hoặc GCP."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Đào tạo nghiệp vụ.",
+      "Phụ cấp đi lại, ăn trưa.",
+      "Teambuilding, khám sức khỏe định kỳ, bảo hiểm sức khỏe.",
+      "Lương tháng 13.",
+      "career growth",
+      "thr financial benefits",
+      "bpjs tenaga kerja insurance and health",
+      "professional development"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-21"
+  },
+  {
+   "title": "TMO - Data Management",
+   "company": "ACB",
+   "location": "Hội sở (Tp. HCM)",
+   "region": "VN",
+   "url": "https://www.acbjobs.com.vn/job/tmo-data-management-56470",
+   "source": "Trang công ty",
+   "date": "2026-12-21",
+   "skills": [
+    "Data Governance",
+    "Data Quality",
+    "Mô hình rủi ro",
+    "Machine Learning",
+    "LLM / GenAI",
+    "Informatica",
+    "Azure",
+    "Data Modeling",
+    "SQL",
+    "AWS",
+    "GCP"
+   ],
+   "exp": "5–10 năm",
+   "level": [
+    "senior"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "The role is responsible for establishing, operating, and continuously improving the bank’s Data & AI Governance Framework, ensuring that data and AI assets are trusted, secured, compliant,…",
+      "This position plays a crucial part in enabling data‑driven decision-making, regulatory compliance (SBV, GDPR‑equivalent, internal policies), and safe adoption of AI across the bank.",
+      "Data Governance",
+      "Develop and maintain the bank’s Data Governance Framework, policies, and standards (data quality, metadata, data privacy, data lifecycle, model governance).",
+      "Define data ownership, stewardship, and accountability across business units.",
+      "Establish and operate Data Governance Council / Data Steward Community.",
+      "Manage and ensure compliance with SBV regulations, internal audit requirements, and relevant international standards (e.g., Basel, ISO 27001, BCBS239).",
+      "Lead data risk assessments and support remediation plans."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Education",
+      "Bachelor’s degree in Information Technology, Data Science, Business Administration, or related fields.",
+      "Master’s degree is a plus.",
+      "Experience",
+      "5–10+ years in data governance, data management, analytics, or related roles.",
+      "Experience in financial services or banking is strongly preferred.",
+      "Familiarity with banking regulations (SBV), consumer data protection, Basel frameworks.",
+      "Technical Skills"
+     ]
+    ]
+   ],
+   "logo": "logos/acb.png",
+   "last_seen": "2026-12-21"
+  },
+  {
+   "title": "Senior Data Scientist (Techcom Insurance)",
+   "company": "Techcombank",
+   "location": "TP. Ha Noi",
+   "region": "VN",
+   "url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Senior-Data-Scientist-%28Techcom-Insurance%29/59202244/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Trang công ty",
+   "date": "2026-12-19",
+   "exp": "10+ năm",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "Machine Learning",
+    "Data Modeling",
+    "Deep Learning",
+    "Thống kê",
+    "Tiếng Anh",
+    "Python",
+    "R",
+    "Spark",
+    "Scala",
+    "SQL",
+    "Java",
+    "C++"
+   ],
+   "sections": [
+    [
+     "Giới thiệu",
+     [
+      "Job Purpose",
+      "The job holder proposes, initiates and manages mutliple ML projects together with business in order to address problems raised before linked to company OKRs and product enhancements using DS methods,…",
+      "The job holder also participates in strategic deicion circles and contributes to guiding business high level and providing strategic data guidance"
+     ]
+    ],
+    [
+     "Mô tả công việc",
+     [
+      "Data Solutioning",
+      "Evaluate effectiveness of proposed models and track business performance KPIs against data model.",
+      "Build cutting-edge algorithms and work with machine learning and deep learning tools to deliver advance analytics solutions across the firm including recommendation engines, customized data models,…",
+      "Drive application of machine learning and big data techniques across different journeys and squads.",
+      "Manage, execute, and review complex data science projects in an agile manner and in compliance with internal regulatory requirements.",
+      "Data Insighting",
+      "Lead the identification and interpretation of meaningful and actionable insights from large data and metadata sources together with business partners.",
+      "Review processes and tools designed to monitor and analyze model performance and prediction accuracy."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Master’s degree (or higher) in Statistics, Mathematics, Quantitative Analysis, Computer Science, Software Engineering, Information Technology or other Numerical Disciplines",
+      "Work Experience",
+      "10+ years of relevant experience in areas of data analysis, machine learning, deep learning model development on large amount of data, implementing and deploying various statistical models",
+      "English proficiency requirements are pursuant to Techcombank's policy",
+      "Deep experience in querying databases and coding (e.g. Python, R, Spark, Scala, SQL, Java, C, C++)",
+      "Extensive experience in building data and analytics solutions and products, data mining and statistical analysis",
+      "Experience in application of machine learning and AI to questions related to the financial markets",
+      "Strategic decision taking and thinking, able to deal with very senior management, translate tech to business and vice versa"
+     ]
+    ]
+   ],
+   "logo": "logos/techcombank.png",
    "last_seen": "2026-12-21"
   },
   {
@@ -2921,7 +3257,7 @@
    "level": [
     "senior"
    ],
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "skills": [
     "AWS",
     "LLM / GenAI",
@@ -21361,6 +21697,17 @@
    "last_seen": "2026-12-17"
   },
   {
+   "title": "Data Analyst – Business Intelligence & Audit Automation",
+   "company": "ECOM Agroindustrial Corp. Ltd.",
+   "location": "Ho Chi Minh City",
+   "region": "VN",
+   "url": "https://www.linkedin.com/jobs/view/4492594088",
+   "source": "LinkedIn",
+   "date": "2026-11-24",
+   "logo": "https://media.licdn.com/dms/image/v2/C4D0BAQFoTeQO0LlSSw/company-logo_100_100/company-logo_100_100/0/1670599014458/ecom_trading_logo?e=2147483647&v=beta&t=jFiy01L0cXPd0bptr2QwVYjRdvzKs3zA5vIsfvliNyA",
+   "last_seen": "2026-12-21"
+  },
+  {
    "title": "Senior Market Research Executive (Quantitative Research)",
    "company": "Công Ty Cổ Phần Sữa Việt Nam (Vinamilk)",
    "location": "Hồ Chí Minh",
@@ -23341,7 +23688,6 @@
   }
  ],
  "rejected": [
-  "https://careerviet.vn/vi/tim-viec-lam/hr-consulting-trainee.35C90365.html",
   "https://jobs.msb.com.vn/jobs/mt8-management-trainee-kh%E1%BB%91i-qu%E1%BA%A3n-l%C3%BD-r%E1%BB%A7i-ro-mrrb-6856",
   "https://tuyendung.tpb.vn/vi/jobs/P6gM5R",
   "https://tuyendung.tpb.vn/vi/jobs/RZm7oP",
@@ -23354,15 +23700,11 @@
   "https://www.linkedin.com/jobs/view/4499948755",
   "https://www.vietnamworks.com/chuong-trinh-ky-su-tap-su-technical-diploma-trainee-1797563355131450393-2143832-jv",
   "https://www.vietnamworks.com/chuong-trinh-quan-tri-vien-tap-su-management-trainee-2027-marketing-customer-development-commercial-excellence-supply-chain-procurement-finance-people-culture-1795744466887805563-2134972-jv",
-  "https://www.vietnamworks.com/customer-service-trainee-2139231-jv",
   "https://www.vietnamworks.com/engineer-trainee-fresher-2126423-jv",
   "https://www.vietnamworks.com/hr-trainee-1796720962747023851-2139420-jv",
   "https://www.vietnamworks.com/industrial-trainee-coffee-operations-full-time-job-2137727-jv",
-  "https://www.vietnamworks.com/sales-coordinator-trainee-2139232-jv",
   "https://www.vietnamworks.com/sales-trainee-nationwide-1796032618274205474-2134261-jv",
   "https://www.vietnamworks.com/tob-tog-quan-tri-vien-tap-su-bo-phan-kinh-doanh-khach-hang-lon-1796803669016425780-2140279-jv",
-  "https://www.vietnamworks.com/trade-analyst-trainee-2139140-jv",
-  "https://www.vietnamworks.com/transshipment-trainee-2139227-jv",
   "https://www.vietnamworks.com/urgent-store-manager-trainee-1796007154307003878-2135360-jv",
   "https://ybox.vn/tuyen-dung/hcm-cong-ty-chin-media-tuyen-dung-thuc-tap-sinh-digital-marketing-trainee-full-time-2026-6b23572df3f531323a384d2f",
   "https://ybox.vn/tuyen-dung/hcm-cong-ty-nuoc-mam-hong-hanh-tuyen-dung-nhan-vien-sales-kenh-sieu-thi-mt-full-time-2026-6b26338b2fe1d7325ebe6df0"
