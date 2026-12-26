@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:12+00:00",
+ "updated": "2026-12-26T13:23+00:00",
  "jobs": [
   {
    "title": "Junior Data Engineer",
@@ -53,6 +53,26 @@
      ]
     ]
    ],
+   "last_seen": "2026-12-26"
+  },
+  {
+   "title": "AI ENGINEER",
+   "company": "VNPAY",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://tuyendung.vnpay.vn/tuyen-dung/ai-engineer.html",
+   "source": "Trang công ty",
+   "date": "2026-12-26",
+   "skills": [],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      ""
+     ]
+    ]
+   ],
+   "logo": "logos/vnpay.png",
    "last_seen": "2026-12-26"
   },
   {
@@ -429,6 +449,134 @@
     ]
    ],
    "logo": "logos/lpbank.png",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "title": "Senior Data Scientist",
+   "company": "SSI Securities Corporation",
+   "location": "Hanoi",
+   "region": "VN",
+   "url": "https://www.linkedin.com/jobs/view/4504248751",
+   "source": "LinkedIn",
+   "date": "2026-12-25",
+   "logo": "https://media.licdn.com/dms/image/v2/D560BAQGWUm6IjwPrhg/company-logo_100_100/company-logo_100_100/0/1722050020395?e=2147483647&v=beta&t=jf9psiw4PvBWCZFWWFZnuRPft7IFtUlahK4Y9RzSe7A",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "Machine Learning",
+    "MLOps",
+    "A/B Testing",
+    "Chuỗi thời gian",
+    "Power BI",
+    "Tableau",
+    "Spark",
+    "AWS",
+    "Azure",
+    "GCP",
+    "Docker",
+    "Kubernetes"
+   ],
+   "exp": "5+ năm",
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "1. Phân tích dữ liệu & khai thác insight",
+      "Thực hiện phân tích dữ liệu nâng cao để hiểu hành vi khách hàng, sản phẩm và thị trường",
+      "Xây dựng các báo cáo/insight hỗ trợ ra quyết định cho Kinh doanh, Marketing, CSKH",
+      "(Senior/Lead) Chủ động đề xuất các hướng phân tích chuyên sâu.",
+      "2. Xây dựng mô hình Machine Learning",
+      "Phát triển các mô hình phục vụ cho kinh doanh:",
+      "Customer segmentation",
+      "Churn prediction"
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Từ 5 năm kinh nghiệm tại vị trí tương đương",
+      "Làm chủ các kỹ thuật:",
+      "Feature engineering",
+      "Model tuning & evaluation",
+      "Experimentation (A/B testing)",
+      "Có kinh nghiệm end-to-end (từ business problem → model → deployment)",
+      "Có khả năng dẫn dắt nhỏ (mentor junior, lead project nhỏ)",
+      "Kỹ năng bổ sung (ưu tiên cho mọi cấp)"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-26"
+  },
+  {
+   "title": "Data Engineer_Offer upto 30MGross",
+   "company": "Nimbus Technology JSC",
+   "location": "Hanoi Capital Region",
+   "region": "VN",
+   "url": "https://www.linkedin.com/jobs/view/4506131346",
+   "source": "LinkedIn",
+   "date": "2026-12-25",
+   "logo": "https://media.licdn.com/dms/image/v2/D560BAQFesWxfl1nxMQ/company-logo_100_100/B56aEVc8.EIIAI-/0/1791361274752/nimbus_technology_vietnam_logo?e=2147483647&v=beta&t=PkBuLYtkIQKyU9tawVGSzCNLwwj4VAFnkSOSUq-BoAo",
+   "skills": [
+    "Databricks",
+    "Azure",
+    "SQL",
+    "ETL",
+    "Data Modeling",
+    "Data Quality",
+    "Git",
+    "Data Governance",
+    "Python"
+   ],
+   "exp": "3–4 năm",
+   "level": [
+    "mid"
+   ],
+   "sections": [
+    [
+     "Giới thiệu",
+     [
+      "Onsite: Đào Duy Anh, Hà Nội"
+     ]
+    ],
+    [
+     "Mô tả công việc",
+     [
+      "We are looking for a Data Engineer to join our Data & AI team in building the next generation of data platforms.",
+      "You will develop and support data pipelines and transformation processes on the Databricks ecosystem, including Lakeflow and Lakebase, delivering reliable, governed and analytics-ready data across…",
+      "Design, build and maintain data pipelines using Databricks Lakeflow (Connect, Declarative Pipelines and Jobs) to ingest and transform data from source systems into the Databricks lakehouse, including…",
+      "Develop and optimise Azure Databricks notebooks and jobs using SQL and PySpark to transform and curate data.",
+      "Implement Medallion Architecture (Bronze, Silver and Gold layers) using Delta Lake / Delta tables.",
+      "Write and optimise SQL for data extraction, transformation and validation.",
+      "Prepare curated Gold-layer datasets for downstream consumption and serve operational data using Lakebase where required.",
+      "Apply ETL/ELT best practices, including data modelling, incremental processing and reusable pipeline patterns."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Bachelor's degree in Computer Science, Information Systems, Engineering, or a related field.",
+      "3-4 years of relevant experience in data engineering roles.",
+      "Strong working knowledge of SQL for querying, transforming, validating and troubleshooting data.",
+      "Hands-on experience with Azure Databricks, using Python / PySpark and SQL for data preparation and transformation.",
+      "Solid understanding of ETL/ELT, data modelling, Delta Lake and Medallion Architecture.",
+      "Working experience with Git for version control.",
+      "Good problem-solving skills, with attention to data quality, reconciliation and issue resolution across pipelines.",
+      "Adaptable and keen to learn, with a willingness to grow across data engineering."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Bonus for referring acquaintances and friends to the company",
+      "Working in a large and modern system, having the opportunity to enhance comprehensive technical skills",
+      "Become a Key Person of Project Influence, a Leader as well as a Project Manager.",
+      "Participate in staff engagement activities such as Game Online (Half-Life, AOE, Dota2, LOL, Pubg...), Team Building,",
+      "Having many opportunities to promote based on personal ability and range of salary.",
+      "Accessing to various projects and the latest technology"
+     ]
+    ]
+   ],
    "last_seen": "2026-12-26"
   },
   {
@@ -911,6 +1059,157 @@
     ]
    ],
    "logo": "https://wwr-pro.s3.amazonaws.com/logos/0171/7425/logo.gif",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "title": "Senior Data Engineering",
+   "company": "Diksha Technologies",
+   "location": "Ho Chi Minh City Metropolitan Area",
+   "region": "VN",
+   "url": "https://www.linkedin.com/jobs/view/4504953649",
+   "source": "LinkedIn",
+   "date": "2026-12-24",
+   "logo": "https://media.licdn.com/dms/image/v2/D560BAQGxhXw085cl3g/company-logo_100_100/company-logo_100_100/0/1694587113149/dikshatechnologies_logo?e=2147483647&v=beta&t=egoOKVGH5Eso2zXE-OSF-90iH-FWfmyFJOVmQxzrmT0",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "Data Warehouse",
+    "ETL",
+    "Data Quality",
+    "Machine Learning"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "o Design, build and maintain data pipelines that are scalable, reliable and efficient",
+      "o Develop and manage data storage solutions, including data warehouses and data lakes",
+      "o Implement and maintain ETL processes for various data sources",
+      "o Ensure data quality, accuracy, and consistency across all data sources",
+      "o Collaborate with cross-functional teams to identify and implement data-driven solutions to business",
+      "problems",
+      "o Stay up to date with emerging technologies, trends, and best practices in data engineering, data science, and",
+      "machine learning"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-26"
+  },
+  {
+   "title": "Data Scientist (Rate Scoring & Optimization)",
+   "company": "Emerging Travel Group",
+   "location": "Vietnam",
+   "region": "VN",
+   "url": "https://www.linkedin.com/jobs/view/4506166021",
+   "source": "LinkedIn",
+   "date": "2026-12-24",
+   "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQHx_aSCGGJG3g/company-logo_100_100/B4EaJlp99.KIAQ-/0/1797001830488/emerging_travel_group_logo?e=2147483647&v=beta&t=N4L1YjRAu83Y6LMPOp3fpNQ3BPYJ_4TVCfg3FMAIaoo",
+   "skills": [
+    "Machine Learning",
+    "A/B Testing",
+    "Airflow",
+    "Python",
+    "SQL",
+    "Thống kê",
+    "NLP"
+   ],
+   "exp": "4+ năm",
+   "level": [
+    "mid"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "ETG sells hotel availability from 350+ suppliers and processes terabytes of data every day.",
+      "Every offer we show is a rate (a specific room, meal plan, cancellation policy, price, etc.) from one supplier.",
+      "We are hiring a Middle Data Scientist to score these rates.",
+      "You will predict how likely each rate is to convert, book successfully, cause an incident or get cancelled, and whether its cached price is still valid.",
+      "Then you will turn these scores into decisions in the booking flow, balancing margin against the risk of a failed booking.",
+      "You will join Supply & Content, a Data Science team of data scientists and a data analyst.",
+      "Our projects go through ML design docs and A/B tests, and we judge them by business effect, not offline metrics.",
+      "Job Responsibilities"
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Experience: 4+ years of hands-on experience as a Data Scientist or ML Engineer",
+      "Business mindset: You dig into data, find the root business problem, and turn business goals into clear ML tasks",
+      "ML stack: Solid classic ML (classification, regression). You know how to calibrate probabilities and work with imbalanced targets",
+      "Scoring tasks: You have shipped scoring models whose output drives business decisions, such as churn or conversion prediction or Next Best Action systems",
+      "Data processing: Confident work with datasets. Excellent SQL and an understanding of how distributed query engines such as Trino work under the hood",
+      "Engineering independence: Production-quality Python code, tests, and experience bringing models to production with Airflow and Python microservices",
+      "English: Conversational English at B2 level or higher",
+      "Optimization: Solid probability theory and statistics for experiment design and model evaluation. Experience solving optimization problems, such as constrained or multi-objective optimization"
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Flexible schedules and the opportunity to work remotely",
+      "Ambitious and supportive team who love what they do, appreciate each other, and grow together",
+      "Internal programs for adaptation and training, development of soft skills, and leadership abilities",
+      "Partial compensation for participating in external training and conferences",
+      "Corporate English school: Group and individual lessons, speaking clubs with colleagues from all over the world",
+      "Corporate prices on hotels and travel services",
+      "MyTime Day Off - an extra non-working day without loss of compensation",
+      "Learn more about our data protection practices in our Privacy Policy: emergingtravel.com/career/hr-policy"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-26"
+  },
+  {
+   "title": "Data Engineer - Hà Nội - TA105",
+   "company": "VPBank",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Data-Engineer-H%C3%A0-N%E1%BB%99i-TA105/1358325366/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Trang công ty",
+   "date": "2026-12-24",
+   "skills": [
+    "Machine Learning",
+    "NoSQL",
+    "Data Warehouse",
+    "ETL",
+    "SSIS",
+    "Kafka",
+    "Spark",
+    "Airflow",
+    "Redshift",
+    "Databricks"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Các trách nhiệm chính 1",
+      "Phân tích yêu cầu nghiệp vụ cho hệ thống dữ liệu và báo cáo (đối với kỹ sư dữ liệu toàn phần)",
+      "Phân tích thiết kế luồng dữ liệu cho từng CR các phân vùng dữ liệu/ báo cáo của DPC nhằm đáp ứng yêu cầu nghiệp vụ.",
+      "Tham gia dựng môi trường, thực hiện lập trình phát triển, kiểm thử đơn lẻ (unit test)",
+      "Tham gia golive các yêu cầu thay đổi hệ thống",
+      "Tổ chức liên tục cải tiến tối ưu về mặt thiết kế, góp phần làm giảm thời gian xử lý dữ liệu cũng như tài nguyên sử dụng trên các hệ thống dữ liệu",
+      "Tham vấn cho các đơn vị nghiệp vụ và khối CNTT về giải pháp xử lý khắc phục khi xảy ra các lỗi phức tạp.",
+      "Hỗ trợ phân tích xử lý lỗi vận hành hệ thống khi cần áp dụng kỹ thuật xử lý dữ liệu chuyên sâu."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Thu nhập hấp dẫn, lương thưởng cạnh tranh theo năng lực",
+      "Thưởng các Ngày lễ, Tết (theo chính sách ngân hàng từng thời kỳ)",
+      "Được vay ưu đãi theo chính sách ngân hàng từng thời kỳ",
+      "Chế độ ngày phép hấp dẫn theo cấp bậc công việc",
+      "Bảo hiểm bắt buộc theo luật lao động + Bảo hiểm VPBank care cho CBNV tùy theo cấp bậc và thời gian công tác",
+      "Được tham gia các khóa đào tạo tùy thuộc vào Khung đào tạo cho từng vị trí",
+      "Thời gian làm việc:Thứ 2 – sáng Thứ 7 (off 2 sáng Thứ 7/tháng)",
+      "Môi trường làm việc năng động, thân thiện, có nhiều cơ hội học đào tạo, học hỏi và phát triển; được tham gia nhiều hoạt động văn hóa thú vị (cuộc thi về thể thao, tài năng, hoạt động teambuiding...)"
+     ]
+    ]
+   ],
+   "logo": "logos/vpbank.png",
    "last_seen": "2026-12-26"
   },
   {
@@ -1735,6 +2034,48 @@
    "last_seen": "2026-12-26"
   },
   {
+   "title": "Senior Data Engineer",
+   "company": "OPSWAT",
+   "location": "Ho Chi Minh City, Vietnam",
+   "region": "VN",
+   "url": "https://www.linkedin.com/jobs/view/4505927223",
+   "source": "LinkedIn",
+   "date": "2026-12-23",
+   "logo": "https://media.licdn.com/dms/image/v2/D560BAQGrzoZ-_b6rNw/company-logo_100_100/B56Z880LM4HcAM-/0/1783431738372/opswat_logo?e=2147483647&v=beta&t=MMnDo2aTGcWiTifyaaWEJuYgs8TVGjQtt3DW1QJTK6Y",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "Airflow",
+    "dbt",
+    "Azure",
+    "SQL",
+    "Superset",
+    "Python",
+    "Spark",
+    "Kubernetes",
+    "AWS",
+    "GCP",
+    "Power BI"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "OPSWAT, a global leader in IT, OT, and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical…",
+      "Over the last 20 years our commitment to innovative technology has earned the trust of more than 1,700 organizations, governments, and institutions globally, solidifying our role in protecting the…",
+      "The Position",
+      "OPSWAT's data platform ingests from more than forty business systems such as CRM, finance, HR, marketing, support, product telemetry, lands the raw output in a Delta lakehouse, refines it through…",
+      "Apache Airflow on AKS orchestrates it, dbt Core models it, and the warehouse is moving from Microsoft Fabric Warehouse to Azure Database for PostgreSQL while all of that stays running.",
+      "You own that path end to end, not a link of it: a source nobody has ingested before, carried all the way to a table a business user can open in a dashboard, and everything in between that decides…",
+      "The extraction that survives pagination, throttling and a schema that changed without telling anyone; the schedule that fires when the data lands rather than when the clock says; the silver table…",
+      "Senior Data Engineering owns the modelling standards and the parity proof that a dbt mart matches the legacy procedure it replaces."
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-26"
+  },
+  {
    "title": "AI Engineer (Claude AI Specialist)",
    "company": "New World Fashion Group",
    "location": "Hải Phòng",
@@ -1931,7 +2272,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-26"
   },
   {
    "title": "[Ha Noi] Data Scientist",
@@ -2556,6 +2897,67 @@
    "last_seen": "2026-12-26"
   },
   {
+   "title": "Data Engineer",
+   "company": "SotaTek",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://glints.com/vn/opportunities/jobs/data-engineer/5642fd9b-56f7-49d6-919b-e53771a85cf4",
+   "source": "Glints",
+   "date": "2026-12-22",
+   "logo": "https://images.glints.com/unsafe/glints-dashboard.oss-ap-southeast-1-internal.aliyuncs.com/company-logo/dd0b3ac359134639c75766fa6a6c72a2.jpg",
+   "salary": "15–35 triệu",
+   "exp": "3+ năm",
+   "level": [
+    "mid"
+   ],
+   "skills": [
+    "Data Modeling",
+    "ETL",
+    "GCP",
+    "AWS",
+    "Kubernetes",
+    "MLOps",
+    "SQL",
+    "Python",
+    "Airflow",
+    "BigQuery",
+    "Kafka",
+    "Spark",
+    "Tiếng Anh",
+    "NoSQL",
+    "Hadoop"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Data pipeline maintenance and operation",
+      "Processing data to meet functional and non-functional business requirements",
+      "Identification, design, implement in internal processes for automatizing manual processes and optimizing data provision",
+      "DW data modeling and ETL design and development",
+      "Real-time streaming data collection and processing development",
+      "Design about GCP/AWS-based data platform environment and architecture",
+      "K8S (GKE/EKS) Container-based service architecture design and development",
+      "MLOps architecture design/development and service."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "🎯Flexible working regime and health care:",
+      "Flexible timekeeping (from 8:00 - 9:00 to 17:30 - 18:30)",
+      "Minimum 14 paid leaves per annum for all employees after probation",
+      "01-day remote work per month",
+      "A flexitime allowance of 90-180 minutes per month for employees",
+      "01 hour paid leave per day for women having children under 12 months",
+      "Social insurance, health insurance, unemployment insurance and Bao Viet care insurance",
+      "🎯Transparent and fair benefits:"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-26"
+  },
+  {
    "title": "AI Engineer",
    "company": "Công ty CP Eduvator",
    "location": "Thành phố Hồ Chí Minh",
@@ -2806,7 +3208,7 @@
    "level": [
     "senior"
    ],
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
    "skills": [
     "Machine Learning",
     "Databricks",
@@ -3683,7 +4085,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "title": "Senior Analytics Engineer (Remote)",
@@ -4837,7 +5239,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-26"
   },
   {
    "title": "Data Engineer (Azure Databrick)",
@@ -6342,7 +6744,7 @@
    "level": [
     "senior"
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-26",
    "skills": [
     "Data Governance",
     "Data Quality",
@@ -6769,7 +7171,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-26"
   },
   {
    "title": "Senior Data Engineer",
@@ -9429,7 +9831,7 @@
    "level": [
     "senior"
    ],
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "skills": [
     "Machine Learning",
     "Thống kê",
@@ -14549,7 +14951,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "title": "Senior Data Scientist",
@@ -17254,7 +17656,73 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-26"
+  },
+  {
+   "title": "Senior Expert, Credit Data & AI Engineering",
+   "company": "Techcombank (TCB)",
+   "location": "Hanoi Capital Region",
+   "region": "VN",
+   "url": "https://www.linkedin.com/jobs/view/4497118952",
+   "source": "LinkedIn",
+   "date": "2026-12-03",
+   "logo": "https://media.licdn.com/dms/image/v2/C560BAQGxZkC9HU-9EQ/company-logo_100_100/company-logo_100_100/0/1630641591686/techcombank_logo?e=2147483647&v=beta&t=simZ-DCx-jLPmitLY1R9sdUyvvKHa9vWI_9RdB2pcoI",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "LLM / GenAI",
+    "Machine Learning",
+    "Data Quality",
+    "Data Warehouse",
+    "SQL",
+    "Python",
+    "Mô hình rủi ro"
+   ],
+   "exp": "12+ năm",
+   "sections": [
+    [
+     "Giới thiệu",
+     [
+      "Shape the Data Foundation Behind Better Credit Decisions",
+      "At Techcombank's Credit Management Division (CMD), we are building the next generation of credit data capabilities.",
+      "We are looking for an experienced data professional to help create a trusted, scalable credit data foundation that enables analytics, risk management, AI and future GenAI applications across the bank."
+     ]
+    ],
+    [
+     "Mô tả công việc",
+     [
+      "Build Credit Data Products & Platforms",
+      "Design and develop scalable data pipelines across customer, facility, collateral, repayment, CIC and financial statement data.",
+      "Create reusable, analytics-ready datasets that support credit reporting, portfolio monitoring and risk management.",
+      "Deliver model-ready data assets for Machine Learning and AI use cases.",
+      "Data Quality & Governance",
+      "Improve data quality, lineage and traceability of critical credit data elements.",
+      "Establish controls to ensure trusted and compliant use of credit data.",
+      "Collaborate with Data, Technology and source-system owners to resolve data issues."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "12 years of experience in Data Engineering, Data Warehousing, Data Architecture or related fields.",
+      "Strong hands-on experience with SQL, Python and modern data platforms.",
+      "Experience working with banking, lending or risk data.",
+      "Understanding of credit products, credit processes, Basel, IFRS9 or risk reporting is highly desirable.",
+      "Strong stakeholder management and problem-solving capabilities."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Build the data foundation that powers credit decisions across one of Vietnam's leading banks.",
+      "Work at the forefront of Credit, Data and AI transformation.",
+      "Gain exposure to enterprise-scale analytics, machine learning and GenAI initiatives.",
+      "Accelerate your path toward Data Architecture and Data Leadership roles."
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-26"
   },
   {
    "title": "Research And Teaching Assistant (RTA) In Communications Engineering And Machine Learning",
@@ -20277,7 +20745,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-26"
   },
   {
    "title": "AI Engineer",
@@ -20322,7 +20790,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-26"
   },
   {
    "title": "Senior AI Engineer",
@@ -22740,7 +23208,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-26"
   },
   {
    "title": "Engineering Manager, Analytics",
@@ -23932,6 +24400,8 @@
   "https://tuyendung.tpb.vn/vi/jobs/RZm7oP",
   "https://tuyendung.tpb.vn/vi/jobs/qD2vJP",
   "https://tuyendung.tpb.vn/vi/jobs/y4G3Gq",
+  "https://weworkremotely.com/remote-jobs/business-web-solutions-full-stack-development-intern-trainee-remote",
+  "https://weworkremotely.com/remote-jobs/business-web-solutions-full-stack-web-development-intern-trainee-remote",
   "https://www.linkedin.com/jobs/view/4494659914",
   "https://www.linkedin.com/jobs/view/4494666710",
   "https://www.linkedin.com/jobs/view/4499948755",
