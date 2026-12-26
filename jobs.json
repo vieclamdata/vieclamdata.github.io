@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:23+00:00",
+ "updated": "2026-12-26T22:11+00:00",
  "jobs": [
   {
    "title": "Junior Data Engineer",
@@ -73,6 +73,67 @@
     ]
    ],
    "logo": "logos/vnpay.png",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "title": "CVCC Quản trị dữ liệu - BA (Khối Tài chính) - HN - TA133",
+   "company": "VPBank",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-CVCC-Qu%E1%BA%A3n-tr%E1%BB%8B-d%E1%BB%AF-li%E1%BB%87u-BA-%28Kh%E1%BB%91i-T%C3%A0i-ch%C3%ADnh%29-HN-TA133/1359734766/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Trang công ty",
+   "date": "2026-12-26",
+   "exp": "6–8 năm",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "Data Governance",
+    "Data Quality",
+    "Tiếng Anh"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "1. Kiểm soát chất lượng dữ liệu, báo cáo",
+      "Xây dựng phần đặc tả yêu cầu chi tiết, cung cấp các thông tin đầu vào để phát triển, tham gia phối hợp trong quá trình phát triển.",
+      "Kiểm soát chất lượng dữ liệu/báo cáo, theo dõi các lỗi phát sinh và phối hợp xử lý với các bên liên quan trong luồng.",
+      "2. Công tác phát triển",
+      "Xây dựng kế hoạch phát triển báo cáo/bảng dữ liệu.",
+      "Thu thập và phân tích yêu cầu, hoàn thiện tài liệu phân tích, SIT và đôn đốc việc hoàn thành UAT của nghiệp vụ cho các yêu cầu phòng Quản trị dữ liệu tài chính thực hiện phát triển.",
+      "Xây dựng BRD, tham gia UAT và kiểm soát tiến độ triển khai cho các yêu cầu của phòng được khối CNTT và khối Dữ liệu phát triển.",
+      "3. Tư vấn, hỗ trợ"
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "1. Trình độ đào tạo (Educational Qualifications)",
+      "Trình độ chuyên môn: Tốt nghiệp Đại học trở lên chuyên ngành Kinh tế, Ngân hàng, Kế toán hoặc các chuyên ngành liên quan.",
+      "2. Kiến thức / Chuyên môn có liên quan (Relevant Knowledge / Expertise)",
+      "Am hiểu hoạt động kinh doanh và các sản phẩm, dịch vụ của ngân hàng.",
+      "Am hiểu các quy định của pháp luật và Ngân hàng Nhà nước trong lĩnh vực ngân hàng, đầu tư tài chính.",
+      "Có kiến thức sâu về ngân hàng, tài chính; phân tích kinh doanh, phân tích tài chính, thị trường vốn, trao đổi tiền tệ, kế toán quản trị, hệ thống thông tin và cơ sở dữ liệu ngân hàng.",
+      "3. Kỹ năng (Skills)",
+      "Tin học: Thành thạo tin học văn phòng."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Thu nhập hấp dẫn, lương thưởng cạnh tranh theo năng lực",
+      "Thưởng các Ngày lễ, Tết (theo chính sách ngân hàng từng thời kỳ)",
+      "Được vay ưu đãi theo chính sách ngân hàng từng thời kỳ",
+      "Chế độ ngày phép hấp dẫn theo cấp bậc công việc, được hưởng chế độ du lịch hè",
+      "Bảo hiểm bắt buộc theo luật lao động + Bảo hiểm VPBank care cho CBNV tùy theo cấp bậc và thời gian công tác",
+      "Được tham gia các khóa đào tạo tùy thuộc vào Khung đào tạo cho từng vị trí",
+      "Thời gian làm việc: từ thứ 2 – thứ 6 & sáng thứ 7",
+      "Môi trường làm việc năng động, thân thiện, có nhiều cơ hội học đào tạo, học hỏi và phát triển; được tham gia nhiều hoạt động văn hóa thú vị (cuộc thi về thể thao, tài năng, hoạt động teambuiding...)"
+     ]
+    ]
+   ],
+   "logo": "logos/vpbank.png",
    "last_seen": "2026-12-26"
   },
   {
@@ -290,7 +351,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "title": "Data Engineer",
@@ -2906,7 +2967,7 @@
    "date": "2026-12-22",
    "logo": "https://images.glints.com/unsafe/glints-dashboard.oss-ap-southeast-1-internal.aliyuncs.com/company-logo/dd0b3ac359134639c75766fa6a6c72a2.jpg",
    "salary": "15–35 triệu",
-   "exp": "3+ năm",
+   "exp": "3–5 năm",
    "level": [
     "mid"
    ],
@@ -7691,6 +7752,62 @@
    "last_seen": "2026-12-26"
   },
   {
+   "title": "Chuyên Viên Kế Hoạch Kinh Doanh & Phân Tích Dữ Liệu",
+   "company": "Công Ty TNHH Chứng Khoán NH Việt Nam",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://www.vietnamworks.com/chuyen-vien-ke-hoach-kinh-doanh-phan-tich-du-lieu-1797305737466021354-2142354-jv",
+   "source": "VietnamWorks",
+   "date": "2026-12-15",
+   "logo": "https://images.vietnamworks.com/pictureofcompany/91/10660065.png",
+   "salary": "Thỏa thuận",
+   "exp": "2+ năm",
+   "level": [
+    "mid"
+   ],
+   "skills": [
+    "Thống kê",
+    "Excel",
+    "Power Query / DAX",
+    "SQL",
+    "Power BI",
+    "VBA",
+    "Python"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Loại hình công việc: Toàn thời gian",
+      "Địa điểm làm việc: Công ty TNHH Chứng khoán NH Việt Nam",
+      "Tầng 9 tòa tháp đông lotte center Hà Nội, 54 Liễu Giai, Giảng Võ, Hà Nội",
+      "1. Tóm tắt vị trí:",
+      "Chuyên viên Kế hoạch Kinh doanh & Phân tích Dữ liệu chịu trách nhiệm hỗ trợ lập..."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Tốt nghiệp Đại học chuyên ngành tài chính, ngân hàng, chứng khoán, kinh tế, toán – thống kê hoặc hệ thống thông tin quản lý.",
+      "Tin học: Thành thạo Excel nâng cao (Power Query, Pivot, các hàm xử lý dữ liệu), SQL, Power BI; biết VBA/Python là lợi thế.",
+      "Kinh nghiệm:..."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Competitive salary and bonus worthy of ability, 13th month salary, holiday and Tet bonus.",
+      "Fully guaranteed benefits according to labor law (social insurance, health insurance, unemployment insurance are paid with full salary).",
+      "Annual health check-up.",
+      "Health and accident insurance.",
+      "Participate in the Company's training programs.",
+      "Work in a professional, friendly, modern environment."
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-26"
+  },
+  {
    "title": "Commercial Technology & Data Manager",
    "company": "Anheuser- Busch Inbev (AB Inbev)",
    "location": "Hồ Chí Minh",
@@ -10108,7 +10225,7 @@
     ]
    ],
    "logo": "logos/nvidia.png",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "title": "Nhân Viên Chăm Sóc Khách Hàng (Vận Hành Phần Mềm/Nghiệp Vụ Kế Toán)/Business Analyst (Omni-Channel/Accounting Software/AI Applications)/Chief Product Officer - CPO/Data Engineer/Data Engineer (Senior)/Tư Vấn Gia Hạn/Process Quality Assurance (PQA) (Junior)/Lái Xe Văn Phòng/Lễ Tân Văn Phòng/Manual Tester/Data Analyst/Process Quality Assurance (IT)/Talent Acquisition Business Partner (BO/IT)",
@@ -11265,7 +11382,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "title": "CG/CVCC Kiểm Định Mô Hình – ID11717",
@@ -12966,7 +13083,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-26"
   },
   {
    "title": "Data Product Engineer - Banking",
@@ -13840,7 +13957,7 @@
    "level": [
     "senior"
    ],
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
    "skills": [
     "Data Modeling",
     "Thống kê",
@@ -16153,7 +16270,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-26"
   },
   {
    "title": "Cargowise Technical Trainee",
@@ -21933,7 +22050,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "title": "AI Engineer",
@@ -22460,7 +22577,7 @@
     ]
    ],
    "logo": "logos/vpbank.png",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-26"
   },
   {
    "title": "Chuyên gia/CGCC kinh doanh số (cá nhân/doanh nghiệp) - Khối Ngân hàng số và Dữ liệu",
@@ -22922,7 +23039,7 @@
     ]
    ],
    "logo": "logos/vpbank.png",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-26"
   },
   {
    "title": "Expert Model Validation- Hà Nội",
@@ -22974,7 +23091,7 @@
     ]
    ],
    "logo": "logos/vpbank.png",
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-26"
   },
   {
    "title": "Senior Data Engineer",
@@ -23038,7 +23155,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "title": "Business Intelligence & Business Planning Expert",
@@ -24400,20 +24517,17 @@
   "https://tuyendung.tpb.vn/vi/jobs/RZm7oP",
   "https://tuyendung.tpb.vn/vi/jobs/qD2vJP",
   "https://tuyendung.tpb.vn/vi/jobs/y4G3Gq",
-  "https://weworkremotely.com/remote-jobs/business-web-solutions-full-stack-development-intern-trainee-remote",
-  "https://weworkremotely.com/remote-jobs/business-web-solutions-full-stack-web-development-intern-trainee-remote",
   "https://www.linkedin.com/jobs/view/4494659914",
   "https://www.linkedin.com/jobs/view/4494666710",
   "https://www.linkedin.com/jobs/view/4499948755",
   "https://www.linkedin.com/jobs/view/4504697869",
   "https://www.linkedin.com/jobs/view/4506314815",
-  "https://www.linkedin.com/jobs/view/4506330239",
+  "https://www.linkedin.com/jobs/view/4506316770",
   "https://www.vietnamworks.com/chuong-trinh-ky-su-tap-su-technical-diploma-trainee-1797563355131450393-2143832-jv",
   "https://www.vietnamworks.com/commercial-trainee-green-coffee-full-time-job-2146124-jv",
   "https://www.vietnamworks.com/engineer-trainee-fresher-2126423-jv",
   "https://www.vietnamworks.com/general-trade-sales-hanoi-aspire-future-leaders-afl-2136607-jv",
   "https://www.vietnamworks.com/hr-trainee-1796720962747023851-2139420-jv",
-  "https://www.vietnamworks.com/tob-tog-quan-tri-vien-tap-su-bo-phan-kinh-doanh-khach-hang-lon-1796803669016425780-2140279-jv",
-  "https://www.vietnamworks.com/urgent-store-manager-trainee-1796007154307003878-2135360-jv"
+  "https://www.vietnamworks.com/tob-tog-quan-tri-vien-tap-su-bo-phan-kinh-doanh-khach-hang-lon-1796803669016425780-2140279-jv"
  ]
 }
