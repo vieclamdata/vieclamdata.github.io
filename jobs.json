@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:55+00:00",
+ "updated": "2026-12-27T13:24+00:00",
  "jobs": [
   {
    "title": "Junior Data Engineer",
@@ -700,6 +700,155 @@
      ]
     ]
    ],
+   "last_seen": "2026-12-27"
+  },
+  {
+   "title": "Junior Data Scientist - Meta Performance",
+   "company": "Crossian",
+   "location": "Ho Chi Minh City, Vietnam",
+   "region": "VN",
+   "url": "https://www.linkedin.com/jobs/view/4493499227",
+   "source": "LinkedIn",
+   "date": "2026-12-25",
+   "logo": "https://media.licdn.com/dms/image/v2/D560BAQEZitkciXo7RQ/company-logo_100_100/company-logo_100_100/0/1700105744046/crossian_logo?e=2147483647&v=beta&t=oZsyfd1E_6VPz3bJniGaCzPqC-BPYlbd1vtoYWxtP74",
+   "level": [
+    "junior"
+   ],
+   "skills": [
+    "A/B Testing",
+    "Thống kê",
+    "Machine Learning",
+    "Python",
+    "Pandas",
+    "SQL",
+    "Chuỗi thời gian",
+    "Excel"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Crossian is a high-growth technology-driven e-commerce business.",
+      "Behind our success is our people.",
+      "As a start-up formed in 2020, we have created a fast-paced and dynamic environment, enabling our people to reach a cumulative average growth rate of over 1000% in just under 3 years.",
+      "Our mission now is to build direct-to-consumer brands and increase customer lifetime value.",
+      "Our Meta Performance team runs on an in-house, AI-driven advertising automation platform.",
+      "As a Junior Data Scientist, you improve the data, parameters and rules that feed those decisions, and prove every change with backtests and experiments before it runs on real ad spend.",
+      "You work on production data from thousands of campaigns, and the impact of your work shows up directly in revenue and profit.",
+      "Analyze and improve the inputs that feed the platform's AI models and decision rules (e.g. conversion, ROAS and spend signals), so the automation engine makes better decisions."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Education: Bachelor's degree in Mathematics & Computer Science, Applied Mathematics, Statistics, Computer Science or Data Science, from a technical university (e.g.",
+      "HUST, VNU-UET, VNU-HCMUS, HCMUT, UIT).",
+      "Math foundation: Solid probability, statistics and discrete mathematics. A math or informatics olympiad, ICPC or research award is a strong plus.",
+      "Statistics & Experimentation: Hypothesis testing, sampling, regression, A/B test design, and telling correlation from causation.",
+      "Experience: Fresh graduates with at least 6 months of experience (internships count) in data science, ML or data analytics. Strong ML projects, a research thesis or Kaggle results are a plus.",
+      "Machine Learning: Understanding of supervised learning (regression, tree-based models such as XGBoost/LightGBM), feature engineering and model evaluation.",
+      "Programming: Python (pandas, NumPy) and SQL for data analysis.",
+      "Nice to have: Time-series forecasting, optimization (LP/MIP), causal inference, or experience with ad-tech or e-commerce data."
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-27"
+  },
+  {
+   "title": "Associate Decision Scientist (Data Science) - Meta Performance",
+   "company": "Crossian",
+   "location": "Ho Chi Minh City, Vietnam",
+   "region": "VN",
+   "url": "https://www.linkedin.com/jobs/view/4493498309",
+   "source": "LinkedIn",
+   "date": "2026-12-25",
+   "logo": "https://media.licdn.com/dms/image/v2/D560BAQEZitkciXo7RQ/company-logo_100_100/company-logo_100_100/0/1700105744046/crossian_logo?e=2147483647&v=beta&t=oZsyfd1E_6VPz3bJniGaCzPqC-BPYlbd1vtoYWxtP74",
+   "level": [
+    "junior"
+   ],
+   "skills": [
+    "Thống kê",
+    "Python",
+    "Snowflake",
+    "SQL",
+    "Excel"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Crossian is a high-growth technology-driven e-commerce business.",
+      "Behind our success is our people.",
+      "As a start-up formed in 2020, we have created a fast-paced and dynamic environment, enabling our people to reach a cumulative average growth rate of over 1000% in just under 3 years.",
+      "Our mission now is to build direct-to-consumer brands and increase customer lifetime value.",
+      "Our Meta Performance team runs on an in-house, AI-driven advertising automation platform.",
+      "Our next leap in growth comes from making its decisions smarter: building better models, running rigorous experiments and continuously upgrading the decision rules that drive ad spend and performance…",
+      "As a Decision Scientist, you will own the decision logic behind the platform: forming hypotheses, analyzing performance data, and designing and testing new rules.",
+      "Our Data & AI team brings approved rules into production and maintains the platform."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Education: Bachelor's degree in Mathematics & Computer Science, Computer Science, IT, Data Science, Applied Mathematics or Statistics, from a technical university (e.g.",
+      "HUST, VNU-UET, VNU-HCMUS, HCMUT, UIT) or an overseas technical program.",
+      "Good degree classification or above.",
+      "Math foundation: Strong foundation in Discrete Mathematics and Probability & Statistics. A math or informatics olympiad, ICPC or research award is a strong plus.",
+      "Experience: Fresh graduate or less than 1 year of work. An internship in data analysis or data science, or a thesis or research project on real data, is a plus.",
+      "Ways of thinking: You can write logic that covers every case, and you know when a number is too noisy to trust.",
+      "Tools: Python, Snowflake, SQL.",
+      "WHAT YOU CAN EXPECT"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-27"
+  },
+  {
+   "title": "Data Scientist - Hà Nội - TA105",
+   "company": "VPBank",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Data-Scientist-H%C3%A0-N%E1%BB%99i-TA105/1358387266/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Trang công ty",
+   "date": "2026-12-25",
+   "exp": "3–5 năm",
+   "level": [
+    "mid"
+   ],
+   "skills": [
+    "Thống kê",
+    "Machine Learning",
+    "Deep Learning",
+    "LLM / GenAI",
+    "Kinh tế lượng",
+    "Python",
+    "Pandas",
+    "Scikit-learn",
+    "TensorFlow",
+    "PyTorch",
+    "AWS",
+    "Azure",
+    "GCP",
+    "Databricks",
+    "SQL",
+    "Excel"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "1. Tham gia và phối hợp triển khai các giải pháp khoa học dữ liệu và trí tuệ nhân tạo cho các đơn vị trong ngân hàng",
+      "Đề xuất và tham gia triển khai các giải pháp khoa học dữ liệu cùng chuyên gia và phối hợp chặt chẽ với các đơn vị kinh doanh/vận hành để giải quyết các bài toán thực tế có tính ứng dụng cao",
+      "Ứng dụng các kỹ thuật phân tích nâng cao, xác suất thống kê, học máy, học sâu và GenAI để khám phá hành vi và thấu hiểu khách hàng, từ đó đưa ra insight có giá trị nhằm thúc đẩy kinh doanh",
+      "Tham gia phát triển các mô hình học máy, học sâu và ứng dụng GenAI nhằm phục vụ các mục tiêu như: dự báo khách hàng rời đi (churn prediction), bán chéo/sản phẩm (cross/up-sell), phân khúc khách hàng…",
+      "Tham gia xây dựng sản phẩm AI/ML/GenAI hỗ trợ tự động hóa và tối ưu hóa các quy trình vận hành ngân hàng từ xử lý hồ sơ, thẩm định, hỗ trợ chăm sóc khách hàng đến vận hành nội bộ, …",
+      "2. Nghiên cứu & cập nhật kỹ thuật, công nghệ mới",
+      "Thường xuyên nghiên cứu, cập nhật các xu hướng, kỹ thuật tiên tiến trong lĩnh vực phân tích dữ liệu, học máy, học sâu và/hoặc GenAI theo định hướng từ cấp quản lý hoặc chuyên gia nội bộ.",
+      "Chủ động tìm hiểu và thử nghiệm các công nghệ, framework và mô hình mới để nâng cao hiệu quả triển khai giải pháp dữ liệu và AI tại ngân hàng."
+     ]
+    ]
+   ],
+   "logo": "logos/vpbank.png",
    "last_seen": "2026-12-27"
   },
   {
@@ -23567,11 +23716,10 @@
   "https://tuyendung.tpb.vn/vi/jobs/y4G3Gq",
   "https://www.linkedin.com/jobs/view/4494659914",
   "https://www.linkedin.com/jobs/view/4494666710",
-  "https://www.linkedin.com/jobs/view/4497288860",
   "https://www.linkedin.com/jobs/view/4499948755",
   "https://www.linkedin.com/jobs/view/4504697869",
   "https://www.linkedin.com/jobs/view/4506314815",
-  "https://www.linkedin.com/jobs/view/4506330239",
+  "https://www.linkedin.com/jobs/view/4506316770",
   "https://www.vietnamworks.com/chuong-trinh-ky-su-tap-su-technical-diploma-trainee-1797563355131450393-2143832-jv",
   "https://www.vietnamworks.com/commercial-trainee-green-coffee-full-time-job-2146124-jv",
   "https://www.vietnamworks.com/engineer-trainee-fresher-2126423-jv",
