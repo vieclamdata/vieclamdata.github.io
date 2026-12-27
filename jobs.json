@@ -1,6 +1,63 @@
 {
- "updated": "2026-12-27T13:24+00:00",
+ "updated": "2026-12-27T22:16+00:00",
  "jobs": [
+  {
+   "title": "Senior Data Analyst (Analytics Engineering)",
+   "company": "Nhà Thuốc FPT Long Châu",
+   "location": "Quận 7",
+   "region": "VN",
+   "url": "https://www.linkedin.com/jobs/view/4505534298",
+   "source": "LinkedIn",
+   "date": "2026-12-27",
+   "logo": "https://media.licdn.com/dms/image/v2/D560BAQFguOnz7pab2A/company-logo_100_100/company-logo_100_100/0/1703992051927/nhathuocfptlongchau_logo?e=2147483647&v=beta&t=kYHiVuyCWnshpRAleeGBZfv16aVq7-_bNIbwhrwzzr0",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "ETL",
+    "Data Quality",
+    "Databricks",
+    "Spark",
+    "SQL",
+    "BigQuery",
+    "Python",
+    "Power BI",
+    "Power Query / DAX",
+    "Superset",
+    "Data Modeling",
+    "Thống kê"
+   ],
+   "exp": "3+ năm",
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Extract, process, and analyze large-scale datasets from core business systems (Sales, Marketing, Customer Care, etc.) to generate actionable insights and support business decisions.",
+      "Build and optimize data transformation workflows, ETL/ELT processes, and analytical datasets to ensure data quality, consistency, and accessibility.",
+      "Develop and maintain data models and data pipelines to support business reporting, analytics, and downstream data consumption.",
+      "Query, process, and optimize large datasets using platforms such as Databricks (Spark SQL, Delta Lake, Unity Catalog) or Google BigQuery.",
+      "Apply Python or PySpark for data processing, transformation, automation, and analytical tasks.",
+      "Build and optimize operational dashboards and analytical reports using Power BI (DAX) and/or Superset.",
+      "Conduct in-depth analysis on customer segmentation, cohort, funnel, retention, and campaign effectiveness. Experience in healthcare, pharmacy retail, or clinical services is preferred.",
+      "Identify trends, anomalies, and business opportunities, translating data findings into actionable recommendations."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "At least 3 years of experience in Data Analytics, Business Intelligence, Analytics Engineering, or related data roles.",
+      "Strong SQL skills, including CTEs, Window Functions, query optimization, and data transformation.",
+      "Hands-on experience with at least one large-scale data platform, preferably Databricks or Google BigQuery.",
+      "Experience working with large datasets (500K+ records); experience handling millions of records or large-scale data systems is highly preferred.",
+      "Proficiency in Python or PySpark for data processing, transformation, and automation.",
+      "Understanding of ETL/ELT workflows, data pipelines, and data modeling; hands-on experience building or maintaining data pipelines is a strong plus.",
+      "Experience developing dashboards and reports using Power BI (Advanced DAX) and/or Superset.",
+      "Strong analytical thinking and experience with descriptive statistics, customer segmentation, cohort, funnel, and retention analysis."
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-27"
+  },
   {
    "title": "Junior Data Engineer",
    "company": "Annaminds",
@@ -21996,7 +22053,7 @@
     ]
    ],
    "logo": "logos/vpbank.png",
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-27"
   },
   {
    "title": "Expert, AI Engineer (Techcom Insurance)",
