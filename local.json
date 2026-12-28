@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-27T12:01+00:00",
+ "updated": "2026-12-28T06:01+00:00",
  "jobs": [
+  {
+   "title": "Data Architect",
+   "company": "FPT Software",
+   "location": "Hồ Chí Minh (mới)",
+   "region": "VN",
+   "url": "https://www.topcv.vn/viec-lam/data-architect/2297937.html",
+   "source": "TopCV",
+   "date": "2026-12-28",
+   "logo": "https://cdn-new.topcv.vn/unsafe/150x/https://static.topcv.vn/company_logos/69085a9872b3a1762155160.png",
+   "salary": "Thỏa thuận",
+   "exp": "6+ năm",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "Data Modeling",
+    "SQL",
+    "Data Warehouse",
+    "Azure",
+    "BigQuery",
+    "AWS",
+    "Redshift",
+    "Snowflake",
+    "GCP",
+    "Excel",
+    "Power BI",
+    "Tableau",
+    "R"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Develop database solutions to store and retrieve company information",
+      "Install and configure information systems to ensure functionality",
+      "Analyze structural requirements for new software and applications",
+      "Migrate data from legacy systems to modern solutions",
+      "Design conceptual and logical data models and flowcharts",
+      "Improve system performance by conducting tests, troubleshooting, and integrating new elements",
+      "Optimize new and existing database systems for efficiency and scalability",
+      "Define and implement data security and backup procedures"
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Proven work experience as a Data Architect, Data Scientist, Data Analyst, or similar role",
+      "In-depth understanding of database structure principles",
+      "Experience gathering and analyzing system requirements",
+      "Strong knowledge of data mining, data modeling, and segmentation techniques",
+      "Expertise in modern data architecture frameworks such as Data Vault and Data Mesh",
+      "Proven experience in data optimization, improving system performance, and ensuring efficient data flow",
+      "Strong proficiency in SQL, Oracle, and cloud data warehouse platforms (e.g. Azure Synapse, Google BigQuery, AWS Redshift, Snowflake)",
+      "Experience working with cloud environments (Azure, AWS, or GCP)"
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Competitive package as negotiation",
+      "Onsite opportunities to the US",
+      "Join SWAT team in Vietnam to Lead Critical Enterprise Programs",
+      "International exposure and career growth across global locations",
+      "Global and inclusive workplace with monthly cross-cultural events",
+      "Work-life balance benefits supporting employee well-being",
+      "Private health insurance with optional family coverage",
+      "Summer vacation allowance"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-28"
+  },
   {
    "title": "Data Engineer (Lead)",
    "company": "CÔNG TY CỔ PHẦN ĐẦU TƯ CÔNG NGHỆ & ĐỔI MỚI VIỆT",
@@ -73,7 +145,79 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Công ty Phần mềm Đất Việt",
+   "location": "Hồ Chí Minh",
+   "region": "VN",
+   "url": "https://jobsgo.vn/viec-lam/data-engineer-30255302005.html#rc=job_list__item",
+   "source": "JobsGo",
+   "date": "2026-12-26",
+   "logo": "https://media.jobsgo.vn/media/img/employer/10439-200x200.jpg?v=1618212458",
+   "salary": "25–35 triệu",
+   "exp": "3+ năm",
+   "level": [
+    "mid"
+   ],
+   "skills": [
+    "Data Quality",
+    "Azure",
+    "SQL",
+    "NoSQL",
+    "Power BI",
+    "Machine Learning",
+    "Tableau",
+    "Java",
+    "Power Query / DAX",
+    "Python",
+    "ETL",
+    "Data Warehouse",
+    "Tiếng Anh"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Designing and building scalable data models.",
+      "Cleaning and transforming data.",
+      "Develop records management processes and policies.",
+      "Identify areas to increase efficiency and automation of processes.",
+      "Set up and maintain automated data processes.",
+      "Identify, evaluate, and implement external services and tools to support data validation and cleansing.",
+      "Produce and track key performance indicators.",
+      "Develop and support reporting processes."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Advanced data analytics (Azure Data Factory, Data Bricks, Data Lake, HD Insights).",
+      "SQL migration / modernization experience.",
+      "Azure SQL Database (Standalone, Elastic Pool, Serverless, Managed Instance, Hyperscale).",
+      "Azure Synapse Analytics.",
+      "NoSQL: Azure Cosmos DB, MongoDB, Cassandra.",
+      "Azure Blob Storage, Azure Data Lake Store.",
+      "Power BI and Analysis Services.",
+      "Machine Learning Services/Cognitive Services."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "13th month salary, social insurance.",
+      "Opportunity to work on new technologies and tools.",
+      "Opportunity to work with multicultural environment and travel.",
+      "Performance review and adjust salary twice a year.",
+      "Very attractive remuneration package.",
+      "A flat hierarchy and a culture of collaboration across all disciplines.",
+      "Modern workplace.",
+      "13th month salary"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Project Lead/PM Of Data Analytics (Ecom Market Research, BI & Dashboard Solution)",
@@ -203,7 +347,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Data Engineer Từ 2 Năm Kinh Nghiệm",
@@ -271,7 +415,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Chuyên Viên Phân Tích Dữ Liệu",
@@ -339,7 +483,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Chuyên Viên Tổng Hợp Dữ Liệu Và Báo Cáo Quản Trị (Thu Nhập 18 - 25M)",
@@ -404,7 +548,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "QUẢN LÝ KHÁCH HÀNG SP THẺ (RM CARD) - KHU VỰC HÀ NỘI I THU NHẬP 25 - 35TR I DATA HỖ TRỢ",
@@ -530,7 +674,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Nhân Viên Trực Page Thẩm Mỹ (LC 7 Triệu + PC + 5k/1 Data + Thưởng)",
@@ -582,7 +726,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Data Engineer - Big Data Platform (Lead)",
@@ -643,7 +787,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Data Architect (Lead)",
@@ -710,7 +854,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Data Tester (Lead)",
@@ -768,7 +912,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Kỹ Sư Dữ Liệu (Data Engineer Platform)",
@@ -905,7 +1049,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Data Product Engineer (Lead)",
@@ -971,7 +1115,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Senior Data Scientist",
@@ -1037,7 +1181,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Data & Inventory Control Executive",
@@ -1099,7 +1243,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Data Analyst Intern",
@@ -1159,7 +1303,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Data Analyst - Biết Tiếng Anh",
@@ -1225,7 +1369,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Chuyên Viên Phân Tích Dữ Liệu (Data Analyst)",
@@ -1291,7 +1435,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Chuyên Viên Tổng Hợp Dữ Liệu Và Báo Cáo Quản Trị",
@@ -1420,7 +1564,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Chuyên Viên Phân Tích Dữ Liệu",
@@ -1482,7 +1626,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Data Engineer (Product)",
@@ -1545,7 +1689,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Nhân Viên Data Engineer",
@@ -1616,7 +1760,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Trưởng Nhóm Thu Thập Dữ Liệu Thực Tế",
@@ -1671,7 +1815,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "DATA ENGINEER",
@@ -1745,7 +1889,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Data Analyst",
@@ -1812,7 +1956,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "[District 3] Japanese Data Processing Associate",
@@ -1867,7 +2011,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -1926,7 +2070,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -1991,7 +2135,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -2064,7 +2208,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -2134,7 +2278,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -2197,7 +2341,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -2261,7 +2405,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -2330,7 +2474,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Product Manager - Customer Data Platform - Phỏng Vấn Trước Tết, Đi Làm Sau Tết",
@@ -2386,7 +2530,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Data Analyst Solution",
@@ -2454,7 +2598,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Data Operations Specialist",
@@ -2519,7 +2663,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Senior Data & Analytics Consultant/ Presales",
@@ -2583,7 +2727,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Data Analyst (Mid-Level)",
@@ -2597,7 +2741,7 @@
    "level": [
     "mid"
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -2720,7 +2864,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Data Analyst (Game)",
@@ -2799,7 +2943,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Data Analyst Solution Leader",
@@ -2867,7 +3011,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "SEO Data & Performance Analyst",
@@ -2984,7 +3128,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Nhân Viên Data Kho",
@@ -3041,7 +3185,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "BI Analyst",
@@ -3107,7 +3251,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Chuyên Viên Phân Tích Dữ Liệu",
@@ -3173,7 +3317,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Nhân Viên Dữ Liệu Kho (Data Staff - Logistics)",
@@ -3231,7 +3375,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -3284,7 +3428,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -3363,7 +3507,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "AI Scientist",
@@ -3554,7 +3698,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Product Director Tại UpBase_AI & Big Data Ecom",
@@ -3612,7 +3756,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Head Of AI Tại UpBase_AI & Big Data Ecom Partner",
@@ -3677,7 +3821,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Head Of Data Tại UpBase-AI & Big Data Ecom Partner",
@@ -3746,7 +3890,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Data Analyst",
@@ -3939,7 +4083,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "DATA ENGINEER",
@@ -4005,7 +4149,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Data AI Engineering Trainee",
@@ -4078,7 +4222,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Automation Tester– Data & AI Products",
@@ -4140,7 +4284,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Trưởng Nhóm Data Scientist Credit Scoring",
@@ -4210,7 +4354,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Chuyên Viên Master Data",
@@ -4273,7 +4417,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Data Analysis Specialist",
@@ -4328,7 +4472,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Nhân Viên Kiểm Soát Dữ Liệu - Data Clerk",
@@ -4379,7 +4523,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Nhân Viên Hỗ Trợ Sau Vay Ngân Hàng | Data Ngân Hàng Cấp | Thử Việc 2 Tháng Nhận 100% Lương",
@@ -4586,7 +4730,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Data Engineer - Data Lakehouse",
@@ -4636,7 +4780,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Data Analyst",
@@ -4765,7 +4909,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Nhân Viên Kinh Doanh & Phân Tích Dữ Liệu (Tiếng Nhật N2) - Open For Fresher",
@@ -4827,7 +4971,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Nhân Viên Xử Lý Dữ Liệu (Không Phải DA/BA/DE)",
@@ -4933,7 +5077,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Senior Data Engineer | Thưởng Sign On, Thử Việc 100% Lương",
@@ -5070,7 +5214,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Data Governance Engineer Leader",
@@ -5132,7 +5276,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Data Analytics & Business Intelligence Specialist",
@@ -5319,7 +5463,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Chuyên Viên Bảo Vệ Dữ Liệu & Kiểm Soát Truy Cập Dữ Liệu - Data Compliance",
@@ -5379,7 +5523,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Data Technical Consultant (BI/AI Agent/POC)",
@@ -5493,7 +5637,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "AI & Data Engineer Intern",
@@ -5557,7 +5701,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Nhân Viên Gắn Nhãn Dữ Liệu Tiếng Anh",
@@ -5916,7 +6060,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Data Collection Project Coordinator",
@@ -5974,7 +6118,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Nhân Viên Kiểm Soát Dữ Liệu - Data Clerk",
@@ -6026,7 +6170,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Quality Assurance Engineer/Tester (DATA)",
@@ -6098,7 +6242,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -6166,7 +6310,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -6227,7 +6371,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -6247,7 +6391,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -6317,7 +6461,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -6338,7 +6482,7 @@
     ]
    ],
    "logo": "https://media.jobsgo.vn/media/img/employer/14813-200x200.jpg?v=1596764625",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -6361,7 +6505,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -6381,8 +6525,8 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
-   "location": "TPHCM",
+   "last_seen": "2026-12-28",
+   "location": "",
    "logo": "https://cdn.viecoi.vn/cdn-cgi/image/width=111,quality=60,format=auto/public/images/rand/thums-ktr-14.webp"
   },
   {
@@ -6402,7 +6546,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "logo": "https://cdn.viecoi.vn/cdn-cgi/image/width=111,quality=60,format=auto/public/images/rand/thums-it-01.webp",
    "location": ""
   },
@@ -6422,8 +6566,9 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
-   "location": ""
+   "last_seen": "2026-12-28",
+   "location": "",
+   "logo": "https://cdn.viecoi.vn/cdn-cgi/image/width=111,quality=60,format=auto/public/images/rand/thums-it-03.webp"
   },
   {
    "title": "[Tân Bình, HCM] Senior Data Engineer ~ 60M Gross",
@@ -6485,7 +6630,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -6505,7 +6650,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -6530,7 +6675,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -6553,7 +6698,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -6577,7 +6722,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -6651,7 +6796,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -6671,7 +6816,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -6694,7 +6839,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -6718,7 +6863,7 @@
     ]
    ],
    "logo": "logos/axon.png",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -6744,7 +6889,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -6767,7 +6912,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -6787,7 +6932,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -6812,7 +6957,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -6835,7 +6980,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -6855,9 +7000,9 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "logo": "https://cdn.viecoi.vn/cdn-cgi/image/width=111,quality=60,format=auto/public/images/rand/thums-it-05.webp",
-   "location": ""
+   "location": "Hà Nội"
   },
   {
    "title": "Tuyển dụng Data Engineer",
@@ -6876,8 +7021,9 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
-   "location": ""
+   "last_seen": "2026-12-28",
+   "location": "",
+   "logo": "https://cdn.viecoi.vn/cdn-cgi/image/width=111,quality=60,format=auto/public/images/rand/thums-it-01.webp"
   },
   {
    "title": "Data Analyst (Mảng Game Mobile)",
@@ -6896,7 +7042,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -6916,7 +7062,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -6936,7 +7082,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -6959,7 +7105,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -6980,7 +7126,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -7003,7 +7149,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -7023,7 +7169,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -7043,7 +7189,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -7063,7 +7209,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -7083,7 +7229,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -7103,7 +7249,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -7123,7 +7269,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -7143,7 +7289,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -7165,7 +7311,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -7185,7 +7331,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -7205,7 +7351,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -7225,7 +7371,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -7248,7 +7394,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -7271,7 +7417,8 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-28",
+   "location": ""
   },
   {
    "title": "[Urgent] - Product Analyst (Data Analyst, Python, SQL)",
@@ -7504,7 +7651,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Chuyên Viên Quản Lý Khách Hàng (KHCN/KHƯT) – Có Sẵn Book & Data – Hà Nội (306 Tây Sơn)",
@@ -7557,7 +7704,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Chuyên Gia Phân Tích Dữ Liệu Khách Hàng Và Đánh Giá Hiệu Quả",
@@ -7806,7 +7953,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Nhân Viên Dán Nhãn Dữ Liệu (Data Labelling) - Community Safety Representative",
@@ -7866,7 +8013,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Trưởng Phòng Big Data - Tiếng Trung",
@@ -7924,7 +8071,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Kỹ Sư Phát Triển AI & Big Data - Tiếng Trung",
@@ -7983,7 +8130,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Founding Technical Lead – AI, Data & Digital Transformation",
@@ -8112,7 +8259,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Data Engineer (Data Platform)",
@@ -8368,7 +8515,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Chuyên Viên Quản Lý Dữ Liệu (Data Steward)",
@@ -8441,7 +8588,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Data Engineer (English required, Ho Chi Minh/Ha Noi)",
@@ -9111,7 +9258,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -9751,7 +9898,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Chuyên Viên Hiệu Quả Marketing & Phân Tích Dữ Liệu - Lương Upto 22 Triệu, Nghỉ Thứ 7 Chủ Nhật",
@@ -9948,7 +10095,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "location": ""
   },
   {
@@ -12543,7 +12690,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Intern Digital Marketing - Big Data Agency",
@@ -13934,8 +14081,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-27",
-   "location": ""
+   "last_seen": "2026-12-27"
   },
   {
    "title": "Data Manager (AI, Power BI, SQL)",
@@ -14073,398 +14219,6 @@
     ]
    ],
    "last_seen": "2026-12-10"
-  },
-  {
-   "title": "Middle to Senior Data Analyst (SaaS, US product)",
-   "company": "Flodesk",
-   "location": "Da Nang",
-   "region": "VN",
-   "url": "https://itviec.com/it-jobs/middle-to-senior-data-analyst-saas-us-product-flodesk-4832",
-   "source": "ITviec",
-   "date": "2026-11-27",
-   "logo": "https://itviec.com/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTQ0MTI5NSwicHVyIjoiYmxvYl9pZCJ9fQ==--d6a8152c86a37661654de323fa568ff2dbac37bc/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZml0IjpbMTAwLDEwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--2c09c01614b0eadd76dc50ef69cc03e9b7dc664e/Property%201=black.png",
-   "tags": [
-    "Data Analysis",
-    "Business Analysis",
-    "AI",
-    "Business Intelligence",
-    "SQL",
-    "English"
-   ],
-   "level": [
-    "mid",
-    "senior"
-   ],
-   "exp": "3+ năm",
-   "skills": [
-    "Data Modeling",
-    "dbt",
-    "SQL",
-    "Data Warehouse",
-    "Redshift",
-    "Python",
-    "LLM / GenAI"
-   ],
-   "sections": [
-    [
-     "Mô tả công việc",
-     [
-      "About The Opportunity",
-      "The Data Team at Flodesk is part of our Engineering Team, based in our Da Nang office.",
-      "We serve as the single source of truth for the company, providing data-driven insights that empower teams across Product, Marketing, Finance, and Engineering.",
-      "As a Data Analyst, you’ll play a crucial role in translating raw data into meaningful insights, optimizing data pipelines, and maintaining a self-service BI ecosystem that enables teams to explore…",
-      "Data modeling and analysis: Own the dbt models and analysis behind Flodesk’s business metrics, taking raw data to tested numbers that every report agrees on.",
-      "Build automated checks that reconcile data across sources, and trace any gap down to the rows behind it.",
-      "Most of your work will sit in the finance domain (MRR, retention, LTV/CAC, and revenue and cost reconciliation), so prior knowledge of SaaS metrics and subscription billing models will help.",
-      "Business partnership: Be the data partner for our business team, mostly the Finance Director and leadership."
-     ]
-    ],
-    [
-     "Yêu cầu",
-     [
-      "2+ years as a data analyst or analytics engineer, working hands-on in SQL against a production data warehouse.",
-      "Advanced SQL and data modeling.",
-      "You pick the right grain for each table and get snapshot and point-in-time logic right.",
-      "Our stack is dbt on Redshift and ClickHouse, so familiarity with dbt and Python will help.",
-      "A fast learner with an open mind. Prior experience with subscription metrics such as MRR or LTV/CAC is welcome but not required.",
-      "Experience doing analytics work through AI agents (Claude Code, Cursor, or similar) is highly desirable, and building an analytics MCP server or semantic layer for LLM use even more so.",
-      "Either way, you have the judgment to check an agent’s output rather than trust it.",
-      "Rigor and healthy skepticism. When numbers don’t tie, you keep digging until you can explain the gap, and you’re upfront about caveats and definitional choices instead of presenting one tidy number."
-     ]
-    ],
-    [
-     "Quyền lợi",
-     [
-      "Profitable startup from Year 1!",
-      "High pay, MacBook Pro, $1000 annual development",
-      "Work with top talent on product changing industry",
-      "We’re a profitable, fast-growing startup building email marketing software used by thousands of small businesses.",
-      "Impact: Your work directly helps small business owners grow.",
-      "Culture: We’re a lean team that keeps things clear, holds a high bar for craft, stays curious, and builds with care. We work async-friendly and collaborate closely with our US and EU teams.",
-      "We pay highly competitive salaries, plus a 13th-month bonus.",
-      "Stock options for high contributors, because we want you to own a part of our success."
-     ]
-    ]
-   ],
-   "last_seen": "2026-12-09"
-  },
-  {
-   "title": "Product Manager (SQL, Data Analysis, Business Analysis)",
-   "company": "CÔNG TY TNHH RXDEVS VIỆT NAM",
-   "location": "Da Nang",
-   "region": "VN",
-   "url": "https://itviec.com/it-jobs/product-manager-sql-data-analysis-business-analysis-cong-ty-tnhh-rxdevs-viet-nam-2715",
-   "source": "ITviec",
-   "date": "2026-11-27",
-   "logo": "https://itviec.com/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODM0NTU2NSwicHVyIjoiYmxvYl9pZCJ9fQ==--72ec53aaea337e276f8277254e622fd3b83af2e3/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZml0IjpbMTAwLDEwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--2c09c01614b0eadd76dc50ef69cc03e9b7dc664e/Blue%201.png",
-   "tags": [
-    "Product Management",
-    "English",
-    "Market research",
-    "Data Analysis",
-    "Business Analysis",
-    "SQL"
-   ],
-   "level": [
-    "lead"
-   ],
-   "skills": [
-    "SQL",
-    "Tiếng Anh",
-    "A/B Testing"
-   ],
-   "exp": "3–5 năm",
-   "sections": [
-    [
-     "Mô tả công việc",
-     [
-      "We're hiring a mid-level Product Manager to own our drug list and drug pricing: the catalog every order depends on.",
-      "You'll also support two areas the drug list feeds into, the prescription and order flow and our partner integrations.",
-      "You'll report to the Head of Product and work every day with our engineers, QA and operations team.",
-      "This isn't a ticket-writing job. You'll own outcomes for your area: find the real problem, set the rules, decide what ships first, and make sure it works for patients and pharmacies once it's live.",
-      "Business Analysts with strong data skills are welcome to apply. If you're great with data and clear rules and want to grow into product, we'll train you on the PM side.",
-      "What you’ll do",
-      "Most of your time goes to the drug list and drug pricing.",
-      "You'll also support the prescription and order flow and our partner integrations, where you bring the drug list side and someone else owns the day-to-day."
-     ]
-    ],
-    [
-     "Yêu cầu",
-     [
-      "3–5 years as a Product Manager or Business Analyst on a software product.",
-      "At least part of that time should be on a product your company owns and keeps improving, not only projects delivered to a client's spec.",
-      "Fluent English, spoken and written. This is a must. You'll write every spec in English and lead calls with our US leadership and partners. We test both speaking and writing in the interview.",
-      "Strong data analysis and SQL.",
-      "You're comfortable with large, messy datasets and write SQL to answer your own questions.",
-      "You can follow one drug record from its source to the price a patient sees, and back your decisions with numbers.",
-      "Market research. You've studied competitors, prices or customer needs, and turned what you found into a product decision.",
-      "Precise rules and a tester's eye. You can turn a vague request into rules nobody can read two ways, think in edge cases, and test your own rules before they ship."
-     ]
-    ],
-    [
-     "Quyền lợi",
-     [
-      "How we work",
-      "Short path to production. You'll work directly with the Head of Product and the Tech Lead. Our engineers ship fast, so a good idea can reach patients and pharmacies within weeks.",
-      "Short specs, trusted engineers. We keep tickets short and clear, and we expect engineers to use common sense. Your job is to make the problem and the rules clear, not to write a novel.",
-      "Patient data is handled with care. Your work will touch prescriptions and orders that include protected health information. You'll complete HIPAA training and follow our data-access policies.",
-      "Room to grow.",
-      "The drug list is where you start, not the limit.",
-      "As EasyRx grows, you can take on more product areas or lead small projects with our engineers, depending on your interests and what the business needs.",
-      "Competitive salary: VND 50,000,000 to 75,000,000 gross per month, depending on experience, paid under a Vietnamese labor contract."
-     ]
-    ]
-   ],
-   "last_seen": "2026-12-09"
-  },
-  {
-   "title": "Chuyên Viên Cao Cấp BI & AI Automation",
-   "company": "Công Ty Cổ Phần Dược - Thiết Bị Y Tế Đà Nẵng",
-   "location": "Hà Nội",
-   "region": "VN",
-   "url": "https://jobsgo.vn/viec-lam/chuyen-vien-cao-cap-bi-ai-automation-29920185864.html#rc=job_list__item",
-   "source": "JobsGo",
-   "date": "2026-11-27",
-   "logo": "https://media.jobsgo.vn/media/img/employer/21531-200x200.jpg?v=1792736431",
-   "salary": "Thỏa thuận",
-   "level": [
-    "senior"
-   ],
-   "exp": "3+ năm",
-   "skills": [
-    "Data Governance",
-    "SQL",
-    "Power BI",
-    "Data Modeling",
-    "ETL",
-    "Data Warehouse",
-    "Python",
-    "LLM / GenAI",
-    "Data Quality",
-    "Tiếng Anh"
-   ],
-   "sections": [
-    [
-     "Mô tả công việc",
-     [
-      "Quản trị dữ liệu và phát triển hệ thống BI – 35%",
-      "Xây dựng, quản trị và phát triển hệ thống Dashboard phục vụ công tác quản trị, điều hành của Ban Tổng Giám đốc và các đơn vị.",
-      "Kết nối, thu thập, chuẩn hóa và xử lý dữ liệu từ ERP, phần mềm kế toán, bán hàng và các hệ thống liên quan.",
-      "Xây dựng mô hình dữ liệu, hệ thống chỉ tiêu quản trị và công thức tính toán thống nhất.",
-      "Đảm bảo tính chính xác, đầy đủ, nhất quán và kịp thời của dữ liệu.",
-      "Phân tích dữ liệu, phát hiện các biến động bất thường và hỗ trợ đề xuất giải pháp nâng cao hiệu quả hoạt động.",
-      "Nghiên cứu và triển khai các ứng dụng AI Agent – 35%",
-      "Nghiên cứu, đánh giá và lựa chọn các công nghệ AI phù hợp với nhu cầu thực tế của Công ty."
-     ]
-    ],
-    [
-     "Yêu cầu",
-     [
-      "Trình độ và kinh nghiệm",
-      "Tốt nghiệp đại học chuyên ngành Công nghệ thông tin, Hệ thống thông tin quản lý, Khoa học dữ liệu, Phân tích dữ liệu, Toán tin, Kinh tế hoặc các chuyên ngành liên quan.",
-      "Có tối thiểu 3 năm kinh nghiệm trong lĩnh vực BI, Data Analytics, Data Engineering, Business Analyst hoặc chuyển đổi số doanh nghiệp.",
-      "Có kinh nghiệm thực tế xây dựng hệ thống Dashboard, xử lý dữ liệu và tích hợp dữ liệu từ nhiều nguồn.",
-      "Ưu tiên ứng viên từng triển khai các dự án AI, tự động hóa quy trình hoặc ứng dụng AI trong doanh nghiệp.",
-      "Năng lực chuyên môn bắt buộc",
-      "Thành thạo SQL, có khả năng truy vấn, xử lý và kiểm tra dữ liệu.",
-      "Thành thạo Power BI hoặc các nền tảng BI tương đương."
-     ]
-    ],
-    [
-     "Quyền lợi",
-     [
-      "Thu nhập cạnh tranh, tương xứng với năng lực và kinh nghiệm.",
-      "Được tham gia trực tiếp các dự án AI và chuyển đổi số trọng điểm của Công ty.",
-      "Được đầu tư đào tạo, cập nhật công nghệ và làm việc với các đối tác công nghệ chuyên nghiệp.",
-      "Có cơ hội phát triển thành vị trí quản lý dữ liệu, AI và chuyển đổi số doanh nghiệp.",
-      "Hưởng đầy đủ các chế độ, chính sách theo quy định của Công ty và pháp luật.",
-      "Thu nhập cạnh tranh",
-      "tương xứng với năng lực và kinh nghiệm.",
-      "Được tham gia trực tiếp các dự án AI và chuyển đổi số trọng điểm của Công ty."
-     ]
-    ]
-   ],
-   "last_seen": "2026-12-17"
-  },
-  {
-   "title": "Data Engineer (Onsite) - Thu Nhập Upto 27 Triệu",
-   "company": "Công ty Cổ phần EcoIT",
-   "location": "Hà Nội",
-   "region": "VN",
-   "url": "https://jobsgo.vn/viec-lam/data-engineer-onsite-thu-nhap-upto-27-trieu-29907462341.html#rc=job_list__item",
-   "source": "JobsGo",
-   "date": "2026-11-27",
-   "logo": "https://media.jobsgo.vn/media/img/employer/567-200x200.jpg?v=1595581475",
-   "salary": "20–27 triệu",
-   "exp": "2+ năm",
-   "level": [
-    "mid"
-   ],
-   "skills": [
-    "ETL",
-    "Data Warehouse",
-    "Machine Learning",
-    "Hadoop",
-    "Spark",
-    "Tiếng Anh"
-   ],
-   "sections": [
-    [
-     "Mô tả công việc",
-     [
-      "Phát triển luồng ETL dữ liệu cho các hệ thống DWH, Data lake dựa trên các yêu cầu nghiệp vụ và thiết kế chi tiết.",
-      "Xây dựng Data Mart, báo cáo, dashboard theo yêu cầu phòng ban nghiệp vụ trên các nền tảng Data warehouse, Data Lake.",
-      "Phát triển dữ liệu cho các ứng dụng phân tích nghiệp vụ ngân hàng.",
-      "Nghiên cứu và triển khai các ứng dụng công nghệ, xu hướng công nghệ hoặc kỹ thuật mới về Cloud, AI/ML, Big Data và phân tích.",
-      "Phát triển luồng ETL dữ liệu cho các hệ thống DWH, Data lake dựa trên các yêu cầu nghiệp vụ và thiết kế chi tiết.",
-      "Xây dựng Data Mart, báo cáo, dashboard theo yêu cầu phòng ban nghiệp vụ trên các nền tảng Data warehouse, Data Lake.",
-      "Phát triển dữ liệu cho các ứng dụng phân tích nghiệp vụ ngân hàng.",
-      "Nghiên cứu và triển khai các ứng dụng công nghệ, xu hướng công nghệ hoặc kỹ thuật mới về Cloud, AI/ML, Big Data và phân tích."
-     ]
-    ],
-    [
-     "Yêu cầu",
-     [
-      "Tốt nghiệp hệ chính quy các Trường Đại học trong nước (ĐHBK, ĐHCN, ĐH KHTN, học viện Công nghệ BCVT)...",
-      "hoặc nước ngoài; ưu tiên Chuyên ngành đào tạo: Công nghệ thông tin, Toán tin, Điện tử Viễn thông, Kế Toán, Tài chính Ngân hàng hoặc các ngành tương đương hoặc có các chứng chỉ tương đương được công…",
-      "Có kinh nghiệm làm việc tại các ngân hàng hoặc các tổ chức, tập đoàn Công nghệ thông tin.",
-      "Có kinh nghiệm làm việc tại các ngân hàng; hiểu biết về sản phẩm dịch vụ ngân hàng.",
-      "Có hiểu biết về các hệ thống Bigdata, DataLake, Datawarehouse và hiểu biết về Hadoop eco - system: Hadoop, Spark...",
-      "Có kinh nghiệm làm việc với các hệ thống cơ sở dữ liệu Oracle, Netezza.",
-      "Có kinh nghiệm làm việc với các hệ thống ETL: Data Stage, Pentaho, ODI và trên các nền tảng Cloud.",
-      "Ưu tiên:"
-     ]
-    ],
-    [
-     "Quyền lợi",
-     [
-      "Thời gian làm việc 5 ngày/tuần (từ thứ Hai đến thứ Sáu).",
-      "Được hưởng chế độ BHXH, BHYT, BHTN và thưởng các ngày lễ tết theo quy định.",
-      "Được tham gia các chương trình đào tạo, huấn luyện của Công ty.",
-      "Môi trường làm việc chuyên nghiệp, thân thiện, năng động.",
-      "Thu nhập: 20 - 27 triệu (Tùy theo năng lực).",
-      "Thời gian làm việc 5 ngày/tuần (từ thứ Hai đến thứ Sáu).",
-      "Được hưởng chế độ BHXH",
-      "BHYT"
-     ]
-    ]
-   ],
-   "last_seen": "2026-12-16"
-  },
-  {
-   "title": "Business Data & Process Transformation (Quản Lý Chuyển Đổi Dữ Liệu Và Quy Trình Kinh Doanh)",
-   "company": "Công Ty Cổ Phần Tập Đoàn Merap",
-   "region": "VN",
-   "url": "https://vieclam24h.vn/duoc-pham/business-data-process-transformation-quan-ly-chuyen-doi-du-lieu-va-quy-trinh-kinh-doanh-c42p210000187id201005090.html",
-   "source": "Vieclam24h",
-   "date": "2026-11-27",
-   "logo": "https://cdn1.vieclam24h.vn/images/employer_avatar/2023/05/25/Thiết kế chưa có tên_168497986077.png?v=220513",
-   "salary": "20–35 triệu",
-   "exp": "6+ năm",
-   "level": [
-    "senior"
-   ],
-   "skills": [
-    "Data Governance"
-   ],
-   "sections": [
-    [
-     "Mô tả công việc",
-     [
-      "Chuyển hóa nhu cầu kinh doanh thành yêu cầu về dữ liệu, quy trình và giải pháp công nghệ.",
-      "Thiết lập và chuẩn hóa quản trị dữ liệu (Data Governance, Master Data), quy trình và quy tắc kinh doanh.",
-      "Phân tích hiện trạng, xác định khoảng cách và đề xuất giải pháp cải tiến, tích hợp hệ thống.",
-      "Phối hợp với Business, CEP và IT triển khai các sáng kiến chuyển đổi, đảm bảo tính đồng bộ và hiệu quả vận hành.",
-      "Thúc đẩy ứng dụng thực tế, bàn giao và duy trì các giải pháp chuyển đổi bền vững."
-     ]
-    ],
-    [
-     "Yêu cầu",
-     [
-      "JOB REQUIREMENTS | YÊU CẦU ỨNG VIÊN",
-      "Tốt nghiệp Đại học chuyên ngành CNTT, Hệ thống thông tin, Quản trị kinh doanh, Kỹ thuật công nghiệp hoặc liên quan.",
-      "Tối thiểu 5–7 năm kinh nghiệm trong Business Analysis, Data Management, Process Improvement hoặc Business/Digital Transformation.",
-      "Có kinh nghiệm chuẩn hóa dữ liệu, cải tiến quy trình, phân tích yêu cầu nghiệp vụ và phối hợp triển khai giải pháp công nghệ.",
-      "Năng lực tư duy hệ thống, phân tích và giải quyết vấn đề, quản lý dự án và phối hợp liên phòng ban.",
-      "Ưu tiên kinh nghiệm trong Pharmaceutical, FMCG, Manufacturing, Distribution/Retail.",
-      "Hiểu biết ERP, CRM, CDP, DMS, BI là lợi thế."
-     ]
-    ],
-    [
-     "Quyền lợi",
-     [
-      "Thưởng vào các dịp lễ (1/1, 1/5, 2/9), cuối năm",
-      "Được tham gia đầy đủ BHYT, BHXH, BHTN theo quy định.",
-      "Được cấp công cụ dụng cụ làm việc.",
-      "Chương trình bảo hiểm Sức khỏe, BH Tai nạn 24/24. KSK định kỳ hàng năm.",
-      "Phép năm, sinh nhật cá nhân.",
-      "Được tham gia các hoạt động team building, sinh hoạt văn hoá .... gắn kết đội nhóm",
-      "Môi trường làm việc chuyên nghiệp"
-     ]
-    ]
-   ],
-   "last_seen": "2026-12-24"
-  },
-  {
-   "title": "Production Operations & Data Coordinator",
-   "company": "HRchannels Group",
-   "region": "VN",
-   "url": "https://vieclam24h.vn/hanh-chinh-thu-ky/production-operations-data-coordinator-c1p210000187id201002720.html",
-   "source": "Vieclam24h",
-   "date": "2026-11-27",
-   "logo": "https://cdn1.vieclam24h.vn/images/employer_avatar/2024/12/11/tải xuống_173390954898.jpg?v=220513",
-   "salary": "11–15 triệu",
-   "exp": "3+ năm",
-   "level": [
-    "mid"
-   ],
-   "skills": [
-    "Excel",
-    "Thống kê",
-    "Tiếng Anh"
-   ],
-   "sections": [
-    [
-     "Mô tả công việc",
-     [
-      "Our client is a foreign-invested company, now looking for a Production Operations & Data Coordinator ($600, ID 22901):",
-      "Production Data, Reporting & Audit Traceability:",
-      "Record, analyze, and compile production planning and output reports through the PMS (Production Management System).",
-      "Audit data accuracy, identify anomalies, and clean erroneous entries before reports are finalized.",
-      "Maintain clear data traceability to support both internal reviews and external audits, while assisting the Accounting team during physical stocktakes.",
-      "Warehouse, Consumables & Packaging Line Support:",
-      "Assist with day-to-day warehouse tasks involving packaging supplies, finished goods, and stored inventory.",
-      "Receive and issue production consumables for the production warehouse and shop-floor units, monitoring min-max stock thresholds for packing lines."
-     ]
-    ],
-    [
-     "Yêu cầu",
-     [
-      "Education & Experience:",
-      "Male or Female, aged 22 to 29; local or nearby candidates preferred.",
-      "Vocational college graduate or higher (Trung cấp nghề trở lên).",
-      "1 to 2 years of experience in a similar production administration role within food manufacturing plants.",
-      "Technical, Compliance & Language Skills:",
-      "Proficient in Windows office applications (Word, Excel, PowerPoint, Outlook), with strong Excel skills for statistics and data tracking.",
-      "Familiarity with GMP and food safety programs is an advantage.",
-      "Good English communication skills for working with Brazilian managers in the production area."
-     ]
-    ],
-    [
-     "Quyền lợi",
-     [
-      "Plus a 13th-month salary bonus.",
-      "Insurance & Leave Entitlements:",
-      "Full statutory Social, Health, and Unemployment Insurance contributions calculated on 100% of full gross salary.",
-      "Comprehensive personal accident insurance coverage provided.",
-      "Generous annual leave allowance of 17 paid annual leave days per year.",
-      "Transportation & Schedule:",
-      "Company shuttle bus provided for employee commute.",
-      "Standard Monday to Friday daytime hours (typically no overtime required)."
-     ]
-    ]
-   ],
-   "last_seen": "2026-12-24"
   }
  ],
  "rejected": []
