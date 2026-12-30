@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:07+00:00",
+ "updated": "2026-12-30T14:14+00:00",
  "jobs": [
   {
    "title": "KỸ SƯ DỮ LIỆU (DATA ENGINEER)",
@@ -175,6 +175,284 @@
     ]
    ],
    "logo": "logos/vng.png",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "title": "Product Analytics & Growth",
+   "company": "Ngân Hàng TMCP Công Thương Việt Nam (VietinBank)",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://www.vietnamworks.com/product-analytics-growth-2147654-jv",
+   "source": "VietnamWorks",
+   "date": "2026-12-30",
+   "logo": "https://images.vietnamworks.com/pictureofcompany/58/10395466.png",
+   "salary": "Thỏa thuận",
+   "exp": "2+ năm",
+   "level": [
+    "mid"
+   ],
+   "skills": [],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Phân tích dữ liệu khách hàng và hiệu quả sản phẩm",
+      "Phân tích dữ liệu khách hàng và dữ liệu giao dịch nhằm đánh giá hiệu quả hoạt động của các sản phẩm tín dụng.",
+      "Xây dựng các báo cáo phân tích, dashboard và hệ thống theo dõi dữ liệu phục vụ công tác..."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Tốt nghiệp đại học trở lên, hệ chính quy các trường đại học công lập trong nước: Đại học Ngoại Thương, Đại học Kinh tế quốc dân, Học viện tài chính, Học viện ngân hàng, Đại học kinh tế HCM, Đại học…"
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Làm việc trong môi trường làm việc chuyên nghiệp, năng động",
+      "Thường xuyên có cơ hội học tập, đào tạo và phát triển bản thân",
+      "Chế độ đãi ngộ, lương thưởng hấp dẫn, xứng đáng."
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-30"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "Công ty Cổ phần Chứng khoán An Bình",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://careerviet.vn/vi/tim-viec-lam/data-analyst.35C91E9B.html",
+   "source": "CareerViet",
+   "date": "2026-12-30",
+   "logo": "https://images.careerviet.vn/employer_folders/lot5/142185/165549image-3.png",
+   "salary": "25–40 triệu",
+   "exp": "1+ năm",
+   "level": [
+    "junior"
+   ],
+   "skills": [
+    "Power BI",
+    "SQL",
+    "Excel",
+    "ETL",
+    "Data Modeling",
+    "Power Query / DAX",
+    "Python",
+    "R"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "1. Xây dựng & Quản trị báo cáo trên Power BI:",
+      "Thiết kế, phát triển và bảo trì các Dashboard/Report trực quan, tương tác cao trên Power BI phục vụ các phòng ban ([Kinh doanh, Marketing, Vận hành, Tài chính...]).",
+      "Quản lý không gian làm việc trên Power BI Service: thiết lập lịch làm mới dữ liệu (Scheduled Refresh), phân quyền bảo mật theo dòng dữ liệu (Row-Level Security - RLS), và đảm bảo hiệu năng tải báo…",
+      "2. Thu thập & Xử lý dữ liệu:",
+      "Truy vấn, trích xuất và đối soát dữ liệu từ nhiều nguồn khác nhau (SQL Database, Excel, API, ...) để đảm bảo tính chính xác, đồng nhất của dữ liệu đầu vào.",
+      "Phối hợp với đội ngũ Data Engineer/IT để đề xuất cải thiện cấu trúc dữ liệu, tự động hóa luồng báo cáo (ETL/ELT).",
+      "3. Phân tích chuyên sâu & Đề xuất giải pháp:",
+      "Phân tích các chỉ số kinh doanh (KPIs), phát hiện xu hướng, điểm bất thường (anomalies) và nguyên nhân gốc rễ."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Chế độ bảo hiểm",
+      "Du Lịch",
+      "Chế độ thưởng",
+      "Chăm sóc sức khỏe",
+      "Đào tạo",
+      "Tăng lương"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-30"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "CÔNG TY CỔ PHẦN CÔNG NGHỆ TRUYỀN THÔNG MH MEDIA",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://glints.com/vn/opportunities/jobs/data-engineer/748d04bd-3dd8-4872-98c1-7dde0bba5f85",
+   "source": "Glints",
+   "date": "2026-12-30",
+   "salary": "14–20 triệu",
+   "exp": "1+ năm",
+   "level": [
+    "junior"
+   ],
+   "skills": [
+    "Data Quality",
+    "Data Warehouse",
+    "ETL",
+    "Python",
+    "Data Modeling",
+    "SQL",
+    "Hadoop",
+    "NoSQL"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Tìm hiểu, phân tích nguồn dữ liệu từ các dự án của Công ty, đánh giá cấu trúc và chất lượng dữ liệu.",
+      "Thiết kế, xây dựng, nâng cấp và tối ưu hệ thống Data Warehouse, Data Lakehouse phục vụ lưu trữ, khai thác và phân tích dữ liệu.",
+      "Phát triển và tối ưu Data Pipeline, các giải pháp ETL bằng Python hoặc ngôn ngữ tương đương, đảm bảo dữ liệu được thu thập, xử lý và chuyển đổi chính xác, ổn định.",
+      "Phân tích các vấn đề liên quan đến chất lượng dữ liệu; nghiên cứu và đề xuất phương pháp tối ưu quá trình trích xuất, chuyển đổi và lưu trữ dữ liệu.",
+      "Thiết kế Data Model, tối ưu truy vấn SQL và hiệu năng cơ sở dữ liệu.",
+      "Nghiên cứu, đề xuất và triển khai các giải pháp công nghệ phù hợp với mục tiêu, định hướng của dự án.",
+      "Phối hợp với các bộ phận liên quan trong quá trình triển khai, vận hành và cải tiến hệ thống dữ liệu.",
+      "Tham gia xây dựng tài liệu kỹ thuật, hướng dẫn và hỗ trợ nhân sự mới khi cần."
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-30"
+  },
+  {
+   "title": "Data Analyst",
+   "company": "CÔNG TY CỔ PHẦN MH DIGITAL",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://glints.com/vn/opportunities/jobs/data-analyst/19619da4-a6c3-41f6-bb03-0b8326e962d1",
+   "source": "Glints",
+   "date": "2026-12-30",
+   "logo": "https://images.glints.com/unsafe/glints-dashboard.oss-ap-southeast-1-internal.aliyuncs.com/company-logo/3acfaa378cb1e145c57c5677ab553f2f.jpeg",
+   "salary": "14–20 triệu",
+   "exp": "1+ năm",
+   "level": [
+    "junior"
+   ],
+   "skills": [
+    "ETL",
+    "Airflow",
+    "Data Warehouse",
+    "Machine Learning",
+    "Tableau",
+    "SQL",
+    "Python",
+    "Excel",
+    "Thống kê",
+    "Power BI"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Thu thập, tổng hợp và phân tích dữ liệu lớn từ nhiều nguồn nội bộ và bên ngoài nhằm phục vụ mục tiêu kinh doanh.",
+      "Phân tích hành vi khách hàng, xu hướng sản phẩm/dịch vụ, các chỉ số KPI và hiệu quả hoạt động; đưa ra insight và đề xuất giải pháp cải thiện.",
+      "Xây dựng, vận hành và tối ưu Dashboard, báo cáo định kỳ và báo cáo phát sinh bằng các công cụ trực quan hóa dữ liệu.",
+      "Phát triển, vận hành và tối ưu Data Pipeline, các quy trình ETL nhằm thu thập, xử lý và đồng bộ dữ liệu từ nhiều nguồn; ưu tiên ứng dụng Apache Airflow.",
+      "Tham gia xây dựng, nâng cấp hệ thống Data Warehouse, quản lý Data Dictionary và các chỉ số đo lường dữ liệu (Data Metric).",
+      "Nghiên cứu, xây dựng và ứng dụng các mô hình dự báo, AI/ML nhằm hỗ trợ tự động hóa phân tích và nâng cao hiệu quả hoạt động.",
+      "Phối hợp với các bộ phận Marketing, Sales, BA và Kỹ thuật để tiếp nhận yêu cầu, phân tích bài toán và triển khai các giải pháp dữ liệu.",
+      "Trao đổi trực tiếp với khách hàng, trình bày kết quả phân tích, đề xuất giải pháp và phối hợp bàn giao sản phẩm."
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-30"
+  },
+  {
+   "title": "HO - Chuyên Viên Bảo Vệ Dữ Liệu",
+   "company": "ACB",
+   "location": "Hội sở (Tp. HCM)",
+   "region": "VN",
+   "url": "https://www.acbjobs.com.vn/job/ho-chuyen-vien-bao-ve-du-lieu-56549",
+   "source": "Trang công ty",
+   "date": "2026-12-30",
+   "skills": [
+    "Data Quality",
+    "Data Governance",
+    "Data Warehouse",
+    "Excel",
+    "SQL",
+    "Power BI",
+    "Power Query / DAX",
+    "Tiếng Anh",
+    "Machine Learning"
+   ],
+   "exp": "2+ năm",
+   "level": [
+    "mid"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Cập nhật quy định pháp luật; tham gia xây dựng, triển khai chính sách và quy trình bảo vệ dữ liệu cá nhân.",
+      "Kiểm kê, phân loại, quản lý dữ liệu cá nhân; theo dõi luồng dữ liệu và đánh giá rủi ro trong hoạt động xử lý, chia sẻ dữ liệu.",
+      "Phối hợp triển khai, giám sát các biện pháp bảo vệ dữ liệu; tham gia đánh giá tác động, xử lý yêu cầu của chủ thể dữ liệu và phối hợp ứng phó sự cố.",
+      "Theo dõi tuân thủ, tổng hợp bằng chứng, báo cáo và đề xuất cải tiến hoạt động bảo vệ dữ liệu cá nhân."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "1. Trình độ và kinh nghiệm",
+      "Tốt nghiệp Đại học trở lên chuyên ngành CNTT, Hệ thống thông tin, Luật, Tài chính - Ngân hàng, Quản trị rủi ro hoặc ngành liên quan.",
+      "Có tối thiểu 02 năm kinh nghiệm trong lĩnh vực liên quan, trong đó ít nhất 01 năm tại tổ chức tài chính - ngân hàng.",
+      "Đã tham gia ít nhất 01 hoạt động bảo vệ dữ liệu cá nhân và có kinh nghiệm thực hành tối thiểu 02 mảng Data Management như kiểm kê dữ liệu, Data Catalog, Data Lineage, Data Quality hoặc quản lý vòng…",
+      "2. Kiến thức và chuyên môn",
+      "Hiểu Luật Bảo vệ dữ liệu cá nhân, Luật Dữ liệu, Nghị định 356/2025/NĐ-CP và các quy định liên quan.",
+      "Có kiến thức về bảo vệ dữ liệu cá nhân, đánh giá tác động, quản trị rủi ro, Data Governance và Data Management.",
+      "Hiểu hệ thống dữ liệu ngân hàng, DWH/Data Lake, API và các giải pháp bảo mật như mã hóa, phân quyền, DLP, Data Masking."
+     ]
+    ]
+   ],
+   "logo": "logos/acb.png",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "title": "[SX/EIT-MM] Data & AI / AI Agent Engineer Intern",
+   "company": "Bosch Vietnam",
+   "location": "Thành phố Hồ Chí Minh",
+   "region": "VN",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169357939",
+   "source": "Trang công ty",
+   "date": "2026-12-30",
+   "level": [
+    "intern"
+   ],
+   "skills": [
+    "LLM / GenAI",
+    "ETL",
+    "Databricks",
+    "Python",
+    "SQL",
+    "Data Modeling",
+    "Machine Learning",
+    "Spark",
+    "Git",
+    "Docker",
+    "Linux"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Support development of Data & AI solutions, including Generative AI and AI Agents.",
+      "Build and maintain ETL pipelines, data workflows, and data models using Databricks or similar platforms.",
+      "Develop AI applications using Python, LLM frameworks, RAG, APIs, and vector databases.",
+      "Support deployment, testing, monitoring, and improvement of Data/AI applications.",
+      "Work with the team to analyze requirements and develop technical solutions."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "3rd or final year student majoring in Computer Science, Data Science, AI, Data, Engineering, or related fields.",
+      "Available for full-time internship for 6 months.",
+      "Official university recommendation letter with the university stamp (mandatory). This document will be required after you successfully pass Bosch's interview process.",
+      "Exception: For students from HCM University of Science and HCM University of Social Sciences and Humanities, the university will send the recommendation letter directly to Bosch.",
+      "You do not need to obtain a separate copy yourself.",
+      "Good programming skills in Python and SQL.",
+      "Basic knowledge of Data Engineering, ETL, data pipelines, and data modeling.",
+      "Understanding of AI/ML, Generative AI, LLMs, RAG, and AI Agents."
+     ]
+    ]
+   ],
+   "logo": "logos/bosch-vietnam.png",
    "last_seen": "2026-12-30"
   },
   {
@@ -2122,6 +2400,128 @@
    "last_seen": "2026-12-30"
   },
   {
+   "title": "Data Engineer, Specialist",
+   "company": "AIA Vietnam",
+   "location": "Ho Chi Minh City, Vietnam",
+   "region": "VN",
+   "url": "https://www.linkedin.com/jobs/view/4503660178",
+   "source": "LinkedIn",
+   "date": "2026-12-28",
+   "logo": "https://media.licdn.com/dms/image/v2/C560BAQGT8LPycoWNiQ/company-logo_100_100/company-logo_100_100/0/1630640172558/aia_vietnam_logo?e=2147483647&v=beta&t=EGMmf5jphvV_ch9zNuD_N2tU4AFFvA0ZOfPTPWGjgf0",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "title": "Digital Portfolio Analytics - TA189",
+   "company": "VPBank",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Digital-Portfolio-Analytics-TA189/1366817666/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Trang công ty",
+   "date": "2026-12-28",
+   "exp": "3–5 năm",
+   "level": [
+    "mid"
+   ],
+   "skills": [
+    "Thống kê"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "A. Digital Portfolio Performance Management",
+      "Monitor and analyze the overall performance of the Digital Bank portfolio across key dimensions including customers, products, balances, transactions, revenue and profitability.",
+      "Develop portfolio performance frameworks and management dashboards covering key business KPIs such as:",
+      "Active customers / MAU",
+      "Digital engagement and transaction frequency",
+      "CASA / deposit balances and AU",
+      "Product holding / product penetration",
+      "Revenue / TOI / PBT / profitability per customer"
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "A. Qualifications & Experience",
+      "Bachelor’s degree or above in Finance, Banking, Economics, Business Analytics, Data Analytics, Statistics or related disciplines",
+      "3–5+ years of experience in Banking, Fintech, Digital Banking, Portfolio Management, Business Analytics, Customer Analytics or related areas.",
+      "Strong understanding of retail banking products and customer economics.",
+      "Experience in customer segmentation, portfolio analytics, funnel analytics, campaign analytics and business performance management is preferred.",
+      "Experience working with large customer and transactional datasets is highly desirable.",
+      "B. Core Competencies",
+      "Strong analytical and structured problem-solving skills."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Competitive salary and bonus package",
+      "Staff loan with special interest rates",
+      "Training courses based on the job, Training framework/Learning RoadMap for each position",
+      "Insurance in accordance with Labor laws + VPBank Care insurance for all employees. (insurance covered for family members for entitled employees);",
+      "Annual leave (varied based on job grade)",
+      "Travel allowance",
+      "A dynamic and friendly working environment, full of great opportunities to develop your career and abundant interesting activities to join (Sports competitions, talent contests, teambuilding...",
+      "Kỹ năng"
+     ]
+    ]
+   ],
+   "logo": "logos/vpbank.png",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "title": "CHUYÊN VIÊN QUẢN LÝ MÔ HÌNH RỦI RO - PHÒNG QUẢN LÝ RỦI RO TỔNG HỢP - KHỐI QUẢN TRỊ RỦI RO",
+   "company": "Sacombank",
+   "location": "Thành phố Hồ Chí Minh",
+   "region": "VN",
+   "url": "https://sacombankcareer.com/job/Th%C3%A0nh-ph%E1%BB%91-H%E1%BB%93-Ch%C3%AD-Minh-CHUY%C3%8AN-VI%C3%8AN-QU%E1%BA%A2N-L%C3%9D-M%C3%94-H%C3%8CNH-R%E1%BB%A6I-RO-PH%C3%92NG-QU%E1%BA%A2N-L%C3%9D-R%E1%BB%A6I-RO-T%E1%BB%94NG-H%E1%BB%A2P-KH%E1%BB%90I-QU%E1%BA%A2N-TR%E1%BB%8A-R%E1%BB%A6I-RO/58558644/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Trang công ty",
+   "date": "2026-12-28",
+   "exp": "2+ năm",
+   "level": [
+    "mid"
+   ],
+   "skills": [
+    "Mô hình rủi ro",
+    "Thống kê",
+    "Kinh tế lượng",
+    "R",
+    "Python",
+    "SQL",
+    "Tiếng Anh"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Phạm vi:",
+      "Quản lý rủi ro mô hình trong hoạt động ngân hàng",
+      "Xây dựng, kiểm định và nâng cấp các mô hình nhận diện đo lường rủi ro tín dụng: A-card, B-card, PD, LGD, EAD cho các phân khúc, danh mục của Ngân hàng;",
+      "Thiết kế, xây dựng , triển khai và quản trị các công cụ, hệ thống phục vụ quản trị rủi ro;",
+      "Xây dựng các chính sách về xây dựng, kiểm định mô hình; các chính sách, quy trình, quy định liên quan đến các giai đoạn của việc xây dựng và kiểm định mô hình;",
+      "Hướng dẫn và hỗ trợ người dùng giải quyết các vấn về phát sinh trong quá trình triển khai áp dụng hệ thống xếp hạng tín dụng;",
+      "Thực hiện các báo cáo giám sát mô hình.",
+      "Phối hợp với các đơn vị có liên quan trong việc xây dựng/sửa đổi các hệ thống phần mềm, các văn bản để triển khai mô hình đo lường rủi ro;"
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Tốt nghiệp đại học (trở lên) chuyên ngành Toán tài chính, Toán ứng dụng, Xác suất-thống kê, Kinh tế lượng, Kỹ thuật tài chính hoặc Tài chính ngân hàng;",
+      "Có hiểu biết về xây dựng/ kiểm định mô hình rủi ro, phân tích rủi ro, phân tích số liệu;",
+      "Có khả năng nghiên cứu, tiếp cận các vấn đề phức tạp với định hướng ứng dụng thực tế;",
+      "Có ít nhất 02 năm kinh nghiệm trong lĩnh vực tài chính ngân hàng.",
+      "Có ít nhất 01 năm kinh nghiệm trong việc xây dựng dữ liệu và giải pháp phân tích, khai thác dữ liệu, phân tích thống kê và trực quan hóa dữ liệu",
+      "Có kinh nghiệm và khả năng sử dụng các công cụ hỗ trợ xây dựng mô hình như R, Python, SQL,…;",
+      "Ưu tiên ứng viên đã có kinh nghiệm triển khai dự án FIRB, IFRS-9 hoặc các ứng viên có kinh nghiệm trực tiếp xây dựng, giám sát và kiểm định các mô hình định lượng rủi ro tín dụng;",
+      "Kỹ năng soạn thảo quy trình, quy định và chính sách nội bộ về quản lý rủi ro;"
+     ]
+    ]
+   ],
+   "logo": "logos/sacombank.png",
+   "last_seen": "2026-12-30"
+  },
+  {
    "title": "Senior Data Analyst (Analytics Engineering)",
    "company": "Nhà Thuốc FPT Long Châu",
    "location": "Quận 7",
@@ -3607,7 +4007,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Business Intelligence Manager (Chairmans Office)",
@@ -5216,6 +5616,21 @@
     ]
    ],
    "logo": "logos/nab-innovation-centre-vietnam.png",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "title": "Data Engineer (Senior/Lead)",
+   "company": "Trustify Technology",
+   "location": "Ho Chi Minh City, Vietnam",
+   "region": "VN",
+   "url": "https://www.linkedin.com/jobs/view/4504645476",
+   "source": "LinkedIn",
+   "date": "2026-12-23",
+   "logo": "https://media.licdn.com/dms/image/v2/D560BAQGo8aixuilnBg/company-logo_100_100/B56aDDWsVEJAAM-/0/1789983901262/trustify_technology_logo?e=2147483647&v=beta&t=r8uC5BOZBQDJ_dnWIwkku3pF1tGokYsGJfwOSNGH-Po",
+   "level": [
+    "senior",
+    "lead"
+   ],
    "last_seen": "2026-12-30"
   },
   {
@@ -9851,7 +10266,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-26"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Head of Data Analytics & AI",
@@ -10610,6 +11025,20 @@
       "ETL and database technologies"
      ]
     ]
+   ],
+   "last_seen": "2026-12-30"
+  },
+  {
+   "title": "Senior Robotics Data Engineer, Physical AI",
+   "company": "VNG",
+   "location": "Ho Chi Minh City, Vietnam",
+   "region": "VN",
+   "url": "https://www.linkedin.com/jobs/view/4501859898",
+   "source": "LinkedIn",
+   "date": "2026-12-16",
+   "logo": "https://media.licdn.com/dms/image/v2/D560BAQGDfqM5S6L4hA/company-logo_100_100/B56aKmO0JALAAI-/0/1798085231476/vng_group_logo?e=2147483647&v=beta&t=kur1NnMfszTtys0eSKLUNfcPSwxZRyw2oFyvsxF1th0",
+   "level": [
+    "senior"
    ],
    "last_seen": "2026-12-30"
   },
@@ -13652,7 +14081,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên Viên/ Chuyên Viên Cao Cấp Định Phí Bảo Hiểm Actuary",
@@ -24423,7 +24852,6 @@
   }
  ],
  "rejected": [
-  "https://careerviet.vn/vi/tim-viec-lam/hr-consulting-trainee.35C90365.html",
   "https://jobs.msb.com.vn/jobs/mt8-management-trainee-kh%E1%BB%91i-qu%E1%BA%A3n-l%C3%BD-r%E1%BB%A7i-ro-mrrb-6856",
   "https://tuyendung.tpb.vn/vi/jobs/P6gM5R",
   "https://tuyendung.tpb.vn/vi/jobs/RZm7oP",
