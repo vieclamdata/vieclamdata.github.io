@@ -1,6 +1,182 @@
 {
- "updated": "2026-12-29T23:32+00:00",
+ "updated": "2026-12-30T06:07+00:00",
  "jobs": [
+  {
+   "title": "KỸ SƯ DỮ LIỆU (DATA ENGINEER)",
+   "company": "Tập đoàn Công nghệ G-Group",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://www.vietnamworks.com/ky-su-du-lieu-data-engineer-2146802-jv",
+   "source": "VietnamWorks",
+   "date": "2026-12-30",
+   "logo": "https://images.vietnamworks.com/pictureofcompany/7e/11273365.png",
+   "salary": "Thỏa thuận",
+   "exp": "4+ năm",
+   "level": [
+    "mid"
+   ],
+   "skills": [
+    "Data Warehouse",
+    "SQL"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Khảo sát hiện trạng hệ thống dữ liệu, phân tích yêu cầu nghiệp vụ, đánh giá chất lượng và khối lượng dữ liệu tại các dự án.",
+      "Thiết kế, triển khai và tối ưu hệ thống cơ sở dữ liệu, kho dữ liệu và nền tảng Data Lakehouse.",
+      "Xây dựng, triển khai các luồng thu thập,..."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "1. Kiến thức chuyên môn",
+      "Cơ sở dữ liệu quan hệ: Có kinh nghiệm với PostgreSQL, Oracle, SQL Server, MySQL; có khả năng thiết kế Schema, Index, Partition và tối ưu truy vấn.",
+      "Cơ sở dữ liệu phân tích: Có kiến thức và kinh nghiệm với ClickHouse, Greenplum hoặc tương đương.",
+      "Data Warehouse, Data Lakehouse: Có kiến..."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Theo quy định công ty"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-30"
+  },
+  {
+   "title": "Analytics & Insights Team Lead",
+   "company": "United Overseas Bank (Vietnam) Limited (UOB)",
+   "location": "Hồ Chí Minh",
+   "region": "VN",
+   "url": "https://www.vietnamworks.com/analytics-insights-team-lead-2147438-jv",
+   "source": "VietnamWorks",
+   "date": "2026-12-30",
+   "logo": "https://images.vietnamworks.com/pictureofcompany/93/11149825.png",
+   "salary": "Thỏa thuận",
+   "exp": "7+ năm",
+   "level": [
+    "lead"
+   ],
+   "skills": [
+    "Thống kê",
+    "Machine Learning"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "About UOB",
+      "United Overseas Bank Limited (UOB) is a leading bank in Asia with a global network of more than 500 branches and offices in 19 countries and territories in Asia Pacific, Europe and North America.",
+      "In Asia, we operate through our head office in Singapore and banking subsidiaries in China, Indonesia, Malaysia and Thailand,..."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Job Requirements",
+      "Bachelor’s degree, or equivalent, Computer Science, Engineering, IT, Statistics, Mathematics, Business Analytics etc.",
+      "The role is expected to have 7 - 10 years of experience working in technology and/or data analytics space, preferably 2 - 3 years of experience working in with advanced analytical…",
+      "..."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Performance Bonus",
+      "Healthcare Insurance Policy; Annual Health Check-Up Program",
+      "Annual Paid Leave",
+      "Tenure Policy (Long-service award)",
+      "Annual Salary Review",
+      "Staff Housing Loan Policy (Mortgage)"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-30"
+  },
+  {
+   "title": "AI Data Labeling Intern (Construction/ Architecture Background)",
+   "company": "Simpson Strong-Tie Vietnam Company Limited",
+   "location": "Hồ Chí Minh",
+   "region": "VN",
+   "url": "https://www.vietnamworks.com/ai-data-labeling-intern-construction-architecture-background-2147304-jv",
+   "source": "VietnamWorks",
+   "date": "2026-12-30",
+   "logo": "https://images.vietnamworks.com/pictureofcompany/b9/11186877.png",
+   "salary": "Thỏa thuận",
+   "level": [
+    "intern"
+   ],
+   "skills": [],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "As an AI Data Labeling Intern (Construction/Architecture Background), you will join the AI-Powered Takeoff Team in Vietnam, working alongside a passionate in-house AI team to label, annotate, and…",
+      "Your work will be at the heart of transforming technical drawings (PDFs, CAD files, and blueprints) into actionable..."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "DESIRED SKILLS AND EXPERIENCE",
+      "Skill Requirements",
+      "Recent graduate or final-year student in Structural Engineering, Civil Engineering, or related field.",
+      "Basic understanding of structural drawings and construction documents.",
+      "Ability to learn quickly and follow instructions.",
+      "Strong attention to detail and accuracy.",
+      "Good organizational and communication skills.",
+      "Basic computer skills; familiarity with AutoCAD, Bluebeam or similar tools..."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Attractive salary (100% during probation), 13th salary, performance bonus",
+      "Health care plan for you and your family",
+      "14 vacation days and Christmas Day (25/12) per year"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-30"
+  },
+  {
+   "title": "Robotics Data Engineer, Physical AI",
+   "company": "VNG",
+   "location": "Thành phố Hồ Chí Minh",
+   "region": "VN",
+   "url": "https://career.vng.com.vn/tim-kiem-viec-lam/chi-tiet/7038-robotics-data-engineer-physical-ai-vi",
+   "source": "Trang công ty",
+   "date": "2026-12-30",
+   "skills": [],
+   "sections": [
+    [
+     "Giới thiệu",
+     [
+      "You own the data that trains robots: first-person video and sensor recordings of people doing real work, from the moment they leave the device until a customer downloads a training-ready dataset.",
+      "This is a senior, hands-on role with an optional path to leading the team.",
+      "We hire for depth in this kind of data first, and if you want to lead, we will grow that with you."
+     ]
+    ],
+    [
+     "Mô tả công việc",
+     [
+      "Define what one recording is: video streams, IMU, audio, calibration and timestamps.",
+      "Decide what is true when the device's own records disagree with the data.",
+      "Define the qualified hour.",
+      "Set the standard that decides what we pay collectors for and what we bill customers for, and hold it under volume pressure.",
+      "Build quality control.",
+      "Automated checks for sync, gaps, blur, occlusion, hands in frame and completeness, plus a manual review workflow for the rest.",
+      "Track qualification rates by site, scenario and device, and feed them back to operations.",
+      "Ship the pipeline from upload to delivery."
+     ]
+    ]
+   ],
+   "logo": "logos/vng.png",
+   "last_seen": "2026-12-30"
+  },
   {
    "title": "[Hà Nội] Chuyên gia Quản lý Dữ liệu tài chính (MIS) - Khối Thị trường và Quản trị tài chính",
    "company": "Ngân hàng Lộc Phát Việt Nam LPBank",
@@ -148,7 +324,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior AI Engineer (Computer Vision/NLP/LLM) - Khối Công nghệ thông tin (2026TD450878)",
@@ -200,7 +376,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Analyst/ Nhân viên Phân tích Dữ liệu",
@@ -251,7 +427,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Thực Tập Sinh Trading Analyst - Quant Research",
@@ -300,7 +476,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Engineer",
@@ -356,7 +532,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Analyst",
@@ -411,7 +587,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Thực Tập Sinh Trading Analyst - Quant Research",
@@ -465,7 +641,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "[French Speaking] Data Services Support Specialist",
@@ -525,7 +701,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Director, Data Engineering (40000058)",
@@ -592,7 +768,7 @@
     ]
    ],
    "logo": "logos/techcombank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "[Hồ Chí Minh] CVC/CVCC Vận hành Cơ sở Dữ liệu",
@@ -658,7 +834,7 @@
     ]
    ],
    "logo": "logos/lpbank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "[Hà Nội] Chuyên gia Quản lý Dữ liệu tài chính (MIS) - Khối Thị trường và Quản trị tài chính",
@@ -724,7 +900,7 @@
     ]
    ],
    "logo": "logos/lpbank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "[QMM] Admin Intern (Power BI)",
@@ -770,7 +946,7 @@
     ]
    ],
    "logo": "logos/bosch-vietnam.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Analyst, Instantia",
@@ -818,7 +994,7 @@
     ]
    ],
    "logo": "logos/vng.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Engineer | Azure & Databricks | On-site",
@@ -940,7 +1116,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Architect",
@@ -1103,7 +1279,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior AI Engineer | HCMC Office",
@@ -1143,7 +1319,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Analyst",
@@ -1204,7 +1380,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Engineer",
@@ -1345,7 +1521,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Scientist (Onsite Hanoi| Up To 50M )",
@@ -1483,7 +1659,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "[Khối DCD] TTS Quản trị dữ liệu",
@@ -1536,7 +1712,7 @@
     ]
    ],
    "logo": "logos/vpbank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior - Data Analyst",
@@ -1570,7 +1746,7 @@
     ]
    ],
    "logo": "logos/momo.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Scientist (Lending)",
@@ -1635,7 +1811,7 @@
     ]
    ],
    "logo": "logos/be-group.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "[Hà Nội] Chuyên gia Kiểm toán mô hình và dữ liệu - Khối Kiểm toán nội bộ",
@@ -1705,7 +1881,7 @@
     ]
    ],
    "logo": "logos/lpbank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Analyst - Partnership Lending Business",
@@ -1831,7 +2007,119 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
+  },
+  {
+   "title": "Data Architect - Salary Up to $4000",
+   "company": "FPT Software",
+   "location": "Hồ Chí Minh",
+   "region": "VN",
+   "url": "https://www.vietnamworks.com/data-architect-salary-up-to-4000-2146421-jv",
+   "source": "VietnamWorks",
+   "date": "2026-12-28",
+   "logo": "https://images.vietnamworks.com/pictureofcompany/14/11129135.png",
+   "salary": "Thỏa thuận",
+   "exp": "7+ năm",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "Data Modeling"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "ABOUT FPT SOFTWARE",
+      "FPT Software, a subsidiary of FPT Group, is a leading global IT service provider headquartered in Vietnam.",
+      "With 33,000+ employees in 88 offices across 30 countries, we serve 1,100+ clients, including 96 Fortune 500 companies.",
+      "We believe diversity fuels innovation and strive to create an inclusive workplace where talents of all backgrounds thrive...."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Proven work experience as a Data Architect, Data Scientist, Data Analyst, or similar role",
+      "In-depth understanding of database structure principles",
+      "Experience gathering and analyzing system requirements",
+      "Strong knowledge of data mining, data modeling, and segmentation techniques",
+      "Expertise in modern data architecture frameworks such as Data Vault and Data Mesh",
+      "Proven experience in data..."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Private health insurance with optional family coverage",
+      "Summer vacation allowance",
+      "Sponsored training courses for personal growth",
+      "Onsite opportunities to the US",
+      "International exposure and career growth across global locations",
+      "Global and inclusive workplace with monthly cross-cultural events",
+      "Competitive package as negotiation",
+      "Join SWAT team in Vietnam to Lead Critical Enterprise Programs"
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-30"
+  },
+  {
+   "title": "AI Engineer - Salary Up to $4000",
+   "company": "FPT Software",
+   "location": "Hồ Chí Minh",
+   "region": "VN",
+   "url": "https://www.vietnamworks.com/ai-engineer-salary-up-to-4000-2146424-jv",
+   "source": "VietnamWorks",
+   "date": "2026-12-28",
+   "logo": "https://images.vietnamworks.com/pictureofcompany/14/11129135.png",
+   "salary": "Thỏa thuận",
+   "exp": "3+ năm",
+   "level": [
+    "mid"
+   ],
+   "skills": [
+    "Machine Learning",
+    "Python",
+    "LLM / GenAI",
+    "MLOps",
+    "Kubernetes"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "ABOUT FPT SOFTWARE",
+      "FPT Software, a subsidiary of FPT Group, is a leading global IT service provider headquartered in Vietnam.",
+      "With 33,000+ employees in 88 offices across 30 countries, we serve 1,100+ clients, including 96 Fortune 500 companies.",
+      "We believe diversity fuels innovation and strive to create an inclusive workplace where talents of all backgrounds thrive...."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "3+ years in Applied AI / ML Engineering with production systems",
+      "Strong Python skills for AI pipelines and automation",
+      "Experience building LLM-based products, RAG systems, or Agentic workflows",
+      "Knowledge of vector DBs, embeddings, retrieval optimization",
+      "Familiarity with MLOps tools (MLflow, Helm, Kubernetes)",
+      "Experience with LLMs (OpenAI, HuggingFace, Ollama)",
+      "Ability to operate in a..."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "FPT Care insurance plan tailored for FPT employees.",
+      "Annual health check-ups to support employee well-being.",
+      "Flexible leave policy.",
+      "Sponsored training courses for personal growth and up to 100% coverage for certification costs.",
+      "International exposure and career growth across global locations.",
+      "Global and inclusive workplace with monthly cross-cultural events.",
+      "Attractive annual summer vacation allowance."
+     ]
+    ]
+   ],
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Analyst (Analytics Engineering)",
@@ -1954,7 +2242,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "CVCC Data Warehouse- Hồ CHí Minh- TA084",
@@ -2021,7 +2309,7 @@
     ]
    ],
    "logo": "logos/vpbank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Expert, AI Engineer (Techcom Insurance)",
@@ -2091,7 +2379,7 @@
     ]
    ],
    "logo": "logos/techcombank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Junior Data Engineer",
@@ -2165,7 +2453,7 @@
     ]
    ],
    "logo": "logos/vnpay.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "CVCC Quản trị dữ liệu - BA (Khối Tài chính) - HN - TA133",
@@ -2288,7 +2576,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Expert Model Validation- Hà Nội",
@@ -2340,7 +2628,7 @@
     ]
    ],
    "logo": "logos/vpbank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Model Validation- Ha Noi",
@@ -2394,7 +2682,7 @@
     ]
    ],
    "logo": "logos/vpbank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Lead Data Engineer - Risk Data- Ho Chi Minh",
@@ -2467,7 +2755,7 @@
     ]
    ],
    "logo": "logos/vpbank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Engineer, Zalo",
@@ -2632,7 +2920,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Kỹ Sư Dữ Liệu Cao Cấp  (Senior Data Engineer)",
@@ -2684,7 +2972,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Engineer",
@@ -2730,7 +3018,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Engineer",
@@ -2785,7 +3073,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "[Hồ Chí Minh] Chuyên viên cao cấp Vận hành và Quản trị dữ liệu (Phòng Thu hồi nợ)",
@@ -2843,7 +3131,7 @@
     ]
    ],
    "logo": "logos/lpbank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Scientist",
@@ -2900,7 +3188,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Engineer_Offer upto 30MGross",
@@ -2971,7 +3259,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Junior Data Scientist - Meta Performance",
@@ -3023,7 +3311,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Associate Decision Scientist (Data Science) - Meta Performance",
@@ -3072,7 +3360,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Scientist - Hà Nội - TA105",
@@ -3120,7 +3408,7 @@
     ]
    ],
    "logo": "logos/vpbank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Nhân Viên Xử lý dữ liệu fulltime tại Hà Nội",
@@ -3173,7 +3461,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Quantitative Trader – Systematic & Algorithmic Trading",
@@ -3224,7 +3512,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Quantitative Researcher",
@@ -3267,7 +3555,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Team Leader",
@@ -3363,7 +3651,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Nhân Viên Xử Lý Dữ Liệu Tiếng Anh Quận 12",
@@ -3417,7 +3705,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Engineer II, Data Orchestration",
@@ -3535,7 +3823,7 @@
     ]
    ],
    "logo": "logos/momo.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "AI Engineer (Kỹ sư trí tuệ nhân tạo) - MSIB",
@@ -3555,7 +3843,7 @@
     ]
    ],
    "logo": "logos/msb.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Business Analytics Consultant",
@@ -3655,7 +3943,7 @@
     ]
    ],
    "logo": "https://wwr-pro.s3.amazonaws.com/logos/0171/7425/logo.gif",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Engineering",
@@ -3755,7 +4043,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Engineer - Hà Nội - TA105",
@@ -3806,7 +4094,7 @@
     ]
    ],
    "logo": "logos/vpbank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Scientist",
@@ -3846,7 +4134,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior/Middle Data Scientist",
@@ -3887,7 +4175,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Analyst – Business Intelligence & Audit Automation",
@@ -3935,7 +4223,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Engineer",
@@ -4054,7 +4342,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên viên Quản lý thông tin Cơ sở dữ liệu về giá",
@@ -4095,7 +4383,7 @@
     ]
    ],
    "logo": "logos/shb.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data & AI Compliance (Technical Focus)",
@@ -4144,7 +4432,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "CVCC/Chuyên Gia Tuân Thủ Dữ Liệu - Trung Tâm Dữ Liệu và AIML - Khối Dữ Liệu và Chuyển Đổi Số",
@@ -4191,7 +4479,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Business Intelligence Lead",
@@ -4236,7 +4524,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Head of Data",
@@ -4414,7 +4702,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "HO - AI Engineer",
@@ -4462,7 +4750,7 @@
     ]
    ],
    "logo": "logos/acb.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "[HCM] CV/CVC/CVCC Kỹ thuật Dữ liệu (DE)",
@@ -4538,7 +4826,7 @@
     ]
    ],
    "logo": "logos/lpbank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "CVCC/Chuyên gia tuân thủ Dữ liệu - Trung tâm Dữ liệu và AIML - Khối Dữ liệu và Chuyển đổi số",
@@ -4597,7 +4885,7 @@
     ]
    ],
    "logo": "logos/ncb.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Lead Software Engineer, Streaming Data",
@@ -4649,7 +4937,7 @@
     ]
    ],
    "logo": "logos/grab.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Giảng Viên Risk Modeling",
@@ -4750,7 +5038,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior AI Engineer - AI Platforms",
@@ -4814,7 +5102,7 @@
     ]
    ],
    "logo": "logos/nab-innovation-centre-vietnam.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Associate, Sanctions Data Operations",
@@ -4874,7 +5162,7 @@
     ]
    ],
    "logo": "logos/nab-innovation-centre-vietnam.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Officer, Payment Data Operations",
@@ -4928,7 +5216,7 @@
     ]
    ],
    "logo": "logos/nab-innovation-centre-vietnam.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "AI Engineer (Claude AI Specialist)",
@@ -4973,7 +5261,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Middle Data Engineer/ Data Analyst - Good Eng",
@@ -5033,7 +5321,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Analyst (Middle+ level) - English fluent - Hanoi/ HCMC",
@@ -5233,7 +5521,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "KẾ TOÁN TỔNG HỢP - BÌNH DƯƠNG",
@@ -5300,7 +5588,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior AI Engineer (40001866)",
@@ -5378,7 +5666,7 @@
     ]
    ],
    "logo": "logos/techcombank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Cộng Tác Viên Xử Lý Và Phân Loại Dữ Liệu Hình Ảnh Dự Án AI",
@@ -5607,7 +5895,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "CVCC Kiến trúc dữ liệu_JG 08",
@@ -5643,7 +5931,7 @@
     ]
    ],
    "logo": "logos/vpbank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "CVCC Kỹ sư dữ liệu - Hà Nội - TA105",
@@ -5682,7 +5970,7 @@
     ]
    ],
    "logo": "logos/vpbank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Head of Modeling and Model Validation Center- Ha Noi",
@@ -5749,7 +6037,7 @@
     ]
    ],
    "logo": "logos/vpbank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Engineer",
@@ -5810,7 +6098,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "AI Engineer",
@@ -5890,7 +6178,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Lead Product Manager, Data Platform",
@@ -5942,7 +6230,7 @@
     ]
    ],
    "logo": "logos/grab.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Market Analyst (Business Intelligence, Market Researcher B2B)",
@@ -5991,7 +6279,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Nhân viên Data Engineer",
@@ -6049,7 +6337,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "VN | CW | Senior Data Engineer",
@@ -6307,7 +6595,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "TMO - Data Management",
@@ -6363,7 +6651,7 @@
     ]
    ],
    "logo": "logos/acb.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "PHÂN TÍCH DỮ LIỆU (DATA ANALYST)",
@@ -6566,7 +6854,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Engineer - Personal Loans",
@@ -6664,7 +6952,7 @@
     ]
    ],
    "logo": "logos/vpbank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Officer, Data Translator\t(50000431)",
@@ -6709,7 +6997,7 @@
     ]
    ],
    "logo": "logos/techcombank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Analyst",
@@ -6823,7 +7111,7 @@
     ]
    ],
    "logo": "logos/techcombank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Build Specialist",
@@ -7203,7 +7491,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Operational Data & Process Executive",
@@ -7251,7 +7539,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Database / Data Migration Engineer (PostgreSQL)",
@@ -7309,7 +7597,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Scientist II",
@@ -7354,7 +7642,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Engineer (dbt) - Banking project",
@@ -7416,7 +7704,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Kỹ sư Nền tảng Dữ liệu (Senior Data Platform Engineer)",
@@ -7462,7 +7750,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Analyst",
@@ -7721,7 +8009,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "SENIOR DATA ENGINEER (DATABRICKS)",
@@ -7796,7 +8084,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Cộng Tác Viên Vận Hành & Chuẩn Hóa Dữ Liệu AI",
@@ -7907,7 +8195,7 @@
     ]
    ],
    "logo": "logos/acb.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Engineering, Specialist",
@@ -7958,7 +8246,7 @@
     ]
    ],
    "logo": "logos/aia-vietnam.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Actuarial Senior Analyst (Chuyên viên cấp cao Định phí Bảo hiểm)",
@@ -8005,7 +8293,7 @@
     ]
    ],
    "logo": "logos/prudential-vietnam.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Ops - Senior Data Engineer",
@@ -8061,7 +8349,7 @@
     ]
    ],
    "logo": "logos/momo.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Engineer",
@@ -8125,7 +8413,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Kỹ sư Dữ liệu - Data Engineer - Khối Dữ liệu (2026TD450985)",
@@ -8170,7 +8458,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Kỹ sư Dữ liệu - Data Engineer - Khối Dữ liệu (2026TD450985)",
@@ -8201,7 +8489,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Engineer (Azure Databrick)",
@@ -8309,7 +8597,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên viên cao cấp Bảo mật dữ liệu - Senior Data Security - Khối Dữ liệu (2026TD450980)",
@@ -8364,7 +8652,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên viên Quản lý chất lượng dữ liệu - Data Quality Management Specialist - Khối Dữ liệu (2026TD450981)",
@@ -8427,7 +8715,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data & Sustainability Staff",
@@ -8562,7 +8850,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên viên cao cấp Kiểm định Mô hình rủi ro",
@@ -8615,7 +8903,7 @@
     ]
    ],
    "logo": "logos/vib.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên gia/Chuyên viên cao cấp Mô hình rủi ro",
@@ -8667,7 +8955,7 @@
     ]
    ],
    "logo": "logos/shb.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên Viên Cao Cấp/ Chuyên Gia Quản Trị Dữ Liệu MIS & Hiệu Suất Kinh Doanh – Bộ phận BFM (Business Finance Management)",
@@ -8723,7 +9011,7 @@
     ]
    ],
    "logo": "logos/vndirect.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên Viên/ CVCC Phân Tích Dữ Liệu (Data Analyst)",
@@ -8769,7 +9057,7 @@
     ]
    ],
    "logo": "logos/vndirect.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Kỹ sư dữ liệu - Data Engineer",
@@ -8829,7 +9117,7 @@
     ]
    ],
    "logo": "logos/vnpt.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Kỹ sư MLOps / DevOps cho hệ thống AI",
@@ -8851,7 +9139,7 @@
     ]
    ],
    "logo": "logos/vnpt.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Kỹ sư Khoa học dữ liệu (Data Scientist)",
@@ -8871,7 +9159,7 @@
     ]
    ],
    "logo": "logos/vnpt.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Kỹ sư dữ liệu (Data Engineer)",
@@ -8891,7 +9179,7 @@
     ]
    ],
    "logo": "logos/vnpt.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên viên Dữ liệu lớn",
@@ -9009,7 +9297,7 @@
     ]
    ],
    "logo": "logos/vnpay.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Scientist",
@@ -9029,7 +9317,7 @@
     ]
    ],
    "logo": "logos/vnpay.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên viên cao cấp Bảo mật dữ liệu - Senior Data Security -  Khối Dữ liệu (2026TD450980)",
@@ -9076,7 +9364,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên viên Quản lý chất lượng dữ liệu - Data Quality Management Specialist - Khối Dữ liệu (2026TD450981)",
@@ -9207,7 +9495,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Analyst (SuperSet, SQL, Data Visualization)",
@@ -9279,7 +9567,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Engineer (Airflow, Airbyte, Python)",
@@ -9352,7 +9640,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Machine Learning Engineer",
@@ -9422,7 +9710,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Management Consultant",
@@ -9632,7 +9920,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Production Data Analyst Leader",
@@ -9692,7 +9980,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Analyst Expert",
@@ -9706,7 +9994,7 @@
    "level": [
     "senior"
    ],
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "skills": [
     "Data Governance",
     "Data Quality",
@@ -9964,7 +10252,7 @@
     ]
    ],
    "logo": "logos/vpbank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "CVC Kỹ sư dữ liệu - HN - TA174",
@@ -10068,7 +10356,7 @@
     ]
    ],
    "logo": "logos/techcombank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Product Engineer (upto 40M gross)",
@@ -10133,7 +10421,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Engineer",
@@ -10258,7 +10546,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Consultant",
@@ -10323,7 +10611,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Thực tập sinh, Tình nguyện viên Data Part-time",
@@ -10377,7 +10665,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Actuarial manager",
@@ -10424,7 +10712,7 @@
     ]
    ],
    "logo": "logos/prudential-vietnam.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Actuarial Senior Manager",
@@ -10472,7 +10760,7 @@
     ]
    ],
    "logo": "logos/prudential-vietnam.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Product Lead - Analytics & OLAP",
@@ -10540,7 +10828,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Scientist – ID2643",
@@ -10602,7 +10890,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data QA_CVCC Kiểm thử chất lượng giải pháp DL - Hà Nội - TA105",
@@ -10869,7 +11157,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data & Reporting Analyst",
@@ -10920,7 +11208,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Logistics Data Analyst",
@@ -10969,7 +11257,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên viên cao cấp, Chuyên Gia Phân tích dữ liệu Tuân thủ - Khối Pháp chế và Tuân thủ (2026TD450951)",
@@ -11031,7 +11319,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Analyst - Chuyên viên Phân tích Dữ liệu",
@@ -11157,7 +11445,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior AI Engineer (Agent Systems & Databricks Platform), Mobility Aftermarket Division",
@@ -11213,7 +11501,7 @@
     ]
    ],
    "logo": "logos/bosch-vietnam.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Robotics Data Engineer, Physical AI",
@@ -11258,7 +11546,7 @@
     ]
    ],
    "logo": "logos/vng.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Business Intelligence (SBD) - Hà Nội - TA174",
@@ -11392,7 +11680,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Pipeline Lead, Player One",
@@ -11490,7 +11778,7 @@
     ]
    ],
    "logo": "logos/vng.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "AI Engineer, GreenNode",
@@ -11528,7 +11816,7 @@
     ]
    ],
    "logo": "logos/vng.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior AI Engineer, GreenNode",
@@ -11564,7 +11852,7 @@
     ]
    ],
    "logo": "logos/vng.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior - Data Scientist (Multiple Teams)",
@@ -11615,7 +11903,7 @@
     ]
    ],
    "logo": "logos/momo.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior/Lead - Software Engineer, AI & Data Team",
@@ -11666,7 +11954,7 @@
     ]
    ],
    "logo": "logos/momo.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Scientist II",
@@ -11709,7 +11997,7 @@
     ]
    ],
    "logo": "logos/momo.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Engineer II",
@@ -11827,7 +12115,7 @@
     ]
    ],
    "logo": "logos/momo.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior AI Engineer, Inference",
@@ -11868,7 +12156,7 @@
     ]
    ],
    "logo": "logos/momo.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Staff Software, Engineering – Analytics Engineering, Core Data Science",
@@ -11926,7 +12214,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Staff Software Engineer, Infrastructure Data Engineering",
@@ -12021,7 +12309,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Staff Software Engineer, Big Data Storage",
@@ -12060,7 +12348,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Machine Learning Engineer L3",
@@ -12143,7 +12431,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Machine Learning Engineer L2",
@@ -12227,7 +12515,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Scientist - Risk ML and AI",
@@ -12268,7 +12556,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Analytics Lead, Full Stack (Merchant Pricing)",
@@ -12324,7 +12612,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Analytics Lead, Full Stack (Merchant Pricing)",
@@ -12380,7 +12668,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Scientist, Product",
@@ -12417,7 +12705,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Nhân viên data (admin)",
@@ -12464,7 +12752,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên viên Phân tích định lượng (Quant)",
@@ -12527,7 +12815,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Market Intelligence & Data Analyst",
@@ -12764,7 +13052,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Engineer",
@@ -12815,7 +13103,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Hotel Market Research & Business Intelligence Specialist",
@@ -12859,7 +13147,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Product Development Specialist / ExecutChiềive Assistant to the Chief Actuary",
@@ -12904,7 +13192,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "CHUYÊN VIÊN PHÂN TÍCH DỮ LIỆU (DATA ANALYST)",
@@ -12961,7 +13249,7 @@
    "level": [
     "senior"
    ],
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "skills": [
     "Machine Learning",
     "Thống kê",
@@ -13155,7 +13443,7 @@
     ]
    ],
    "logo": "logos/ncb.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên viên cao cấp Phân tích dữ liệu rủi ro",
@@ -13200,7 +13488,7 @@
     ]
    ],
    "logo": "logos/shb.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "AI Engineering Intern, Speech Recognition",
@@ -13238,7 +13526,7 @@
     ]
    ],
    "logo": "logos/nvidia.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Nhân Viên Chăm Sóc Khách Hàng (Vận Hành Phần Mềm/Nghiệp Vụ Kế Toán)/Business Analyst (Omni-Channel/Accounting Software/AI Applications)/Chief Product Officer - CPO/Data Engineer/Data Engineer (Senior)/Tư Vấn Gia Hạn/Process Quality Assurance (PQA) (Junior)/Lái Xe Văn Phòng/Lễ Tân Văn Phòng/Manual Tester/Data Analyst/Process Quality Assurance (IT)/Talent Acquisition Business Partner (BO/IT)",
@@ -13424,7 +13712,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
@@ -13474,7 +13762,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Sr. Analytics Engineer - R&D",
@@ -13536,7 +13824,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "BUSINESS INTELLIGENCE",
@@ -13590,7 +13878,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên gia Kiến trúc dữ liệu (Data & AI Architect) - Hà Nội - TA105",
@@ -13752,7 +14040,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Kỹ Sư Phân Tích Dữ Liệu (DA)",
@@ -13795,7 +14083,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Analyst – Process & Service Management",
@@ -13850,7 +14138,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Analyst – Process & Service Management",
@@ -13969,7 +14257,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "HN| Data Scientist (Credit Scoring/ Credit Risk)",
@@ -14170,7 +14458,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Sr. AI Engineer",
@@ -14241,7 +14529,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Leader",
@@ -14345,7 +14633,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "NHÂN VIÊN ĐỐI CHIẾU VÀ XÁC MINH DỮ LIỆU THUẾ HOA KỲ (US Tax Data Verification Associate)",
@@ -14451,7 +14739,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Appointed Actuary",
@@ -14501,7 +14789,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Analyst",
@@ -14609,7 +14897,7 @@
     ]
    ],
    "logo": "logos/ncb.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "AI Engineer Intern (Project: Talking Toy)",
@@ -14677,7 +14965,7 @@
     ]
    ],
    "logo": "logos/vnpay.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên Viên Phân Tích Dữ Liệu",
@@ -14735,7 +15023,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên Viên Phân Tích Dữ Liệu (Data Analyst)",
@@ -14795,7 +15083,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Engineer (Azure Databricks)",
@@ -15076,7 +15364,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Backend Engineer - Databases - Analytics | US | Remote",
@@ -15126,7 +15414,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Machine Learning Systems Engineer",
@@ -15596,7 +15884,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Scientist, Platform",
@@ -15634,7 +15922,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team",
@@ -15812,7 +16100,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Machine Learning Engineer, Ads Forecasting & Scenarios",
@@ -15872,7 +16160,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Backend Engineer - Databases - Analytics | Canada | Remote",
@@ -15922,7 +16210,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Machine Learning Manager, Video Ranking",
@@ -15988,7 +16276,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Finance Analytics Engineer",
@@ -16044,7 +16332,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên Gia Phân tích dữ liệu và xây dựng mô hình phát hiện gian lận - Khối Quản trị rủi ro (2026TD453499)",
@@ -16245,7 +16533,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "BI Analyst – Business Intelligence (Data & Analytics) / Phân Tích BI",
@@ -16289,7 +16577,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "QM - Nhân Viên DATA CS",
@@ -16429,7 +16717,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Contributor",
@@ -16486,7 +16774,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Middle Data Analyst",
@@ -16601,7 +16889,7 @@
     ]
    ],
    "logo": "logos/vib.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Expert, Actuary",
@@ -16646,7 +16934,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "CVCC Quản trị dữ liệu (Data Policy)",
@@ -16737,7 +17025,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Staff Machine Learning Engineer, Homefeed & Search Quality",
@@ -16790,7 +17078,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Staff Machine Learning Engineer, Ads Lightweight Ranking",
@@ -16823,7 +17111,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "ERP/CRM Data Operations Executive",
@@ -16889,7 +17177,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Engineer Executive",
@@ -17140,7 +17428,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên viên phân tích định lượng - Nhóm Phân tích rủi ro tín dụng",
@@ -17203,7 +17491,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên viên phân tích định lượng - Nhóm Phân tích rủi ro TT, rủi ro TK và rủi ro LS",
@@ -17268,7 +17556,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên gia, Khoa học Dữ liệu (Techcom Insurance)",
@@ -17310,7 +17598,7 @@
     ]
    ],
    "logo": "logos/techcombank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên gia Định phí (Techcom Insurance)",
@@ -17437,7 +17725,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Staff Machine Learning Engineer",
@@ -17493,7 +17781,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Rewards & Data Analysis Assistant Manager/Phó Phòng Phúc Lợi và Phân Tích Dữ Liệu",
@@ -17597,7 +17885,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Business Analyst",
@@ -17687,7 +17975,7 @@
     ]
    ],
    "logo": "logos/techcombank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Engineer",
@@ -17788,7 +18076,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Scientist, Ads",
@@ -17937,7 +18225,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Staff Data Scientist - Community Engagement (Inference)",
@@ -17976,7 +18264,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Engineer [Immediate Joining Needed]",
@@ -18095,7 +18383,7 @@
    "level": [
     "senior"
    ],
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "skills": [
     "Thống kê",
     "Chuỗi thời gian",
@@ -18260,7 +18548,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "[QUANT]_Chuyên viên phân tích định lượng - Nhóm Phân tích rủi ro TT, rủi ro TK và rủi ro LS",
@@ -18325,7 +18613,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Associate Data Scientist (40000033)",
@@ -18389,7 +18677,7 @@
     ]
    ],
    "logo": "logos/techcombank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên viên cao cấp Kế hoạch tài chính (mảng dữ liệu)",
@@ -18442,7 +18730,7 @@
     ]
    ],
    "logo": "logos/pgbank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Analyst (SOX/Internal Audit), Business Operations",
@@ -18477,7 +18765,7 @@
     ]
    ],
    "logo": "logos/vng.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên gia/Chuyên viên cao cấp Quản trị dữ liệu",
@@ -18797,7 +19085,7 @@
     ]
    ],
    "logo": "logos/shb.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Master Data Engineer",
@@ -18842,7 +19130,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "CG Khoa học dữ liệu",
@@ -19028,7 +19316,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Analytics Engineer - Marketing",
@@ -19076,7 +19364,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Director, Analytics Engineering",
@@ -19192,7 +19480,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Materials Data Coordinator (Contractor)",
@@ -19337,7 +19625,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Engineer (Customer Data & Analytics)",
@@ -19499,7 +19787,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Thực tập sinh Data",
@@ -19553,7 +19841,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "[QUANT]_Chuyên viên phân tích định lượng - Nhóm Phân tích rủi ro TT, rủi ro TK và rủi ro LS",
@@ -19825,7 +20113,7 @@
     ]
    ],
    "logo": "logos/vnpay.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Cộng Tác Viên Research Data – Nhà Nhập Khẩu Quốc Tế",
@@ -19934,7 +20222,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Engineer Intern",
@@ -20151,7 +20439,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên viên Cao cấp - Phân tích Dữ liệu Kiểm toán (Audit Data Analytics Specialist) - TA 118 (VN)",
@@ -20538,7 +20826,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Engineering Manager - Data API",
@@ -20591,7 +20879,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Engineering Manager - Data API",
@@ -20644,7 +20932,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Power BI Developer",
@@ -20852,7 +21140,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Research And Teaching Assistant (RTA) In Communications Engineering And Machine Learning",
@@ -20955,7 +21243,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Analyst",
@@ -21003,7 +21291,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "BI Developer – Power BI",
@@ -21207,7 +21495,7 @@
     ]
    ],
    "logo": "logos/prudential-vietnam.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Actuarial Analyst (Chuyên viên Định phí Bảo hiểm)",
@@ -21257,7 +21545,7 @@
     ]
    ],
    "logo": "logos/prudential-vietnam.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data & Analytics Manager",
@@ -21408,7 +21696,7 @@
     ]
    ],
    "logo": "logos/techcombank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Actuarial Manager (Quản lý Định phí bảo hiểm)",
@@ -21441,7 +21729,7 @@
     ]
    ],
    "logo": "logos/prudential-vietnam.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Research And Teaching Assistant (RTA) In Communications Engineering And Machine Learning",
@@ -21499,7 +21787,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Engineering Manager - Machine Learning Data Enablement",
@@ -21540,7 +21828,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Machine Learning Engineer 4",
@@ -21612,7 +21900,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Engineer",
@@ -21707,7 +21995,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Sr. Manager, Machine Learning Engineering-Applied Research",
@@ -21765,7 +22053,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Governance Advisor (Cố vấn Quản trị Dữ liệu)",
@@ -21808,7 +22096,7 @@
     ]
    ],
    "logo": "logos/prudential-vietnam.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Tập sự tiềm năng DA/DS (Data Analyst & Data Scientist)",
@@ -22200,7 +22488,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "[QMM] Quality Assurance Admin Intern (Power BI)",
@@ -22294,7 +22582,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Kỹ sư Dữ liệu - Data Engineer - Khối Dữ liệu (2026TD450985)",
@@ -22339,7 +22627,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên viên Quản lý chất lượng dữ liệu - Data Quality Management Specialist - Khối Dữ liệu (2026TD450981)",
@@ -22402,7 +22690,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên viên BI (Business Intelligence)",
@@ -22464,7 +22752,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Data Rater - Arabic",
@@ -22594,7 +22882,7 @@
     ]
    ],
    "logo": "logos/techcombank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Actuarial Manager (Quản lý Định phí bảo hiểm)",
@@ -22627,7 +22915,7 @@
     ]
    ],
    "logo": "logos/prudential-vietnam.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Principal Data Scientist, User Ecosystem",
@@ -22674,7 +22962,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Scientist - Growth",
@@ -22713,7 +23001,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Scientist - Credit and Lending ML",
@@ -22761,7 +23049,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Analyst - Reconciliation",
@@ -22839,7 +23127,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Product Data Intern",
@@ -22889,7 +23177,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Strategic Partnerships Lead, POS/LOS and Data Supply",
@@ -22953,7 +23241,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Actuarial Manager (Quản lý Định phí Bảo hiểm)",
@@ -23040,7 +23328,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên Gia Phân Tích Dữ Liệu",
@@ -23080,7 +23368,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Power BI Specialist",
@@ -23124,7 +23412,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Analyst",
@@ -23357,7 +23645,7 @@
     ]
    ],
    "logo": "logos/ncb.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "AI Engineer - Dự án CNTT",
@@ -23629,7 +23917,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "[Actuary] Corporate Actuarial, Expert/Senior Expert",
@@ -23687,7 +23975,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "[Actuary] Product Solutions, Senior Officer/Expert",
@@ -23738,7 +24026,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Chuyên Gia Kỹ Thuật Dữ Liệu",
@@ -23776,7 +24064,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior Data Engineer",
@@ -23875,7 +24163,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "AI Engineer",
@@ -23920,7 +24208,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Senior AI Engineer",
@@ -23969,7 +24257,7 @@
     ]
    ],
    "logo": "logos/vib.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Staff Software Engineer, AI/ML",
@@ -24018,7 +24306,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   {
    "title": "Financial Model Risk Management Lead",
@@ -24131,551 +24419,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-29"
-  },
-  {
-   "title": "Expert, Actuary (Techcom Insurance)",
-   "company": "Techcombank",
-   "location": "TP. Ha Noi",
-   "region": "VN",
-   "url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Expert%2C-Actuary-%28Techcom-Insurance%29/59438944/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Trang công ty",
-   "date": "2026-11-29",
-   "exp": "8+ năm",
-   "level": [
-    "senior"
-   ],
-   "skills": [
-    "Mô hình rủi ro"
-   ],
-   "sections": [
-    [
-     "Giới thiệu",
-     [
-      "Job Purpose",
-      "The Senior Actuarial Specialist is responsible for performing actuarial pricing and valuation activities, including assumption setting, model development, reserve calculation, and profitability…",
-      "With at least 8 years of experience, this role ensures the accuracy, compliance, and financial soundness of the product portfolio, contributes to process enhancements, resolves complex technical…"
-     ]
-    ],
-    [
-     "Mô tả công việc",
-     [
-      "1. Product Pricing",
-      "Conduct product pricing and financial projections for new and enhanced life insurance products, ensuring alignment with the company’s risk framework, brand positioning, and business strategy.",
-      "Develop and refine actuarial assumptions (experience studies, lapse, expense, mortality/morbidity, etc.) based on actual experience and market trends.",
-      "Collaborate with Product, Distribution, Risk Management, and other functions throughout product development, assessing impacts on profitability, solvency, and distributable earnings.",
-      "Contribute to improving pricing models, control processes, and documentation standards to enhance efficiency and transparency.",
-      "Resolve technical issues using established actuarial methodologies and best‑practice solutions.",
-      "2. Valuation & Reserving",
-      "Perform actuarial valuation and reserve calculations in compliance with regulatory and accounting requirements (IFRS17, RBC, statutory reporting)."
-     ]
-    ]
-   ],
-   "logo": "logos/techcombank.png",
-   "last_seen": "2026-12-29"
-  },
-  {
-   "title": "CHUYÊN VIÊN QUẢN LÝ MÔ HÌNH RỦI RO - PHÒNG QUẢN LÝ RỦI RO TỔNG HỢP - KHỐI QUẢN TRỊ RỦI RO",
-   "company": "Sacombank",
-   "location": "Thành phố Hồ Chí Minh",
-   "region": "VN",
-   "url": "https://sacombankcareer.com/job/Th%C3%A0nh-ph%E1%BB%91-H%E1%BB%93-Ch%C3%AD-Minh-CHUY%C3%8AN-VI%C3%8AN-QU%E1%BA%A2N-L%C3%9D-M%C3%94-H%C3%8CNH-R%E1%BB%A6I-RO-PH%C3%92NG-QU%E1%BA%A2N-L%C3%9D-R%E1%BB%A6I-RO-T%E1%BB%94NG-H%E1%BB%A2P-KH%E1%BB%90I-QU%E1%BA%A2N-TR%E1%BB%8A-R%E1%BB%A6I-RO/58558644/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Trang công ty",
-   "date": "2026-11-29",
-   "exp": "2+ năm",
-   "level": [
-    "mid"
-   ],
-   "skills": [
-    "Mô hình rủi ro",
-    "Thống kê",
-    "Kinh tế lượng",
-    "R",
-    "Python",
-    "SQL",
-    "Tiếng Anh"
-   ],
-   "sections": [
-    [
-     "Mô tả công việc",
-     [
-      "Phạm vi:",
-      "Quản lý rủi ro mô hình trong hoạt động ngân hàng",
-      "Xây dựng, kiểm định và nâng cấp các mô hình nhận diện đo lường rủi ro tín dụng: A-card, B-card, PD, LGD, EAD cho các phân khúc, danh mục của Ngân hàng;",
-      "Thiết kế, xây dựng , triển khai và quản trị các công cụ, hệ thống phục vụ quản trị rủi ro;",
-      "Xây dựng các chính sách về xây dựng, kiểm định mô hình; các chính sách, quy trình, quy định liên quan đến các giai đoạn của việc xây dựng và kiểm định mô hình;",
-      "Hướng dẫn và hỗ trợ người dùng giải quyết các vấn về phát sinh trong quá trình triển khai áp dụng hệ thống xếp hạng tín dụng;",
-      "Thực hiện các báo cáo giám sát mô hình.",
-      "Phối hợp với các đơn vị có liên quan trong việc xây dựng/sửa đổi các hệ thống phần mềm, các văn bản để triển khai mô hình đo lường rủi ro;"
-     ]
-    ],
-    [
-     "Yêu cầu",
-     [
-      "Tốt nghiệp đại học (trở lên) chuyên ngành Toán tài chính, Toán ứng dụng, Xác suất-thống kê, Kinh tế lượng, Kỹ thuật tài chính hoặc Tài chính ngân hàng;",
-      "Có hiểu biết về xây dựng/ kiểm định mô hình rủi ro, phân tích rủi ro, phân tích số liệu;",
-      "Có khả năng nghiên cứu, tiếp cận các vấn đề phức tạp với định hướng ứng dụng thực tế;",
-      "Có ít nhất 02 năm kinh nghiệm trong lĩnh vực tài chính ngân hàng.",
-      "Có ít nhất 01 năm kinh nghiệm trong việc xây dựng dữ liệu và giải pháp phân tích, khai thác dữ liệu, phân tích thống kê và trực quan hóa dữ liệu",
-      "Có kinh nghiệm và khả năng sử dụng các công cụ hỗ trợ xây dựng mô hình như R, Python, SQL,…;",
-      "Ưu tiên ứng viên đã có kinh nghiệm triển khai dự án FIRB, IFRS-9 hoặc các ứng viên có kinh nghiệm trực tiếp xây dựng, giám sát và kiểm định các mô hình định lượng rủi ro tín dụng;",
-      "Kỹ năng soạn thảo quy trình, quy định và chính sách nội bộ về quản lý rủi ro;"
-     ]
-    ]
-   ],
-   "logo": "logos/sacombank.png",
-   "last_seen": "2026-12-29"
-  },
-  {
-   "title": "Digital Portfolio Analytics - TA189",
-   "company": "VPBank",
-   "location": "Hà Nội",
-   "region": "VN",
-   "url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Digital-Portfolio-Analytics-TA189/1366817666/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Trang công ty",
-   "date": "2026-11-29",
-   "exp": "3–5 năm",
-   "level": [
-    "mid"
-   ],
-   "skills": [
-    "Thống kê"
-   ],
-   "sections": [
-    [
-     "Mô tả công việc",
-     [
-      "A. Digital Portfolio Performance Management",
-      "Monitor and analyze the overall performance of the Digital Bank portfolio across key dimensions including customers, products, balances, transactions, revenue and profitability.",
-      "Develop portfolio performance frameworks and management dashboards covering key business KPIs such as:",
-      "Active customers / MAU",
-      "Digital engagement and transaction frequency",
-      "CASA / deposit balances and AU",
-      "Product holding / product penetration",
-      "Revenue / TOI / PBT / profitability per customer"
-     ]
-    ],
-    [
-     "Yêu cầu",
-     [
-      "A. Qualifications & Experience",
-      "Bachelor’s degree or above in Finance, Banking, Economics, Business Analytics, Data Analytics, Statistics or related disciplines",
-      "3–5+ years of experience in Banking, Fintech, Digital Banking, Portfolio Management, Business Analytics, Customer Analytics or related areas.",
-      "Strong understanding of retail banking products and customer economics.",
-      "Experience in customer segmentation, portfolio analytics, funnel analytics, campaign analytics and business performance management is preferred.",
-      "Experience working with large customer and transactional datasets is highly desirable.",
-      "B. Core Competencies",
-      "Strong analytical and structured problem-solving skills."
-     ]
-    ],
-    [
-     "Quyền lợi",
-     [
-      "Competitive salary and bonus package",
-      "Staff loan with special interest rates",
-      "Training courses based on the job, Training framework/Learning RoadMap for each position",
-      "Insurance in accordance with Labor laws + VPBank Care insurance for all employees. (insurance covered for family members for entitled employees);",
-      "Annual leave (varied based on job grade)",
-      "Travel allowance",
-      "A dynamic and friendly working environment, full of great opportunities to develop your career and abundant interesting activities to join (Sports competitions, talent contests, teambuilding...",
-      "Kỹ năng"
-     ]
-    ]
-   ],
-   "logo": "logos/vpbank.png",
-   "last_seen": "2026-12-29"
-  },
-  {
-   "title": "CV ĐIỆN TOÁN ĐÁM MÂY - PHÒNG PHÂN TÍCH DỮ LIỆU & AI - KHỐI CÔNG NGHỆ THÔNG TIN",
-   "company": "Sacombank",
-   "location": "Thành phố Hồ Chí Minh",
-   "region": "VN",
-   "url": "https://sacombankcareer.com/job/Th%C3%A0nh-ph%E1%BB%91-H%E1%BB%93-Ch%C3%AD-Minh-CV-%C4%90I%E1%BB%86N-TO%C3%81N-%C4%90%C3%81M-M%C3%82Y-PH%C3%92NG-PH%C3%82N-T%C3%8DCH-D%E1%BB%AE-LI%E1%BB%86U-&-AI-KH%E1%BB%90I-C%C3%94NG-NGH%E1%BB%86-TH%C3%94NG-TIN/57635544/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "source": "Trang công ty",
-   "date": "2026-11-29",
-   "exp": "5+ năm",
-   "level": [
-    "senior"
-   ],
-   "skills": [
-    "Azure",
-    "Kubernetes",
-    "Git",
-    "Docker",
-    "Python",
-    "AWS",
-    "GCP"
-   ],
-   "sections": [
-    [
-     "Mô tả công việc",
-     [
-      "Thiết kế và triển khai kiến trúc hệ thống trên nền tảng Microsoft Azure theo tiêu chuẩn doanh nghiệp",
-      "Quản lý, vận hành và tối ưu các dịch vụ Cloud:",
-      "Compute (VM, App Services)",
-      "Storage",
-      "Networking",
-      "Security",
-      "Xây dựng, duy trì và tối ưu CI/CD pipelines phục vụ phát triển và triển khai phần mềm",
-      "Triển khai và quản lý hạ tầng bằng Infrastructure as Code (IaC) (Terraform, ARM, Bicep…)"
-     ]
-    ],
-    [
-     "Yêu cầu",
-     [
-      "Tối thiểu 5+ năm kinh nghiệm trong lĩnh vực Cloud/Infrastructure",
-      "Tối thiểu 3+ năm kinh nghiệm với Microsoft Azure là điểm cộng.",
-      "Hiểu rõ và có kinh nghiệm thực tế với:",
-      "Azure Virtual Machines, Azure Kubernetes Service (AKS)",
-      "Azure Networking (VNet, VPN, Load Balancer, Application Gateway)",
-      "Azure Storage (Blob, File, Disk)",
-      "Kinh nghiệm triển khai CI/CD (Azure DevOps, GitLab CI/CD, Jenkins…)",
-      "Thành thạo Docker, Kubernetes"
-     ]
-    ]
-   ],
-   "logo": "logos/sacombank.png",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "title": "Senior Data Scientist",
-   "company": "Clover Health",
-   "location": "Anywhere in the World",
-   "region": "REMOTE",
-   "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-data-scientist",
-   "source": "We Work Remotely",
-   "date": "2026-11-29",
-   "logo": "https://wwr-pro.s3.amazonaws.com/logos/0171/6962/logo.gif",
-   "exp": "3–4 năm",
-   "level": [
-    "senior"
-   ],
-   "skills": [
-    "Thống kê",
-    "Machine Learning",
-    "SQL",
-    "Python"
-   ],
-   "sections": [
-    [
-     "Mô tả công việc",
-     [
-      "Headquarters: Remote - USA",
-      "At Counterpart Health, we are transforming healthcare and improving patient care with our innovative tool, Counterpart Assistant.",
-      "By supporting Primary Care Physicians (PCPs), we are able to deliver improved outcomes to our patients at a lower cost through early diagnosis and longitudinal care management of chronic conditions.",
-      "The Data Science team is responsible for leveraging our most valuable asset—our data—to generate meaningful value for our members.",
-      "From building models that assist physicians in treating conditions to identifying members in need of specialized care, Data Science at Clover develops data products and insights that are central to…",
-      "Our impact is tremendous—as a Senior Data Scientist, you’ll help build a revolutionary healthcare company by delivering data-driven solutions that directly improve patient outcomes.",
-      "As a Senior Data Scientist you will:",
-      "Lead large-scale projects from ideation through enterprise impact."
-     ]
-    ],
-    [
-     "Quyền lợi",
-     [
-      "Financial Well-Being: Our commitment to attracting and retaining top talent begins with a competitive base salary and equity opportunities.",
-      "Additionally, we offer a performance-based bonus program, 401k matching, and regular compensation reviews to recognize and reward exceptional contributions.",
-      "Physical Well-Being: We prioritize the health and well-being of our employees and their families by providing comprehensive medical, dental, and vision coverage.",
-      "Your health matters to us, and we invest in ensuring you have access to quality healthcare.",
-      "Mental Well-Being: We understand the importance of mental health in fostering productivity and maintaining work-life balance.",
-      "To support this, we offer initiatives such as No-Meeting Fridays, monthly company holidays, access to mental health resources, and a generous flexible time-off policy.",
-      "Additionally, we embrace a remote-first culture that supports collaboration and flexibility, allowing our team members to thrive from any location.",
-      "Professional Development: Developing internal talent is a priority for Clover. We offer learning programs, mentorship, professional development funding, and regular performance feedback and reviews."
-     ]
-    ]
-   ],
-   "last_seen": "2026-12-29"
-  },
-  {
-   "title": "Staff Data Scientist - Martech Platform (ML/Algos)",
-   "company": "Airbnb",
-   "location": "Anywhere in the World",
-   "region": "REMOTE",
-   "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-data-scientist-martech-platform-ml-algos",
-   "source": "We Work Remotely",
-   "date": "2026-11-29",
-   "logo": "https://wwr-pro.s3.amazonaws.com/logos/0171/6904/logo.gif",
-   "exp": "6+ năm",
-   "level": [
-    "lead"
-   ],
-   "skills": [
-    "Machine Learning",
-    "Deep Learning",
-    "Python",
-    "SQL",
-    "LLM / GenAI"
-   ],
-   "sections": [
-    [
-     "Mô tả công việc",
-     [
-      "Headquarters: Remote - USA",
-      "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every…",
-      "Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.",
-      "The Community You Will Join:",
-      "Marketing Data Science Measurement empowers Airbnb to optimize marketing ROI through data-informed decision-making.",
-      "We lead the way in defining and advancing best practices for measuring and optimizing marketing impact.",
-      "We collaborate with Marketing, Finance, Engineering, and Product to provide actionable recommendations and tools based on effective, timely, and granular measurements.",
-      "The Difference You Will Make"
-     ]
-    ]
-   ],
-   "last_seen": "2026-12-29"
-  },
-  {
-   "title": "Machine Learning Engineer (L3)",
-   "company": "Twilio",
-   "location": "Anywhere in the World",
-   "region": "REMOTE",
-   "url": "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l3",
-   "source": "We Work Remotely",
-   "date": "2026-11-29",
-   "logo": "https://wwr-pro.s3.amazonaws.com/logos/0015/3158/logo.gif",
-   "exp": "5+ năm",
-   "level": [
-    "senior"
-   ],
-   "skills": [
-    "Machine Learning",
-    "LLM / GenAI",
-    "Python",
-    "AWS",
-    "GCP",
-    "Azure",
-    "Thống kê"
-   ],
-   "sections": [
-    [
-     "Giới thiệu",
-     [
-      "Headquarters: Remote - India"
-     ]
-    ],
-    [
-     "Mô tả công việc",
-     [
-      "In this role, you will build the foundational AI/ML capabilities that power intelligent engagement experiences for Twilio customers - letting any application, human or AI agent, or channel know who a…",
-      "This role requires a builder and curious mindset, someone who can bridge the gap across theoretical research, production-grade experimentation and enterprise quality software.",
-      "You will lead rapid research cycles to solve complex problems regarding contextual intelligence and large scale ML problems ensuring every interaction feels seamless and personalized.",
-      "In this role, you’ll:",
-      "Build out new functionality within a fast moving product seeing rapid adoption.",
-      "Take a nebulous idea, design a rigorous experiment, and execute it within weeks.",
-      "Conduct deep-dive research into state-of-the-art LLM orchestration, retrieval strategies, and data-driven personalization.",
-      "Build ML systems that hold up at Twilio scale."
-     ]
-    ],
-    [
-     "Yêu cầu",
-     [
-      "Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply.",
-      "If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio.",
-      "We are always looking for people who will bring something new to the table!",
-      "Required:",
-      "5+ years applied ML/AI experience with a track record of owning technically ambitious systems end to end rather than contributing to someone else's design.",
-      "Comfort operating in a 0-to-1 setting with ambiguous requirements and a strong bias for action.",
-      "Proficiency in Python programming language.",
-      "Experience building cloud-based services on AWS, GCP, or Azure, with high-volume data, streaming or real-time inference paths, and a range of data stores."
-     ]
-    ],
-    [
-     "Quyền lợi",
-     [
-      "Working at Twilio offers many benefits, including competitive pay, generous time off, ample parental and wellness leave, healthcare, a retirement savings program, and much more.",
-      "Offerings vary by location.",
-      ".",
-      "Twilio thinks big. Do you?",
-      "We like to solve problems, take initiative, pitch in when needed, and are always up for trying new things.",
-      "That's why we seek out colleagues who embody our values — something we call Twilio Magic.",
-      "Additionally, we empower employees to build positive change in their communities by supporting their volunteering and donation efforts.",
-      "So, if you're ready to unleash your full potential, do your best work, and be the best version of yourself, apply now! If this role isn't what you're looking for, please consider other open positions."
-     ]
-    ]
-   ],
-   "last_seen": "2026-12-29"
-  },
-  {
-   "title": "Machine Learning Engineer 2",
-   "company": "Twilio",
-   "location": "Anywhere in the World",
-   "region": "REMOTE",
-   "url": "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-2",
-   "source": "We Work Remotely",
-   "date": "2026-11-29",
-   "logo": "https://wwr-pro.s3.amazonaws.com/logos/0015/3158/logo.gif",
-   "skills": [
-    "Machine Learning",
-    "LLM / GenAI",
-    "Python",
-    "Kafka"
-   ],
-   "sections": [
-    [
-     "Giới thiệu",
-     [
-      "Headquarters: Remote - US"
-     ]
-    ],
-    [
-     "Mô tả công việc",
-     [
-      "This position is needed to build and scale the pipelines that turn raw conversation data into structured, searchable customer memory, and the evaluation systems that keep that memory accurate as the…",
-      "You'll join the Conversation Memory team, which builds the memory layer behind Twilio's Conversational AI platform: the systems that extract what matters from millions of conversations, resolve it to…",
-      "Memory that is wrong, stale, or crossed between customers is worse than no memory at all, so quality measurement is a first-class part of the work.",
-      "In this role, you’ll:",
-      "Build the extraction pipeline that turns raw data into structured memory, tuning the LLM prompts and schemas that decide what an AI agent remembers about a customer and what it forgets.",
-      "Own the retrieval path that answers \"what do we know about this person?\" in milliseconds, working with embeddings, vector search, and ranking",
-      "Contribute to the eval systems that tell us whether memory is actually getting better, turning a fuzzy question of quality into benchmarks and regression gates that run before every change ships.",
-      "Diagnose production issues across the ingestion, extraction, and indexing path using logs, metrics, and traces."
-     ]
-    ],
-    [
-     "Yêu cầu",
-     [
-      "Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply.",
-      "If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio.",
-      "We are always looking for people who will bring something new to the table!",
-      "Required:",
-      "Experience building backend services, and a demonstrated ability to pick up new languages, frameworks, and tools as the problem demands.",
-      "A curious approach to service management: ability to investigate how systems actually behave in production, and desire to continuously learn how to operate them with rigor and accountability.",
-      "Experience building or working with evaluation/quality-measurement systems, such as regression detection or quality metrics, or the desire to learn.",
-      "Solid grounding in observability practices: structured logging, metrics, and using them to debug distributed systems in production."
-     ]
-    ],
-    [
-     "Quyền lợi",
-     [
-      "Working at Twilio offers many benefits, including competitive pay, generous time off, ample parental and wellness leave, healthcare, a retirement savings program, and much more.",
-      "Offerings vary by location.",
-      "Compensation",
-      "Please note the salary range information provided applies only to candidates residing in California, Colorado, Hawaii, Illinois, Maryland, Massachusetts, Minnesota, New Jersey, New York, Vermont,…",
-      "Compensation for candidates in other locations will be discussed during the hiring process.",
-      "Please note that hiring for this role is not restricted to the locations listed above.",
-      "The estimated pay ranges for this role are as follows:",
-      "Based in Colorado, Hawaii, Illinois, Maryland (outside of the DC area), Massachusetts, Minnesota, or Vermont: $131,440 - $164,300"
-     ]
-    ]
-   ],
-   "last_seen": "2026-12-13"
-  },
-  {
-   "title": "Machine Learning Manager, Feed Ecosystems",
-   "company": "Reddit",
-   "location": "Anywhere in the World",
-   "region": "REMOTE",
-   "url": "https://weworkremotely.com/remote-jobs/reddit-machine-learning-manager-feed-ecosystems",
-   "source": "We Work Remotely",
-   "date": "2026-11-29",
-   "logo": "https://wwr-pro.s3.amazonaws.com/logos/0171/6946/logo.gif",
-   "exp": "2+ năm",
-   "level": [
-    "lead"
-   ],
-   "skills": [
-    "Machine Learning",
-    "LLM / GenAI"
-   ],
-   "sections": [
-    [
-     "Giới thiệu",
-     [
-      "Headquarters: Remote - United States",
-      "Reddit is a community of communities.",
-      "It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet."
-     ]
-    ],
-    [
-     "Mô tả công việc",
-     [
-      "Define Technical Vision & Strategy: Define the technical vision and long-term roadmap for Feed Ecosystems, aligning recommender-system investments with Reddit’s goals around user growth,…",
-      "Team Leadership & Development: Coach and support the development of your team, constantly seeking opportunities to grow their skills and impact.",
-      "Cross-Functional Partnership: Work closely with product, design, data science, safety, community, ads, and platform partners to identify opportunities, set expectations, and communicate your team’s…",
-      "Technical Execution & Delivery: Oversee the design, development, and optimization of ML systems that improve cold-start relevance, new post and community distribution, community discovery, and feed…",
-      "Quality & Ecosystem Measurement: Help define and operationalize signals for subjective and objective quality, ensuring Feed systems optimize not only for engagement, but also for user value,…",
-      "Platform & Infrastructure Collaboration: Collaborate with platform and infrastructure teams to build scalable AI-powered systems that support discovery, personalization, and healthy content…",
-      "Operational Excellence: Maintain high standards for system performance, reliability, efficiency, and responsible AI practices in alignment with user needs and ecosystem health.",
-      "Recruiting & Growth: Partner with our recruiting team to attract, interview, and hire diverse and talented machine learning engineers, growing a world-class team."
-     ]
-    ],
-    [
-     "Yêu cầu",
-     [
-      "Experience Leading ML Teams: 2+ years of experience building and managing high-performing ML or recommender-systems teams.",
-      "Deep ML Expertise: Hands-on experience with large-scale production ML systems, ideally including recommender systems, personalization, cold-start modeling, content understanding, or LLM-powered…",
-      "Technical Domain Knowledge: Strong understanding of recommender systems, including candidate retrieval, ranking, value modeling, ecosystem dynamics, and measurement strategies.",
-      "Strategic Thinking: Ability to develop and communicate a clear, compelling technical strategy across ambiguous problem spaces, balancing user relevance, community growth, content quality, safety, and…",
-      "Impact-Driven Mindset: Passion for developing scalable, well-designed, and responsible AI systems that improve user value while supporting a healthy and sustainable content ecosystem.",
-      "Exceptional Communication & Collaboration: Strong interpersonal skills and a collaborative mindset, with the ability to effectively communicate complex technical topics to diverse audiences and build…"
-     ]
-    ],
-    [
-     "Quyền lợi",
-     [
-      "Comprehensive Healthcare Benefits and Income Replacement Programs",
-      "401k with Employer Match",
-      "Global Benefit programs that fit your lifestyle, from workspace to professional development to caregiving support",
-      "Family Planning Support",
-      "Gender-Affirming Care",
-      "Mental Health & Coaching Benefits",
-      "Flexible Vacation & Paid Volunteer Time Off",
-      "Generous Paid Parental Leave"
-     ]
-    ]
-   ],
-   "last_seen": "2026-12-29"
-  },
-  {
-   "title": "Senior Data Analyst",
-   "company": "MoMo (M_Service)",
-   "location": "Ho Chi Minh City, Vietnam",
-   "region": "VN",
-   "url": "https://www.linkedin.com/jobs/view/4494284487",
-   "source": "LinkedIn",
-   "date": "2026-11-29",
-   "logo": "https://media.licdn.com/dms/image/v2/D560BAQEF_JqUDJGYyg/company-logo_100_100/company-logo_100_100/0/1730363997972/momo_mservice_logo?e=2147483647&v=beta&t=JMtRR1cn2z_f5Jhd8283fcw61zkXKk4cgtnsujNrSuM",
-   "level": [
-    "senior"
-   ],
-   "skills": [
-    "Machine Learning",
-    "SQL",
-    "Python"
-   ],
-   "sections": [
-    [
-     "Giới thiệu",
-     [
-      "At MoMo, we are not just processing transactions - we are building the data intelligence layer that powers smarter decisions across Vietnam's leading fintech platform.",
-      "We are looking for a Senior Data Analyst who goes beyond reporting: someone who proactively hunts for high-value problems, builds AI-driven data agents, and translates complex data into strategies…",
-      "In this role, you will work at the intersection of analytics, automation, and business strategy - partnering closely with product, ML, and business teams to deliver insights that matter."
-     ]
-    ],
-    [
-     "Mô tả công việc",
-     [
-      "You bring deep technical skills and a product-minded approach to data - comfortable going from raw data to a deployed agent to a boardroom recommendation.",
-      "You think in systems, not just queries: designing agentic workflows that automate decisions, reduce manual overhead, and scale analytical impact far beyond what any single analyst could deliver alone.",
-      "Proactively identify and scope high-value analytical problems; deliver insights and strategies that drive measurable business outcomes;",
-      "Design and ship production-ready data agents that automate repetitive workflows and scale analytical capacity across the team;",
-      "Build forecasting models and KPI frameworks that support real operational and business planning decisions;",
-      "Own data solutions end-to-end - reliable, documented, and reusable across stakeholders;",
-      "Mentor peers and contribute to team knowledge through internal sharing and continuous learning."
-     ]
-    ],
-    [
-     "Yêu cầu",
-     [
-      "3+ years as a data analyst, analytics engineer, or equivalent;",
-      "Advanced SQL and Python - data wrangling, modeling, pipeline work;",
-      "Hands-on experience building AI agents or automated data workflows;",
-      "Familiar with semantic/metrics layers (metric definitions, dimensions) to ensure consistency across analyses and dashboards;",
-      "\"Data as a Product\" mindset - you build data solutions that are reliable, documented, and reusable;",
-      "Strategic communicator - translates complex findings into clear business recommendations;",
-      "Self-directed, outcome-oriented, and collaborative by default."
-     ]
-    ]
-   ],
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   }
  ],
  "rejected": [
