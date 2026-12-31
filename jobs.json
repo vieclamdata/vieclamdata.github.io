@@ -1,6 +1,65 @@
 {
- "updated": "2026-12-31T14:32+00:00",
+ "updated": "2026-12-31T23:38+00:00",
  "jobs": [
+  {
+   "title": "AMS CAD - ML/AI Developer Intern",
+   "company": "Marvell",
+   "location": "Ho Chi Minh",
+   "region": "VN",
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ho-Chi-Minh/AMS-CAD---ML-AI-Developer-Intern_2604463",
+   "source": "Trang công ty",
+   "date": "2027-01-01",
+   "level": [
+    "intern"
+   ],
+   "skills": [
+    "Machine Learning",
+    "Python",
+    "Thống kê",
+    "C++",
+    "PyTorch",
+    "TensorFlow",
+    "Scikit-learn",
+    "Linux",
+    "Git"
+   ],
+   "sections": [
+    [
+     "Giới thiệu",
+     [
+      "About Marvell",
+      "Marvell’s semiconductor solutions are the essential building blocks of the data infrastructure that connects our world.",
+      "Across enterprise, cloud and AI, and carrier architectures, our innovative technology is enabling new possibilities."
+     ]
+    ],
+    [
+     "Mô tả công việc",
+     [
+      "Learning the use of EDA tools and platform for AMS IP designs.",
+      "Writing and testing code in Python and SKILL to develop AMS design-related tools.",
+      "Assisting in the integration of AI techniques into existing AI based design flows.",
+      "Learning and applying best practices in tool automation to professional IC design engineering.",
+      "Participating in regular team meetings to discuss progress, align on goals, and receive mentorship.",
+      "This internship offers a unique opportunity to contribute to impactful projects while gaining exposure to cutting-edge technologies in analog design and simulation."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Full-time student working towards an Undergraduate or Graduate degree in Computer Science, Data Science, Math, Electrical Engineering, Physics or related fields, with basic knowledge and exposure to…",
+      "Basic electronics knowledge (circuits, circuit simulation, basic circuit function knowledge) and basic custom IC layout knowledge",
+      "Strong knowledge of Linear Algebra (matrix operations), Calculus (gradients/ backpropagation), and Probability/Statistics",
+      "Good programming and scripting skills (Python, C/C++, SKILL)",
+      "ML/AI experience of frameworks (PyTorch, TensorFlow/Keras, Scikit-learn), ML algorithms, and data handling (Normalization, Feature Engineering)",
+      "Engineering: Linux environment, Git",
+      "Basic experience with CAD tools usage",
+      "Good communication skills (spoken and written English)"
+     ]
+    ]
+   ],
+   "logo": "logos/marvell.png",
+   "last_seen": "2026-12-31"
+  },
   {
    "title": "Revenue Growth Management & Analytics Management Trainee [Experienced level]",
    "company": "Swire Coca-Cola Việt Nam",
@@ -803,6 +862,20 @@
     ]
    ],
    "logo": "logos/pvcombank.png",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "title": "Senior Data Analyst",
+   "company": "Nhà Thuốc FPT Long Châu",
+   "location": "Quận 3",
+   "region": "VN",
+   "url": "https://www.linkedin.com/jobs/view/4506717149",
+   "source": "LinkedIn",
+   "date": "2026-12-31",
+   "logo": "https://media.licdn.com/dms/image/v2/D560BAQFguOnz7pab2A/company-logo_100_100/company-logo_100_100/0/1703992051927/nhathuocfptlongchau_logo?e=2147483647&v=beta&t=kYHiVuyCWnshpRAleeGBZfv16aVq7-_bNIbwhrwzzr0",
+   "level": [
+    "senior"
+   ],
    "last_seen": "2026-12-31"
   },
   {
@@ -3432,6 +3505,47 @@
    ],
    "logo": "logos/sacombank.png",
    "last_seen": "2026-12-30"
+  },
+  {
+   "title": "Expert, Actuary (Techcom Insurance)",
+   "company": "Techcombank",
+   "location": "TP. Ha Noi",
+   "region": "VN",
+   "url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Expert%2C-Actuary-%28Techcom-Insurance%29/59438944/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Trang công ty",
+   "date": "2026-12-28",
+   "exp": "8+ năm",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "Mô hình rủi ro"
+   ],
+   "sections": [
+    [
+     "Giới thiệu",
+     [
+      "Job Purpose",
+      "The Senior Actuarial Specialist is responsible for performing actuarial pricing and valuation activities, including assumption setting, model development, reserve calculation, and profitability…",
+      "With at least 8 years of experience, this role ensures the accuracy, compliance, and financial soundness of the product portfolio, contributes to process enhancements, resolves complex technical…"
+     ]
+    ],
+    [
+     "Mô tả công việc",
+     [
+      "1. Product Pricing",
+      "Conduct product pricing and financial projections for new and enhanced life insurance products, ensuring alignment with the company’s risk framework, brand positioning, and business strategy.",
+      "Develop and refine actuarial assumptions (experience studies, lapse, expense, mortality/morbidity, etc.) based on actual experience and market trends.",
+      "Collaborate with Product, Distribution, Risk Management, and other functions throughout product development, assessing impacts on profitability, solvency, and distributable earnings.",
+      "Contribute to improving pricing models, control processes, and documentation standards to enhance efficiency and transparency.",
+      "Resolve technical issues using established actuarial methodologies and best‑practice solutions.",
+      "2. Valuation & Reserving",
+      "Perform actuarial valuation and reserve calculations in compliance with regulatory and accounting requirements (IFRS17, RBC, statutory reporting)."
+     ]
+    ]
+   ],
+   "logo": "logos/techcombank.png",
+   "last_seen": "2026-12-31"
   },
   {
    "title": "Senior Data Analyst (Analytics Engineering)",
@@ -9038,7 +9152,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   {
    "title": "Senior Data Engineer (dbt) - Banking project",
@@ -13044,7 +13158,7 @@
     ]
    ],
    "logo": "logos/vpbank.png",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-31"
   },
   {
    "title": "CV QUẢN TRỊ HỆ THỐNG CƠ SỞ DỮ LIỆU - PHÒNG KỸ THUẬT HẠ TẦNG - KHỐI CÔNG NGHỆ THÔNG TIN",
@@ -16483,7 +16597,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   {
    "title": "Chuyên Viên Phân Tích Dữ Liệu (Data Analyst)",
@@ -16543,7 +16657,7 @@
      ]
     ]
    ],
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   {
    "title": "Data Engineer (Azure Databricks)",
@@ -22859,7 +22973,7 @@
     ]
    ],
    "logo": "logos/vpbank.png",
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-31"
   },
   {
    "title": "Data & Analytics Functional Lead",
@@ -24771,6 +24885,7 @@
   "https://www.vietnamworks.com/sales-management-trainee-hcm-experienced-level-2147974-jv",
   "https://www.vietnamworks.com/tob-tog-quan-tri-vien-tap-su-bo-phan-kinh-doanh-khach-hang-lon-1796803669016425780-2140279-jv",
   "https://www.vietnamworks.com/trade-marketing-management-trainee-experienced-level-2147975-jv",
-  "https://www.vietnamworks.com/urgent-store-manager-trainee-1796007154307003878-2135360-jv"
+  "https://www.vietnamworks.com/urgent-store-manager-trainee-1796007154307003878-2135360-jv",
+  "https://ybox.vn/tuyen-dung/hcm-cong-ty-hai-san-hoang-gia-tuyen-dung-chuyen-vien-phat-trien-thi-truong-mt-horeca-full-time-2027-6b361fd1e66a728e338c271b"
  ]
 }
