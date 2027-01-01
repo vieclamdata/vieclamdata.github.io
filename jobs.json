@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:38+00:00",
+ "updated": "2027-01-01T20:00+00:00",
  "jobs": [
   {
    "title": "AMS CAD - ML/AI Developer Intern",
@@ -876,6 +876,104 @@
    "level": [
     "senior"
    ],
+   "last_seen": "2027-01-01",
+   "skills": [
+    "Power BI",
+    "Superset",
+    "Databricks",
+    "Spark",
+    "SQL",
+    "Power Query / DAX",
+    "Thống kê"
+   ],
+   "exp": "3+ năm",
+   "sections": [
+    [
+     "Giới thiệu",
+     [
+      "Company Description",
+      "Established in 2017, FPT Long Châu Pharmacy has grown to over 2,000 locations nationwide, providing high-quality healthcare products and services.",
+      "Our pharmacies feature modern, GPP-standard equipment, and a dedicated team committed to community health."
+     ]
+    ],
+    [
+     "Mô tả công việc",
+     [
+      "Extract, process, and analyze data from core business systems (sales, marketing, customer care, …) to answer business questions and drive decisions.",
+      "Build and optimize operation dashboards and analytical reports in Power BI and Superset to support decision-making across business units",
+      "Query and model data on Databricks (Spark SQL, Delta/Unity Catalog) to support deep-dive analysis beyond descriptive reporting.",
+      "Analyze customer segmentation, funnels, retention, and campaign effectiveness preferred within the healthcare domain (vaccines, pharmacy retail, clinical services).",
+      "Identify insights, trends, and anomalies in data, and proactively propose data-driven solutions to stakeholders.",
+      "Work directly with Business teams to understand requirements and translate them into actionable analysis.",
+      "Collaborate with Data engineers to ensure stable infrastructure, and with Analysts/BUs to ensure data is accurate, well-documented, and easy to consume."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "At least 3 years of experience in Data Analytics, BI, or Analytics Engineering.",
+      "Strong SQL skills (CTEs, window functions) with hands-on experience in Databricks/Spark SQL.",
+      "Experience building professional dashboards in Power BI (advanced DAX) and/or Superset.",
+      "Solid analytical thinking: descriptive statistics, customer segmentation, cohort/funnel analysis.",
+      "Experience or familiarity with the healthcare/pharma domain (vaccines, clinical services, pharmacy retail) is a strong plus.",
+      "Strong communication skills, with the ability to present insights clearly to non-technical stakeholders.",
+      "Applicant Information",
+      "Email: ThuNNA16@fpt.com"
+     ]
+    ]
+   ]
+  },
+  {
+   "title": "Chuyên viên/Chuyên viên Cao cấp Công nghệ mô hình (AI/ML Ops) - Machine Learning Operations (AI/ML Ops) - Khối Dữ liệu (2026TD455214)",
+   "company": "Ngân Hàng TMCP Quân Đội",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-chuyen-vien-cao-cap-cong-nghe-mo-hinh-ai-ml-ops-machine-learning-operations-ai-ml-ops-khoi-du-lieu-2026td455214.35C91FC3.html",
+   "source": "CareerViet",
+   "date": "2026-12-31",
+   "logo": "https://images.careerviet.vn/employer_folders/lot0/99440/134506mb-logo-main-01.png",
+   "salary": "Thỏa thuận",
+   "level": [
+    "senior"
+   ],
+   "exp": "3+ năm",
+   "skills": [
+    "Machine Learning",
+    "Python",
+    "Spark",
+    "SQL",
+    "Data Warehouse",
+    "Power BI",
+    "Tableau"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Thực hiện công tác xây dựng, vận hành các mô hình trên Data Platform, đảm bảo nền tảng cho các mô hình phân tích dữ liệu kinh doanh",
+      "Thực hiện cung cấp công cụ cho việc xây dựng mô hình để đưa vào ứng dụng thực tế",
+      "Thực hiện thu thập và cung cấp thông tin đầu vào phục vụ xây dựng các hệ thống data mart phục vụ kiểm định và theo dõi kết quả ứng dụng mô hình phân tích kinh doanh",
+      "Thực hiện thu thập và cung cấp thông tin phục vụ xây dựng kho lưu trữ dữ liệu đặc điểm làm nguồn đầu vào cho các mô hình phân tích dữ liệu kinh doanh",
+      "Có từ >=3 năm kinh nghiệm thực tế ở các vị trí Machine Learning Engineer, Data Engineer hoặc Backend Engineer có chuyên môn triển khai AI/ML.",
+      "Ưu tiên ứng viên đã từng trực tiếp triển khai các mô hình phân tích rủi ro tín dụng (Credit Risk) hoặc mô hình phân tích hành vi trong ngành Tài chính - Ngân hàng.",
+      "Kiến thức và kỹ năng:",
+      "Hiểu vòng đời tín dụng bán lẻ: cấp hạn mức, phát triển kinh doanh, quản trị danh mục, cảnh báo sớm, thu hồi nợ."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Laptop",
+      "Chế độ bảo hiểm",
+      "Du Lịch",
+      "Phụ cấp",
+      "Du lịch nước ngoài",
+      "Đồng phục",
+      "Chế độ thưởng",
+      "Chăm sóc sức khỏe"
+     ]
+    ]
+   ],
    "last_seen": "2027-01-01"
   },
   {
@@ -1406,6 +1504,113 @@
     ]
    ],
    "logo": "logos/nvidia.png",
+   "last_seen": "2027-01-01"
+  },
+  {
+   "title": "CVCC Quản trị dữ liệu - Hà Nội - TA105",
+   "company": "VPBank",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-CVCC-Qu%E1%BA%A3n-tr%E1%BB%8B-d%E1%BB%AF-li%E1%BB%87u-H%C3%A0-N%E1%BB%99i-TA105/1359899866/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Trang công ty",
+   "date": "2026-12-30",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "Data Governance",
+    "Data Quality",
+    "SQL",
+    "Redshift",
+    "Data Warehouse",
+    "Excel",
+    "Power BI"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Các trách nhiệm chính 1",
+      "1. Hỗ trợ quản lý và nâng cao Chất lượng dữ liệu gồm các yếu tố dữ liệu quan trọng và các dữ liệu khác/Support to manage and improve data quality for critical data elements (CDEs) and non-CDEs.",
+      "Xây dựng các quy tắc kiểm tra CLDL và các ngưỡng chất lượng dữ liệu tương ứng với yêu cầu của đơn vị kinh doanh/Develop data quality checking rules and thresholds based on requirements from business…",
+      "Xây dựng hệ thống báo cáo, theo dõi và kiểm soát CLDL/Develop and manage data quality reporting and tracking system.",
+      "Áp dụng công cụ đánh giá và theo dõi CLDL (data quality tool) hỗ trợ việc phân tích nâng cao CLDL/Apply a standard data quality tool in monitoring and improving data quality",
+      "Triển khai các sáng kiến cải thiện và nâng cao CLDL như cập nhật thông tin khách hàng, thông tin giao dịch… /Implement data quality improvement initiatives such as customer profile, transaction data…",
+      "Triển khai quy trình khắc phục các vấn đề về chất lượng dữ liệu /Implement and manage data quality issue handling process.",
+      "Triển khai đào tạo về CLDL cho các cán bộ nhập liệu và cán bộ bán hàng/Conduct training on data quality for data inputters and salespeople"
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Phân tích yêu cầu nghiệp vụ/ Business requirement analysis experience",
+      "Thu thập và làm rõ yêu cầu từ business / Gather and clarify business requirements.",
+      "Chuyển đổi yêu cầu thành logic dữ liệu / Translate business requirements into data logic.",
+      "Kiểm thử dữ liệu và phần mềm/ Testing data and software",
+      "Thực hiện kiểm tra chất lượng dữ liệu / Perform data validation and reconciliation.",
+      "Có kinh nghiệm UAT, SIT là lợi thế / Experience in UAT and SIT is a plus.",
+      "Quản lý nhóm / Team management",
+      "Hỗ trợ và phối hợp với các thành viên khác / Support and cooperate with other team members."
+     ]
+    ]
+   ],
+   "logo": "logos/vpbank.png",
+   "last_seen": "2027-01-01"
+  },
+  {
+   "title": "Senior Expert, Data Governance",
+   "company": "Techcombank",
+   "location": "TP. Ha Noi",
+   "region": "VN",
+   "url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Senior-Expert%2C-Data-Governance/61207944/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "source": "Trang công ty",
+   "date": "2026-12-30",
+   "exp": "12+ năm",
+   "level": [
+    "senior"
+   ],
+   "skills": [
+    "Data Governance",
+    "Data Quality",
+    "Thống kê"
+   ],
+   "sections": [
+    [
+     "Giới thiệu",
+     [
+      "Job Purpose",
+      "The job holder maintains, implements and ensures compliance to the Data Governance strategies, policy, standards and processes to effectively govern data.",
+      "The job holder ensures the capability development of team to advise on proper Data Management and resolution of Data breaches."
+     ]
+    ],
+    [
+     "Mô tả công việc",
+     [
+      "Data Governance Development for the domain of expertise",
+      "Establish and maintain policies and standards for end-to-end data governance",
+      "Define data governance operational processes (e.g., data quality measurement) in accordance with policies and standards, clearly articulating roles and responsibilities",
+      "Data Governance Practice và Enforcement for the domain of expertise",
+      "Monitor and measure compliance to standards and processes.",
+      "Support Data Quality và Governance Councils and Steering Group by setting the agenda and preparing supporting documents.",
+      "Solve cross-BU governance issues and escalate as needed.",
+      "Create, manage and facilitate a Data Policy Governance process to identify and understand the critical data issues and ensure data policy enforcement and compliance."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Bachelor's and Master’s degree in finance, risk management, statistics, mathematics or quantitative analys",
+      "Work Experience",
+      "12+ years of relevant experience with data governance standards and practices, and Data Governance programs, with",
+      "Experience in data management (quality, metadata, security, privacy, interaction)",
+      "Experience in communicating and problem solving complex and technical analysis accross a diverse team",
+      "Deep understanding of Information Security principles to ensure compliant handling and management of data",
+      "Experience in Agile Software Development and has a strong understanding of Agile principles, practices and scrum methodology",
+      "Experience working in (Agile) teams to lead successful digital transformation projects, involved in the end-to-end planning to implementation"
+     ]
+    ]
+   ],
+   "logo": "logos/techcombank.png",
    "last_seen": "2027-01-01"
   },
   {
@@ -2240,7 +2445,68 @@
     "senior",
     "lead"
    ],
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-01",
+   "skills": [
+    "dbt",
+    "Kafka",
+    "Airflow",
+    "SQL",
+    "Data Warehouse",
+    "Git",
+    "Data Quality",
+    "Data Modeling",
+    "Snowflake",
+    "Kubernetes",
+    "Python",
+    "Spark",
+    "Data Governance"
+   ],
+   "sections": [
+    [
+     "Giới thiệu",
+     [
+      "In accordance with the applicable laws and regulations on personal data protection, including the Law on Personal Data Protection and its implementing regulations, Home Credit Vietnam Finance Company…",
+      "By submitting your application to Home Credit through Linkedin , you acknowledge that you have read, understood and agreed to the contents of the Agreement, Notice and Acceptance for Personal Data…"
+     ]
+    ],
+    [
+     "Mô tả công việc",
+     [
+      "Work directly with business users to gather requirements, clarify business logic and propose suitable data solutions.",
+      "Design data models for reporting: define grain, metrics and dimensions, and implement them as maintainable dbt projects.",
+      "Build and own streaming and batch pipelines from Kafka and source databases into the warehouse and data marts, using Airflow, dbt, and Postgres.",
+      "Migrate data, business logic and reports from the legacy data warehouse to the new platform, including backfill, parallel run, reconciliation, cutover and rollback.",
+      "Deliver new data features and products end to end, from design to deployment and handover.",
+      "Deploy pipelines and services through GitLab CI following GitOps practices; keep all changes version-controlled and reviewed.",
+      "Monitor pipelines and data quality daily (tests, freshness, reconciliation, alerts); troubleshoot incidents and fix root causes.",
+      "Tune performance of SQL queries, dbt models and Airflow jobs."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Banking, fintech or payments domain; knowledge of SBV regulations.",
+      "Spark.",
+      "Grafana, Prometheus.",
+      "Data governance: classification, masking, access audit.",
+      "Education",
+      "Bachelor's degree in IT, Computer Science or related fields (preferred)."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "13th Salary Fixed and KPI Bonus",
+      "Premium Health Care program",
+      "24/7 Accidental Insurance",
+      "100% Social Insurance",
+      "Meal + Phone Allowance",
+      "Yearly Medical Checkup",
+      "Professional and Transparent Working Environment",
+      "Apply Latest Financial Technology in the World"
+     ]
+    ]
+   ]
   },
   {
    "title": "Data Engineer | Azure & Databricks | On-site",
@@ -22143,7 +22409,7 @@
     ]
    ],
    "logo": "logos/vpbank.png",
-   "last_seen": "2026-12-22"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Senior Business Intelligence (Khối EDA - RB, Sales Performance & Incentive Analytics) - HN - TA174",
@@ -22324,7 +22590,7 @@
     ]
    ],
    "logo": "logos/vpbank.png",
-   "last_seen": "2026-12-10"
+   "last_seen": "2027-01-01"
   },
   {
    "title": "Data Engineer - Keheto - Upto 1000$",
