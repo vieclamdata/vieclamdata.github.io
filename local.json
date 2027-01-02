@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:02+00:00",
+ "updated": "2027-01-02T12:01+00:00",
  "jobs": [
   {
    "title": "Chuyên Viên Phân Tích Dữ Liệu & Báo Cáo Quản Trị",
@@ -118,6 +118,193 @@
       "Phụ cấp gửi xe,...",
       "Tham gia các khóa đào tạo về Data cùng các chuyên gia nhiều năm kinh nghiệm trong ngành…",
       "Được tiếp xúc với domain bank lớn: Techcombank, MB Bank, VP Bank, NCB…"
+     ]
+    ]
+   ],
+   "last_seen": "2027-01-02"
+  },
+  {
+   "title": "Phân Tích Dữ Liệu Vận Hành & Tài Chính",
+   "company": "CÔNG TY TNHH LEVER SPHERE VIỆT NAM",
+   "location": "Hà Nội",
+   "region": "VN",
+   "url": "https://www.topcv.vn/viec-lam/phan-tich-du-lieu-van-hanh-tai-chinh/2338932.html",
+   "source": "TopCV",
+   "date": "2027-01-02",
+   "logo": "https://cdn-new.topcv.vn/unsafe/150x/https://static.topcv.vn/company_logos/1nbNIkSH5hCI77dkCvqMtUnQcpOcFB8T_1775635760____817aff63e0a05f8d6ca403e60c7795e5.png",
+   "salary": "25–40 triệu",
+   "exp": "2+ năm",
+   "level": [
+    "mid"
+   ],
+   "skills": [
+    "Excel",
+    "SQL",
+    "Python",
+    "Power Query / DAX",
+    "Pandas",
+    "ETL",
+    "Power BI",
+    "BigQuery",
+    "Tableau",
+    "Metabase",
+    "Snowflake"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Phụ trách xử lý, chuẩn hóa, kết nối và phân tích dữ liệu giữa bộ phận Tài chính và Vận hành, đảm bảo dữ liệu doanh thu, thanh toán, giá vốn và chi phí vận hành chính xác, nhất quán và có thể đối soát.",
+      "Phối hợp với các bộ phận liên quan để cải thiện luồng dữ liệu giữa các hệ thống, tự động hóa các bước kiểm tra và đối soát, đồng thời hỗ trợ triển khai ERP và tối ưu quy trình vận hành.",
+      "1. Đối soát chi phí và phân tích vận hành (35%)",
+      "Đối chiếu hóa đơn từ nhà cung cấp POD, đơn vị vận chuyển với dữ liệu đơn hàng và bảng giá đã thỏa thuận.",
+      "Sử dụng Excel và SQL để phát hiện sai lệch về phí vận chuyển, trọng lượng, kích thước, chi phí sản xuất và các khoản phí bất thường; truy nguyên nhân về dữ liệu gốc.",
+      "Theo dõi các vấn đề như thất lạc đơn hàng, lỗi sản xuất, hoàn hàng, gửi lại hàng và khoản bồi hoàn từ đối tác.",
+      "Phân tích ảnh hưởng tài chính của các sai lệch, hỗ trợ Finance và Fulfillment kiểm soát chi phí, đánh giá nhà cung cấp.",
+      "2. Xử lý và kết nối dữ liệu Vận hành – Tài chính (30%)"
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Kinh nghiệm và kiến thức",
+      "Tốt nghiệp các ngành Hệ thống thông tin quản lý, Phân tích dữ liệu, CNTT, Supply Chain, Tài chính, Kế toán hoặc ngành liên quan.",
+      "Có 2–4 năm kinh nghiệm ở vị trí Data Analyst, Operations Analyst, Business Analyst, Financial Systems Analyst hoặc các công việc phân tích dữ liệu liên quan.",
+      "Có kiến thức về dữ liệu tài chính như doanh thu, công nợ, giá vốn (COGS), tồn kho; đồng thời hiểu các nghiệp vụ đơn hàng, vận chuyển và chi phí vận hành.",
+      "Có khả năng phân tích, đối soát dữ liệu và phát hiện sai lệch giữa nhiều nguồn thông tin.",
+      "Kỹ năng chuyên môn",
+      "Excel nâng cao: xử lý được file lớn (hàng chục nghìn dòng) bằng PivotTable, XLOOKUP/INDEX–MATCH, Power Query; truy xuất và đối chiếu dữ liệu gốc.",
+      "SQL sử dụng tốt: JOIN nhiều bảng, CTE, truy vấn tổng hợp và đối chiếu dữ liệu từ nhiều nguồn."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Mức thu nhập cạnh tranh theo năng lực và kinh nghiệm.",
+      "Làm việc trực tiếp với CFO và phối hợp cùng Finance, Fulfillment, Tech & Data trong các bài toán dữ liệu thực tế của doanh nghiệp.",
+      "Cơ hội tham gia xây dựng, chuẩn hóa và kết nối dữ liệu giữa hệ thống Tài chính và Vận hành trong môi trường eCommerce xuyên biên giới.",
+      "Tham gia các dự án ERP, Data Integration, Finance Automation và tối ưu quy trình đối soát chi phí.",
+      "Môi trường làm việc data-driven, khuyến khích ứng dụng AI, tự động hóa và chủ động cải tiến cách làm.",
+      "Được trang bị laptop, monitor và các thiết bị cần thiết cho công việc.",
+      "Chính sách làm việc linh hoạt/hybrid tùy theo tính chất công việc.",
+      "Pantry, coffee và các tiện ích tại văn phòng."
+     ]
+    ]
+   ],
+   "last_seen": "2027-01-02"
+  },
+  {
+   "title": "Nhân Viên Data (Kho Hóa Chất)",
+   "company": "CÔNG TY CỔ PHẦN KHO VẬN MIỀN NAM - SOTRANS",
+   "location": "Đồng Nai (mới)",
+   "region": "VN",
+   "url": "https://www.topcv.vn/viec-lam/nhan-vien-data-kho-hoa-chat/2365921.html",
+   "source": "TopCV",
+   "date": "2027-01-02",
+   "logo": "https://cdn-new.topcv.vn/unsafe/150x/https://static.topcv.vn/company_logos/cong-ty-co-phan-kho-van-mien-nam-sotrans-f984297eafe3e9181899e3dab97cd94d-66164353acd10.jpg",
+   "salary": "Thỏa thuận",
+   "exp": "1+ năm",
+   "level": [
+    "junior"
+   ],
+   "skills": [
+    "Tiếng Anh",
+    "Excel"
+   ],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Cập nhật dữ liệu nhập – xuất – tồn kho trên ERP/WMS",
+      "Đảm bảo tính chính xác và kịp thời của số liệu liên quan đến hóa chất.",
+      "Kiểm tra, đối chiếu chứng từ (PO, Delivery Note, COA/MSDS) với dữ liệu hệ thống.",
+      "Tham gia kiểm kê định kỳ (cycle count, stock take).",
+      "Lập báo cáo tồn kho hàng ngày/tuần/tháng cho Inventory Supervisor/Manager.",
+      "Phân tích dữ liệu để phát hiện chênh lệch và đề xuất biện pháp khắc phục.",
+      "Đảm bảo việc nhập liệu và quản lý dữ liệu tuân thủ quy định về hóa chất (MSDS, GHS, ISO, HSE).",
+      "Hỗ trợ vận hành kho (Cung cấp dữ liệu chính xác cho các bộ phận Inbound, Outbound, Inventory; Hỗ trợ giám sát quy trình nhập – xuất bằng dữ liệu hệ thống)"
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Tốt nghiệp Cao đẳng/Đại học chuyên ngành Kế toán, Logistics, Quản trị chuỗi cung ứng hoặc liên quan.",
+      "Tối thiểu 1–2 năm kinh nghiệm nhập liệu hoặc quản lý dữ liệu trong kho hóa chất/logistics.",
+      "Thành thạo ERP/WMS",
+      "Kỹ năng nhập liệu chính xác, phân tích số liệu",
+      "Hiểu biết cơ bản về quy định an toàn hóa chất.",
+      "Tiếng Anh cơ bản để đọc hiểu chứng từ và tài liệu kỹ thuật."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Được trang bị công cụ, dụng cụ làm việc",
+      "Đầy đủ chế độ bảo hiểm theo luật Lao động, BHXH full lương",
+      "Các hoạt động thường niên: Company trip, Team building, Sporting Day, hoạt động CSR, YEP",
+      "Thưởng các dịp lễ trong năm (30/4, 2/9, Tết...) tùy vào tình hình kinh doanh",
+      "Tham gia miễn phí các khóa đào tạo nội bộ (kỹ năng chuyên môn, kỹ năng mềm,...), cơ hội được thăng tiến lên các vị trí cao hơn",
+      "Khám sức khỏe tổng quát định kỳ",
+      "Thưởng tháng 13++, thưởng KPI và các chế độ phúc lợi khác",
+      "Các chế độ, phúc lợi khác theo chính sách Công ty"
+     ]
+    ]
+   ],
+   "last_seen": "2027-01-02"
+  },
+  {
+   "title": "Master Data Engineer",
+   "company": "Công Ty TNHH Fine Scandinavia",
+   "location": "Bình Dương",
+   "region": "VN",
+   "url": "https://jobsgo.vn/viec-lam/master-data-engineer-29214621024.html#rc=job_list__item",
+   "source": "JobsGo",
+   "date": "2027-01-02",
+   "logo": "https://media.jobsgo.vn/media/img/employer/43490-200x200.jpg?v=1763449896",
+   "salary": "Thỏa thuận",
+   "exp": "1+ năm",
+   "level": [
+    "junior"
+   ],
+   "skills": [],
+   "sections": [
+    [
+     "Mô tả công việc",
+     [
+      "Tiếp nhận các yêu cầu (request) làm bản vẽ, BOM hoặc yêu cầu điều chỉnh bản vẽ (có ECR) từ các bộ phận liên quan.",
+      "Phối hợp cùng đội ngũ để thông báo hạn chót (deadline) hoàn thành bản vẽ cho phía người yêu cầu (requestor).",
+      "Quản lý & lập kế hoạch tổng thể (Master Planning) cho team Kỹ thuật (Technical Engineering Team) nhằm dự báo khối lượng công việc (workload) của đội ngũ.",
+      "Theo dõi sát sao (follow-up) và cập nhật tiến độ hằng ngày (daily tracking) nhằm đảm bảo tiến độ bản vẽ của Khối Kỹ thuật.",
+      "Tham gia các cuộc họp về phát triển sản phẩm mới (New Product Development), họp tối ưu hóa giá trị (Value Engineering) và họp sản xuất mẫu lô đầu tiên (First of Mass Production Sample) để ghi nhận…",
+      "Quản lý việc cấp mã (code) cho cụm chi tiết (Sub-assembly), linh kiện (Component) và phụ kiện (Hardware), đảm bảo tính đồng bộ (matching) với hệ thống ERP.",
+      "Hỗ trợ đội ngũ kỹ thuật nhập BOM lên hệ thống ERP ở giai đoạn 2 (Giai đoạn 1 dành cho dự toán sơ bộ - draft costing; Giai đoạn 2 là BOM mẫu - sample BOM; Giai đoạn 3 là BOM sản xuất - production BOM).",
+      "Lập báo cáo tuần (khi có yêu cầu) và báo cáo công việc hằng tháng (bắt buộc)."
+     ]
+    ],
+    [
+     "Yêu cầu",
+     [
+      "Tốt nghiệp trung cấp, cao đẳng, đại học chuyên ngành điện hoặc cơ khí chế tạo máy.",
+      "Am hiểu Điện, cơ khí, khí nén, thủy lực.",
+      "Biết cơ bản về lập trình PLC, chỉ cần biết cơ bản về lệnh, có thể mở thêm lệnh.",
+      "Về chuyên sâu sẽ được đào tạo thêm trong quá trình làm việc.",
+      "Có kinh nghiệm bảo trì line sản xuất.",
+      "Có tư duy cải tiến thiết bị.",
+      "Chịu được áp lực trong công việc, có thể làm việc độc lập hoặc theo nhóm, có tinh thần học hỏi.",
+      "Thời gian làm việc: hành chính (có thể tăng ca khi có yêu cầu)."
+     ]
+    ],
+    [
+     "Quyền lợi",
+     [
+      "Thưởng: doanh thu, lễ, Tết, sinh nhật, lương tháng 13, thâm niên, chuyên cần.",
+      "Hỗ trợ: đồng phục hàng năm, tiền nhà, tiền nuôi con nhỏ, phí khám tuyển dụng, khám phát hiện bệnh nghề nghiệp 2 lần/năm.",
+      "BH Tai nạn 80tr.",
+      "Gia nhập team rèn luyện thể lực: Trail / Run.",
+      "Thưởng: doanh thu",
+      "lễ",
+      "Tết",
+      "sinh nhật"
      ]
     ]
    ],
@@ -7676,8 +7863,8 @@
     ]
    ],
    "last_seen": "2027-01-02",
-   "location": "",
-   "logo": "https://cdn.viecoi.vn/cdn-cgi/image/width=111,quality=60,format=auto/public/images/rand/thums-it-01.webp"
+   "logo": "https://cdn.viecoi.vn/cdn-cgi/image/width=111,quality=60,format=auto/public/images/rand/thums-it-01.webp",
+   "location": ""
   },
   {
    "title": "DATA ENGINEER FRESHER",
